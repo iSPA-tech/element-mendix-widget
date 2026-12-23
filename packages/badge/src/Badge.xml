@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<widget id="tech.ispa.element.badge.Badge" pluginWidget="true" needsEntityContext="true" offlineCapable="true" supportedPlatform="Web" xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>iSPA Badge</name>
+    <description>Small label in a status colour, with an optional dot and remove button</description>
+    <studioProCategory>iSPA Element</studioProCategory>
+    <studioCategory>iSPA Element</studioCategory>
+    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget#badge</helpUrl>
+    <properties>
+        <propertyGroup caption="General">
+            <propertyGroup caption="General">
+                <property key="text" type="textTemplate">
+                    <caption>Text</caption>
+                    <description>The text of the badge</description>
+                    <translations>
+                        <translation lang="en_US">Badge</translation>
+                    </translations>
+                </property>
+                <property key="variant" type="expression" defaultValue="'default'">
+                    <caption>Colour</caption>
+                    <description>One of 'default', 'secondary', 'primary', 'success', 'warning', 'danger' or 'info'. Any other value shows as 'default'.</description>
+                    <returnType type="String" />
+                </property>
+                <property key="size" type="enumeration" defaultValue="md">
+                    <caption>Size</caption>
+                    <description />
+                    <enumerationValues>
+                        <enumerationValue key="sm">Small</enumerationValue>
+                        <enumerationValue key="md">Medium</enumerationValue>
+                        <enumerationValue key="lg">Large</enumerationValue>
+                    </enumerationValues>
+                </property>
+                <property key="dot" type="boolean" defaultValue="false">
+                    <caption>Show dot</caption>
+                    <description>A dot before the text, in the colour of the text</description>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Common">
+                <systemProperty key="Name" />
+                <systemProperty key="Visibility" />
+            </propertyGroup>
+        </propertyGroup>
+        <propertyGroup caption="Events">
+            <propertyGroup caption="Remove">
+                <property key="onRemove" type="action" required="false">
+                    <caption>On remove</caption>
+                    <description>With an action the badge ends with a remove button. The action has to take the badge away, for example by deleting the object. The button is left out while the user may not run the action.</description>
+                </property>
+                <property key="removeLabel" type="textTemplate" required="false">
+                    <caption>Name of the remove button</caption>
+                    <description>Read out by screen readers</description>
+                    <translations>
+                        <translation lang="en_US">Remove</translation>
+                        <translation lang="vi_VN">Gỡ</translation>
+                    </translations>
+                </property>
+            </propertyGroup>
+        </propertyGroup>
+    </properties>
+</widget>

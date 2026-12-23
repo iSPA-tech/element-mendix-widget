@@ -1,0 +1,10 @@
+/* `dist/`: the CSS importer of the Mendix tools does not read the `exports` of a package. */
+@import "@ispa-tech/element-css/dist/tokens.css";
+@import "@ispa-tech/element-css/dist/timeline.css";
+@import "@ispa-tech/element-css/dist/timeline-item.css";
+
+/* The texts of an event. Sizes in px, as in the compiled files, because a theme may change the size of the root. */
+.ispa-timeline-event__title { font-weight: 500; }
+.ispa-timeline-event__time { color: var(--color-ink-muted); font-size: 12px; line-height: 16px; }
+.ispa-timeline-event__text { color: var(--color-ink-muted); white-space: pre-line; }
+.ispa-timeline-empty { margin: 0; color: var(--color-ink-muted); font-size: 14px; line-height: 20px; }
