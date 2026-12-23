@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<widget id="tech.ispa.element.actionbar.ActionBar" pluginWidget="true" needsEntityContext="true" offlineCapable="true" supportedPlatform="Web" xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>iSPA Action Bar</name>
+    <description>Bar at the bottom of the window with a message and buttons, for unsaved changes or selected rows</description>
+    <studioProCategory>iSPA Element</studioProCategory>
+    <studioCategory>iSPA Element</studioCategory>
+    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget#action-bar</helpUrl>
+    <properties>
+        <propertyGroup caption="General">
+            <propertyGroup caption="General">
+                <property key="open" type="expression" defaultValue="true">
+                    <caption>Show</caption>
+                    <description>The bar is shown while this is true, for example while a form has changes</description>
+                    <returnType type="Boolean" />
+                </property>
+                <property key="message" type="textTemplate" required="false">
+                    <caption>Message</caption>
+                    <description />
+                    <translations>
+                        <translation lang="en_US">You have unsaved changes</translation>
+                        <translation lang="vi_VN">Bạn có thay đổi chưa lưu</translation>
+                    </translations>
+                </property>
+                <property key="actions" type="widgets" required="false">
+                    <caption>Buttons</caption>
+                    <description>Widgets at the end of the bar</description>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Common">
+                <systemProperty key="Name" />
+                <systemProperty key="Visibility" />
+            </propertyGroup>
+        </propertyGroup>
+    </properties>
+</widget>

@@ -1,0 +1,6 @@
+/* `dist/`: the CSS importer of the Mendix tools does not read the `exports` of a package. */
+@import "@ispa-tech/element-css/dist/tokens.css";
+@import "@ispa-tech/element-css/dist/tree.css";
+@import "@ispa-tech/element-css/dist/tree-node.css";
+
+.ispa-tree-empty { margin: 0; color: var(--color-ink-muted); font-size: 14px; line-height: 20px; }

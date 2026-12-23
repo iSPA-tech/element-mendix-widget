@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<widget id="tech.ispa.element.descriptions.Descriptions" pluginWidget="true" needsEntityContext="true" offlineCapable="true" supportedPlatform="Web" xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>iSPA Descriptions</name>
+    <description>Read-only list of labels and values in columns</description>
+    <studioProCategory>iSPA Element</studioProCategory>
+    <studioCategory>iSPA Element</studioCategory>
+    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget#descriptions</helpUrl>
+    <properties>
+        <propertyGroup caption="General">
+            <propertyGroup caption="Items">
+                <property key="items" type="object" isList="true">
+                    <caption>Items</caption>
+                    <description />
+                    <properties>
+                        <propertyGroup caption="Item">
+                            <property key="label" type="textTemplate" required="false">
+                                <caption>Label</caption>
+                                <description />
+                            </property>
+                            <property key="text" type="textTemplate" required="false">
+                                <caption>Value</caption>
+                                <description />
+                            </property>
+                            <property key="content" type="widgets" required="false">
+                                <caption>Content</caption>
+                                <description>Widgets below the value, or in place of it</description>
+                            </property>
+                            <property key="span" type="integer" defaultValue="1">
+                                <caption>Columns</caption>
+                                <description>How many columns the item takes</description>
+                            </property>
+                            <property key="visible" type="expression" defaultValue="true" required="false">
+                                <caption>Visible</caption>
+                                <description />
+                                <returnType type="Boolean" />
+                            </property>
+                        </propertyGroup>
+                    </properties>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Appearance">
+                <property key="bordered" type="boolean" defaultValue="false">
+                    <caption>Show borders</caption>
+                    <description />
+                </property>
+                <property key="size" type="enumeration" defaultValue="default">
+                    <caption>Size</caption>
+                    <description />
+                    <enumerationValues>
+                        <enumerationValue key="default">Default</enumerationValue>
+                        <enumerationValue key="middle">Medium</enumerationValue>
+                        <enumerationValue key="small">Small</enumerationValue>
+                    </enumerationValues>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Columns">
+                <property key="desktopColumns" type="integer" defaultValue="3">
+                    <caption>Desktop</caption>
+                    <description>From 992px</description>
+                </property>
+                <property key="tabletColumns" type="integer" defaultValue="2">
+                    <caption>Tablet</caption>
+                    <description>From 576px</description>
+                </property>
+                <property key="phoneColumns" type="integer" defaultValue="1">
+                    <caption>Phone</caption>
+                    <description />
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Common">
+                <systemProperty key="Name" />
+                <systemProperty key="Visibility" />
+            </propertyGroup>
+        </propertyGroup>
+    </properties>
+</widget>

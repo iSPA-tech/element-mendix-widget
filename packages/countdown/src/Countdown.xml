@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<widget id="tech.ispa.element.countdown.Countdown" pluginWidget="true" needsEntityContext="true" offlineCapable="true" supportedPlatform="Web" xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>iSPA Countdown</name>
+    <description>Time left until a date, in days, hours, minutes and seconds</description>
+    <studioProCategory>iSPA Element</studioProCategory>
+    <studioCategory>iSPA Element</studioCategory>
+    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget#countdown</helpUrl>
+    <properties>
+        <propertyGroup caption="General">
+            <propertyGroup caption="General">
+                <property key="target" type="expression">
+                    <caption>Date and time</caption>
+                    <description>The moment to count down to</description>
+                    <returnType type="DateTime" />
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Appearance">
+                <property key="look" type="enumeration" defaultValue="default">
+                    <caption>Look</caption>
+                    <description />
+                    <enumerationValues>
+                        <enumerationValue key="default">Boxes</enumerationValue>
+                        <enumerationValue key="flip">Flip cards</enumerationValue>
+                    </enumerationValues>
+                </property>
+                <property key="showDays" type="boolean" defaultValue="true">
+                    <caption>Show days</caption>
+                    <description />
+                </property>
+                <property key="showHours" type="boolean" defaultValue="true">
+                    <caption>Show hours</caption>
+                    <description />
+                </property>
+                <property key="showMinutes" type="boolean" defaultValue="true">
+                    <caption>Show minutes</caption>
+                    <description />
+                </property>
+                <property key="showSeconds" type="boolean" defaultValue="true">
+                    <caption>Show seconds</caption>
+                    <description />
+                </property>
+                <property key="showDate" type="boolean" defaultValue="true">
+                    <caption>Show the date</caption>
+                    <description>Writes the date below the time</description>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Texts">
+                <property key="label" type="textTemplate" required="false">
+                    <caption>Name of the countdown</caption>
+                    <description>Read out by screen readers</description>
+                    <translations>
+                        <translation lang="en_US">Countdown</translation>
+                        <translation lang="vi_VN">Đếm ngược</translation>
+                    </translations>
+                </property>
+                <property key="daysText" type="textTemplate" required="false">
+                    <caption>Days</caption>
+                    <description />
+                    <translations>
+                        <translation lang="en_US">Days</translation>
+                        <translation lang="vi_VN">Ngày</translation>
+                    </translations>
+                </property>
+                <property key="hoursText" type="textTemplate" required="false">
+                    <caption>Hours</caption>
+                    <description />
+                    <translations>
+                        <translation lang="en_US">Hours</translation>
+                        <translation lang="vi_VN">Giờ</translation>
+                    </translations>
+                </property>
+                <property key="minutesText" type="textTemplate" required="false">
+                    <caption>Minutes</caption>
+                    <description />
+                    <translations>
+                        <translation lang="en_US">Minutes</translation>
+                        <translation lang="vi_VN">Phút</translation>
+                    </translations>
+                </property>
+                <property key="secondsText" type="textTemplate" required="false">
+                    <caption>Seconds</caption>
+                    <description />
+                    <translations>
+                        <translation lang="en_US">Seconds</translation>
+                        <translation lang="vi_VN">Giây</translation>
+                    </translations>
+                </property>
+                <property key="endedText" type="textTemplate" required="false">
+                    <caption>Text at the end</caption>
+                    <description>Shown when the time has run out</description>
+                    <translations>
+                        <translation lang="en_US">Ended</translation>
+                        <translation lang="vi_VN">Đã kết thúc</translation>
+                    </translations>
+                </property>
+                <property key="leftText" type="textTemplate" required="false">
+                    <caption>Time left</caption>
+                    <description>Read out by screen readers. [time] is replaced by the time.</description>
+                    <translations>
+                        <translation lang="en_US">[time] left</translation>
+                        <translation lang="vi_VN">Còn [time]</translation>
+                    </translations>
+                </property>
+                <property key="language" type="textTemplate" required="false">
+                    <caption>Language</caption>
+                    <description>Language of the date, such as 'en-GB' or 'vi-VN'. Empty: the language of the page.</description>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Common">
+                <systemProperty key="Name" />
+                <systemProperty key="Visibility" />
+            </propertyGroup>
+        </propertyGroup>
+        <propertyGroup caption="Events">
+            <propertyGroup caption="End">
+                <property key="onFinish" type="action" required="false">
+                    <caption>On end</caption>
+                    <description>Runs when the time runs out while the page is open. It does not run for a date in the past.</description>
+                </property>
+            </propertyGroup>
+        </propertyGroup>
+    </properties>
+</widget>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<widget id="tech.ispa.element.popover.Popover" pluginWidget="true" needsEntityContext="true" offlineCapable="true" supportedPlatform="Web" xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>iSPA Popover</name>
+    <description>Panel with a title and content that opens beside a widget on click or hover</description>
+    <studioProCategory>iSPA Element</studioProCategory>
+    <studioCategory>iSPA Element</studioCategory>
+    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget#popover</helpUrl>
+    <properties>
+        <propertyGroup caption="General">
+            <propertyGroup caption="General">
+                <property key="trigger" type="widgets" required="false">
+                    <caption>Trigger</caption>
+                    <description>The widget the panel opens beside. Use a button or a link, so that it can be reached with the keyboard.</description>
+                </property>
+                <property key="title" type="textTemplate" required="false">
+                    <caption>Title</caption>
+                    <description />
+                </property>
+                <property key="content" type="widgets" required="false">
+                    <caption>Content</caption>
+                    <description>Widgets in the panel. They are created when the panel opens.</description>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Behaviour">
+                <property key="openOn" type="enumeration" defaultValue="click">
+                    <caption>Open on</caption>
+                    <description />
+                    <enumerationValues>
+                        <enumerationValue key="click">Click</enumerationValue>
+                        <enumerationValue key="hover">Hover and keyboard focus</enumerationValue>
+                    </enumerationValues>
+                </property>
+                <property key="placement" type="enumeration" defaultValue="bottom">
+                    <caption>Placement</caption>
+                    <description>The panel moves to the other side when there is no room</description>
+                    <enumerationValues>
+                        <enumerationValue key="top">Top</enumerationValue>
+                        <enumerationValue key="topStart">Top, start</enumerationValue>
+                        <enumerationValue key="topEnd">Top, end</enumerationValue>
+                        <enumerationValue key="bottom">Bottom</enumerationValue>
+                        <enumerationValue key="bottomStart">Bottom, start</enumerationValue>
+                        <enumerationValue key="bottomEnd">Bottom, end</enumerationValue>
+                        <enumerationValue key="left">Left</enumerationValue>
+                        <enumerationValue key="right">Right</enumerationValue>
+                    </enumerationValues>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Common">
+                <systemProperty key="Name" />
+                <systemProperty key="Visibility" />
+            </propertyGroup>
+        </propertyGroup>
+    </properties>
+</widget>

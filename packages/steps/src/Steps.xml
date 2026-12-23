@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<widget id="tech.ispa.element.steps.Steps" pluginWidget="true" needsEntityContext="true" offlineCapable="true" supportedPlatform="Web" xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>iSPA Steps</name>
+    <description>Row of numbered steps that shows how far a process is, such as an approval</description>
+    <studioProCategory>iSPA Element</studioProCategory>
+    <studioCategory>iSPA Element</studioCategory>
+    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget#steps</helpUrl>
+    <properties>
+        <propertyGroup caption="General">
+            <propertyGroup caption="Steps">
+                <property key="data" type="datasource" isList="true">
+                    <caption>Data source</caption>
+                    <description>One object for each step. The steps keep the order of the data source.</description>
+                </property>
+                <property key="stepTitle" type="textTemplate" dataSource="data" required="false">
+                    <caption>Title</caption>
+                    <description />
+                </property>
+                <property key="stepSubtitle" type="textTemplate" dataSource="data" required="false">
+                    <caption>Text beside the title</caption>
+                    <description>Such as a date or a name</description>
+                </property>
+                <property key="stepDescription" type="textTemplate" dataSource="data" required="false">
+                    <caption>Description</caption>
+                    <description />
+                </property>
+                <property key="stepStatus" type="expression" dataSource="data" required="false">
+                    <caption>Status</caption>
+                    <description>'wait', 'process', 'finish' or 'error'. Any other value, and an empty one, is decided by the current step.</description>
+                    <returnType type="String" />
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="General">
+                <property key="current" type="expression" defaultValue="1" required="false">
+                    <caption>Current step</caption>
+                    <description>Number of the step that is being worked on, from 1. The steps before it show as completed.</description>
+                    <returnType type="Integer" />
+                </property>
+                <property key="size" type="enumeration" defaultValue="default">
+                    <caption>Size</caption>
+                    <description />
+                    <enumerationValues>
+                        <enumerationValue key="default">Default</enumerationValue>
+                        <enumerationValue key="small">Small</enumerationValue>
+                    </enumerationValues>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Texts">
+                <property key="finishText" type="textTemplate" required="false">
+                    <caption>Completed</caption>
+                    <description>Read out by screen readers for a completed step</description>
+                    <translations>
+                        <translation lang="en_US">Completed</translation>
+                        <translation lang="vi_VN">Đã xong</translation>
+                    </translations>
+                </property>
+                <property key="errorText" type="textTemplate" required="false">
+                    <caption>Error</caption>
+                    <description>Read out by screen readers for a step with an error</description>
+                    <translations>
+                        <translation lang="en_US">Error</translation>
+                        <translation lang="vi_VN">Lỗi</translation>
+                    </translations>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Common">
+                <systemProperty key="Name" />
+                <systemProperty key="Visibility" />
+            </propertyGroup>
+        </propertyGroup>
+    </properties>
+</widget>

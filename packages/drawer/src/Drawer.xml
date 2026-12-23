@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<widget id="tech.ispa.element.drawer.Drawer" pluginWidget="true" needsEntityContext="true" offlineCapable="true" supportedPlatform="Web" xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>iSPA Drawer</name>
+    <description>Panel that slides in from an edge of the screen over the page</description>
+    <studioProCategory>iSPA Element</studioProCategory>
+    <studioCategory>iSPA Element</studioCategory>
+    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget#drawer</helpUrl>
+    <properties>
+        <propertyGroup caption="General">
+            <propertyGroup caption="General">
+                <property key="open" type="attribute">
+                    <caption>Open</caption>
+                    <description>The drawer is open while this attribute is true. Closing the drawer sets it to false.</description>
+                    <attributeTypes>
+                        <attributeType name="Boolean" />
+                    </attributeTypes>
+                </property>
+                <property key="title" type="textTemplate" required="false">
+                    <caption>Title</caption>
+                    <description />
+                </property>
+                <property key="content" type="widgets" required="false">
+                    <caption>Content</caption>
+                    <description>Widgets in the drawer. They are created the first time it opens.</description>
+                </property>
+                <property key="footer" type="widgets" required="false">
+                    <caption>Footer</caption>
+                    <description>Widgets that stay in view at the bottom, such as buttons</description>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Appearance">
+                <property key="placement" type="enumeration" defaultValue="right">
+                    <caption>Edge</caption>
+                    <description />
+                    <enumerationValues>
+                        <enumerationValue key="right">Right</enumerationValue>
+                        <enumerationValue key="left">Left</enumerationValue>
+                        <enumerationValue key="top">Top</enumerationValue>
+                        <enumerationValue key="bottom">Bottom</enumerationValue>
+                    </enumerationValues>
+                </property>
+                <property key="size" type="integer" defaultValue="378">
+                    <caption>Size</caption>
+                    <description>Width in px at the left and right edge, height at the top and bottom edge. The drawer never gets larger than the screen.</description>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Behaviour">
+                <property key="closable" type="boolean" defaultValue="true">
+                    <caption>Show close button</caption>
+                    <description />
+                </property>
+                <property key="maskClosable" type="boolean" defaultValue="true">
+                    <caption>Close on a click outside</caption>
+                    <description />
+                </property>
+                <property key="closeLabel" type="textTemplate" required="false">
+                    <caption>Name of the close button</caption>
+                    <description>Read out by screen readers</description>
+                    <translations>
+                        <translation lang="en_US">Close</translation>
+                        <translation lang="vi_VN">Đóng</translation>
+                    </translations>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Common">
+                <systemProperty key="Name" />
+                <systemProperty key="Visibility" />
+            </propertyGroup>
+        </propertyGroup>
+        <propertyGroup caption="Events">
+            <propertyGroup caption="Close">
+                <property key="onClose" type="action" required="false">
+                    <caption>On close</caption>
+                    <description>Runs when the user closes the drawer, after the attribute is set to false</description>
+                </property>
+            </propertyGroup>
+        </propertyGroup>
+    </properties>
+</widget>
