@@ -1,0 +1,23 @@
+{
+  "name": "widget-shared",
+  "version": "1.0.0",
+  "description": "What several widgets need: numbers, validation messages, the language and Vietnamese names.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "release": "tsc",
+    "lint": "tsc --noEmit",
+    "test": "vitest run"
+  }
+}

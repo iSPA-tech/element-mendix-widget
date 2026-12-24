@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<widget id="tech.ispa.element.tag.Tag" pluginWidget="true" needsEntityContext="true" offlineCapable="true" supportedPlatform="Web" xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>iSPA Tag</name>
+    <description>Small label for a category in a chosen colour</description>
+    <studioProCategory>iSPA Element</studioProCategory>
+    <studioCategory>iSPA Element</studioCategory>
+    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget#tag</helpUrl>
+    <properties>
+        <propertyGroup caption="General">
+            <propertyGroup caption="General">
+                <property key="text" type="textTemplate" required="false">
+                    <caption>Text</caption>
+                    <description />
+                </property>
+                <property key="colour" type="expression" required="false">
+                    <caption>Colour</caption>
+                    <description>A name such as 'blue', 'green', 'red', 'orange', 'purple', 'success', 'warning' or 'error', or a hex or rgb colour</description>
+                    <returnType type="String" />
+                </property>
+                <property key="bordered" type="boolean" defaultValue="true">
+                    <caption>Show border</caption>
+                    <description />
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Texts">
+                <property key="removeText" type="textTemplate" required="false">
+                    <caption>Name of the remove button</caption>
+                    <description>Read out by screen readers</description>
+                    <translations>
+                        <translation lang="en_US">Remove</translation>
+                        <translation lang="vi_VN">Gỡ</translation>
+                    </translations>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Common">
+                <systemProperty key="Name" />
+                <systemProperty key="Visibility" />
+            </propertyGroup>
+        </propertyGroup>
+        <propertyGroup caption="Events">
+            <propertyGroup caption="Remove">
+                <property key="onRemove" type="action" required="false">
+                    <caption>On remove</caption>
+                    <description>Adds a remove button. The action has to take the tag away.</description>
+                </property>
+            </propertyGroup>
+        </propertyGroup>
+    </properties>
+</widget>

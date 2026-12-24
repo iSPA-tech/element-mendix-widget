@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<widget id="tech.ispa.element.divider.Divider" pluginWidget="true" needsEntityContext="true" offlineCapable="true" supportedPlatform="Web" xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>iSPA Divider</name>
+    <description>Line between sections, with or without a text in it</description>
+    <studioProCategory>iSPA Element</studioProCategory>
+    <studioCategory>iSPA Element</studioCategory>
+    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget#divider</helpUrl>
+    <properties>
+        <propertyGroup caption="General">
+            <propertyGroup caption="General">
+                <property key="text" type="textTemplate" required="false">
+                    <caption>Text</caption>
+                    <description />
+                </property>
+                <property key="orientation" type="enumeration" defaultValue="center">
+                    <caption>Position of the text</caption>
+                    <description />
+                    <enumerationValues>
+                        <enumerationValue key="left">Left</enumerationValue>
+                        <enumerationValue key="center">Centre</enumerationValue>
+                        <enumerationValue key="right">Right</enumerationValue>
+                    </enumerationValues>
+                </property>
+                <property key="direction" type="enumeration" defaultValue="horizontal">
+                    <caption>Direction</caption>
+                    <description>A vertical line stands between widgets on one line and has no text</description>
+                    <enumerationValues>
+                        <enumerationValue key="horizontal">Horizontal</enumerationValue>
+                        <enumerationValue key="vertical">Vertical</enumerationValue>
+                    </enumerationValues>
+                </property>
+                <property key="dashed" type="boolean" defaultValue="false">
+                    <caption>Dashed</caption>
+                    <description />
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Common">
+                <systemProperty key="Name" />
+                <systemProperty key="Visibility" />
+            </propertyGroup>
+        </propertyGroup>
+    </properties>
+</widget>

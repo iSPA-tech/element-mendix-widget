@@ -1,8 +1,7 @@
 import { cleanup, fireEvent, render, screen } from '@testing-library/react'
 import { afterEach, expect, it, vi } from 'vitest'
 import { DatePicker } from '../src/DatePicker'
-import { outside } from '../src/limits'
-import { timeOf } from '../src/time'
+import { outside, timeOf } from 'widget-shared'
 import { preview as Preview } from '../src/DatePicker.editorPreview'
 
 afterEach(cleanup)

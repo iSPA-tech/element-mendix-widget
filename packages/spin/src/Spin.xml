@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<widget id="tech.ispa.element.spin.Spin" pluginWidget="true" needsEntityContext="true" offlineCapable="true" supportedPlatform="Web" xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>iSPA Spin</name>
+    <description>Loading ring, alone or over other widgets</description>
+    <studioProCategory>iSPA Element</studioProCategory>
+    <studioCategory>iSPA Element</studioCategory>
+    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget#spin</helpUrl>
+    <properties>
+        <propertyGroup caption="General">
+            <propertyGroup caption="General">
+                <property key="loading" type="expression" defaultValue="true" required="false">
+                    <caption>Loading</caption>
+                    <description>The ring is shown while this is true</description>
+                    <returnType type="Boolean" />
+                </property>
+                <property key="content" type="widgets" required="false">
+                    <caption>Content</caption>
+                    <description>Stays in view, dimmed and out of reach while it loads</description>
+                </property>
+                <property key="tip" type="textTemplate" required="false">
+                    <caption>Text</caption>
+                    <description>Below the ring</description>
+                </property>
+                <property key="size" type="enumeration" defaultValue="default">
+                    <caption>Size</caption>
+                    <description />
+                    <enumerationValues>
+                        <enumerationValue key="small">Small</enumerationValue>
+                        <enumerationValue key="default">Medium</enumerationValue>
+                        <enumerationValue key="large">Large</enumerationValue>
+                    </enumerationValues>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Texts">
+                <property key="loadingText" type="textTemplate" required="false">
+                    <caption>Loading</caption>
+                    <description>Read out by screen readers when there is no text</description>
+                    <translations>
+                        <translation lang="en_US">Loading</translation>
+                        <translation lang="vi_VN">Đang tải</translation>
+                    </translations>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Common">
+                <systemProperty key="Name" />
+                <systemProperty key="Visibility" />
+            </propertyGroup>
+        </propertyGroup>
+    </properties>
+</widget>

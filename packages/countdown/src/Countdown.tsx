@@ -1,7 +1,7 @@
 import type { ReactElement } from 'react'
 import { ICountdown, IspaProvider } from '@ispa-tech/element-react'
 import type { CountdownContainerProps } from '../typings/CountdownProps'
-import { language } from './language'
+import { language } from 'widget-shared'
 import './ui/Countdown.css'
 
 export function Countdown(props: CountdownContainerProps): ReactElement | null {

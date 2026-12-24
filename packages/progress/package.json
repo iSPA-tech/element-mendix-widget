@@ -1,0 +1,29 @@
+{
+  "name": "progress",
+  "widgetName": "Progress",
+  "version": "1.0.0",
+  "description": "How far a task has come, as a line or a ring.",
+  "license": "MIT",
+  "private": true,
+  "copyright": "2026 iSPA Tech",
+  "packagePath": "tech.ispa.element",
+  "config": {
+    "projectPath": "./tests/testProject",
+    "mendixHost": "http://localhost:8080",
+    "developmentPort": 3000
+  },
+  "scripts": {
+    "build": "pluggable-widgets-tools build:web",
+    "release": "pluggable-widgets-tools release:web",
+    "lint": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@ispa-tech/element-css": "^2026.12.12",
+    "@ispa-tech/element-react": "^2026.12.12",
+    "widget-shared": "workspace:*"
+  },
+  "devDependencies": {
+    "@mendix/pluggable-widgets-tools": "11.16.2"
+  }
+}

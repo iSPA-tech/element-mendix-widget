@@ -17,6 +17,7 @@
     "@types/node": "^24.19.5",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
+    "big.js": "^6.2.2",
     "jsdom": "^27.0.0",
     "mendix": "11.18.0",
     "react": "^19.3.1",

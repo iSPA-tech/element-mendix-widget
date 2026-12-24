@@ -1,7 +1,7 @@
 import { useState, type ReactElement } from 'react'
 import { ICountdown, IspaProvider } from '@ispa-tech/element-react'
 import type { CountdownPreviewProps } from '../typings/CountdownProps'
-import { language } from './language'
+import { language } from 'widget-shared'
 
 export function preview(props: CountdownPreviewProps): ReactElement {
   // The date is known only in the running app: three days from now, as an example.

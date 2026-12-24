@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<widget id="tech.ispa.element.progress.Progress" pluginWidget="true" needsEntityContext="true" offlineCapable="true" supportedPlatform="Web" xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>iSPA Progress</name>
+    <description>How far a task has come, as a line or a ring</description>
+    <studioProCategory>iSPA Element</studioProCategory>
+    <studioCategory>iSPA Element</studioCategory>
+    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget#progress</helpUrl>
+    <properties>
+        <propertyGroup caption="General">
+            <propertyGroup caption="General">
+                <property key="value" type="expression" required="true">
+                    <caption>Value</caption>
+                    <description />
+                    <returnType type="Decimal" />
+                </property>
+                <property key="maximum" type="expression" defaultValue="100" required="false">
+                    <caption>Maximum</caption>
+                    <description>The value at which the task is done</description>
+                    <returnType type="Decimal" />
+                </property>
+                <property key="colour" type="expression" required="false">
+                    <caption>Colour</caption>
+                    <description>'primary', 'success', 'warning', 'danger' or 'info'. Empty: blue, and green when the task is done.</description>
+                    <returnType type="String" />
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Appearance">
+                <property key="look" type="enumeration" defaultValue="line">
+                    <caption>Look</caption>
+                    <description />
+                    <enumerationValues>
+                        <enumerationValue key="line">Line</enumerationValue>
+                        <enumerationValue key="circle">Ring</enumerationValue>
+                    </enumerationValues>
+                </property>
+                <property key="size" type="enumeration" defaultValue="default">
+                    <caption>Size</caption>
+                    <description />
+                    <enumerationValues>
+                        <enumerationValue key="default">Default</enumerationValue>
+                        <enumerationValue key="small">Small</enumerationValue>
+                    </enumerationValues>
+                </property>
+                <property key="showPercentage" type="boolean" defaultValue="true">
+                    <caption>Show percentage</caption>
+                    <description />
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Texts">
+                <property key="label" type="textTemplate" required="false">
+                    <caption>Name</caption>
+                    <description>Read out by screen readers</description>
+                    <translations>
+                        <translation lang="en_US">Progress</translation>
+                        <translation lang="vi_VN">Tiến độ</translation>
+                    </translations>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Common">
+                <systemProperty key="Name" />
+                <systemProperty key="Visibility" />
+            </propertyGroup>
+        </propertyGroup>
+    </properties>
+</widget>

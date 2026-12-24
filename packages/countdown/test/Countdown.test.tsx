@@ -1,7 +1,7 @@
 import { act, cleanup, render, screen } from '@testing-library/react'
 import { afterEach, beforeEach, expect, it, vi } from 'vitest'
 import { Countdown } from '../src/Countdown'
-import { language } from '../src/language'
+import { language } from 'widget-shared'
 import { preview as Preview } from '../src/Countdown.editorPreview'
 
 afterEach(cleanup)

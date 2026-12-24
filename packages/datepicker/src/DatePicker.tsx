@@ -1,10 +1,7 @@
 import { useId, type ReactElement } from 'react'
 import { IDatePicker, IspaProvider } from '@ispa-tech/element-react'
 import type { DatePickerContainerProps } from '../typings/DatePickerProps'
-import { language } from './language'
-import { outside } from './limits'
-import { timeOf } from './time'
-import { VIETNAMESE } from './vietnamese'
+import { language, outside, timeOf, VIETNAMESE } from 'widget-shared'
 import './ui/DatePicker.css'
 
 export function DatePicker(props: DatePickerContainerProps): ReactElement {

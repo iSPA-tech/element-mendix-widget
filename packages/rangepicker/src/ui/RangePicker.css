@@ -1,0 +1,9 @@
+/* `dist/`: the CSS importer of the Mendix tools does not read the `exports` of a package. */
+@import "@ispa-tech/element-css/dist/tokens.css";
+@import "@ispa-tech/element-css/dist/picker.css";
+@import "@ispa-tech/element-css/dist/picker-panel.css";
+@import "@ispa-tech/element-css/dist/picker-calendar.css";
+@import "@ispa-tech/element-css/dist/picker-cell.css";
+@import "@ispa-tech/element-css/dist/picker-time.css";
+@import "@ispa-tech/element-css/dist/picker-option.css";
+@import "@ispa-tech/element-css/dist/range-picker.css";

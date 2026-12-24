@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<widget id="tech.ispa.element.copybutton.CopyButton" pluginWidget="true" needsEntityContext="true" offlineCapable="true" supportedPlatform="Web" xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>iSPA Copy Button</name>
+    <description>Button that copies a value to the clipboard and says so</description>
+    <studioProCategory>iSPA Element</studioProCategory>
+    <studioCategory>iSPA Element</studioCategory>
+    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget#copy-button</helpUrl>
+    <properties>
+        <propertyGroup caption="General">
+            <propertyGroup caption="General">
+                <property key="value" type="expression" required="true">
+                    <caption>Value</caption>
+                    <description>The text that is copied</description>
+                    <returnType type="String" />
+                </property>
+                <property key="size" type="enumeration" defaultValue="sm">
+                    <caption>Size</caption>
+                    <description />
+                    <enumerationValues>
+                        <enumerationValue key="xs">Extra small</enumerationValue>
+                        <enumerationValue key="sm">Small</enumerationValue>
+                        <enumerationValue key="base">Medium</enumerationValue>
+                    </enumerationValues>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Texts">
+                <property key="copyText" type="textTemplate" required="false">
+                    <caption>Button</caption>
+                    <description />
+                    <translations>
+                        <translation lang="en_US">Copy</translation>
+                        <translation lang="vi_VN">Sao chép</translation>
+                    </translations>
+                </property>
+                <property key="copiedText" type="textTemplate" required="false">
+                    <caption>After copying</caption>
+                    <description />
+                    <translations>
+                        <translation lang="en_US">Copied</translation>
+                        <translation lang="vi_VN">Đã sao chép</translation>
+                    </translations>
+                </property>
+                <property key="failedText" type="textTemplate" required="false">
+                    <caption>When the browser refuses</caption>
+                    <description />
+                    <translations>
+                        <translation lang="en_US">Copy failed</translation>
+                        <translation lang="vi_VN">Không sao chép được</translation>
+                    </translations>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Common">
+                <systemProperty key="Name" />
+                <systemProperty key="Visibility" />
+            </propertyGroup>
+        </propertyGroup>
+        <propertyGroup caption="Events">
+            <propertyGroup caption="Copy">
+                <property key="onCopy" type="action" required="false">
+                    <caption>On copy</caption>
+                    <description>Runs after the value is copied</description>
+                </property>
+            </propertyGroup>
+        </propertyGroup>
+    </properties>
+</widget>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<widget id="tech.ispa.element.readmore.ReadMore" pluginWidget="true" needsEntityContext="true" offlineCapable="true" supportedPlatform="Web" xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>iSPA Read More</name>
+    <description>Long text cut to a number of lines, with a button that shows the rest</description>
+    <studioProCategory>iSPA Element</studioProCategory>
+    <studioCategory>iSPA Element</studioCategory>
+    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget#read-more</helpUrl>
+    <properties>
+        <propertyGroup caption="General">
+            <propertyGroup caption="General">
+                <property key="text" type="textTemplate" required="false">
+                    <caption>Text</caption>
+                    <description />
+                </property>
+                <property key="content" type="widgets" required="false">
+                    <caption>Content</caption>
+                    <description>Below the text, or in place of it</description>
+                </property>
+                <property key="lines" type="integer" defaultValue="3">
+                    <caption>Lines</caption>
+                    <description />
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Texts">
+                <property key="moreText" type="textTemplate" required="false">
+                    <caption>Show the rest</caption>
+                    <description />
+                    <translations>
+                        <translation lang="en_US">Read more</translation>
+                        <translation lang="vi_VN">Xem thêm</translation>
+                    </translations>
+                </property>
+                <property key="lessText" type="textTemplate" required="false">
+                    <caption>Show less</caption>
+                    <description />
+                    <translations>
+                        <translation lang="en_US">Show less</translation>
+                        <translation lang="vi_VN">Thu gọn</translation>
+                    </translations>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Common">
+                <systemProperty key="Name" />
+                <systemProperty key="Visibility" />
+            </propertyGroup>
+        </propertyGroup>
+    </properties>
+</widget>

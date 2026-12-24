@@ -1,0 +1,3 @@
+/* `dist/`: the CSS importer of the Mendix tools does not read the `exports` of a package. */
+@import "@ispa-tech/element-css/dist/tokens.css";
+@import "@ispa-tech/element-css/dist/segmented.css";

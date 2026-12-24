@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<widget id="tech.ispa.element.statistic.Statistic" pluginWidget="true" needsEntityContext="true" offlineCapable="true" supportedPlatform="Web" xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>iSPA Statistic</name>
+    <description>A number with a title, formatted for the language</description>
+    <studioProCategory>iSPA Element</studioProCategory>
+    <studioCategory>iSPA Element</studioCategory>
+    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget#statistic</helpUrl>
+    <properties>
+        <propertyGroup caption="General">
+            <propertyGroup caption="General">
+                <property key="title" type="textTemplate" required="false">
+                    <caption>Title</caption>
+                    <description />
+                </property>
+                <property key="value" type="expression" required="true">
+                    <caption>Value</caption>
+                    <description />
+                    <returnType type="Decimal" />
+                </property>
+                <property key="decimals" type="integer" defaultValue="-1">
+                    <caption>Decimals</caption>
+                    <description>-1 keeps the decimals of the value, three at most</description>
+                </property>
+                <property key="prefix" type="textTemplate" required="false">
+                    <caption>Before the number</caption>
+                    <description>Such as a currency sign</description>
+                </property>
+                <property key="suffix" type="textTemplate" required="false">
+                    <caption>After the number</caption>
+                    <description>Such as a unit</description>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Texts">
+                <property key="language" type="textTemplate" required="false">
+                    <caption>Language</caption>
+                    <description>Language of the numbers, such as 'en-GB' or 'vi-VN'. Empty: the language of the page.</description>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Common">
+                <systemProperty key="Name" />
+                <systemProperty key="Visibility" />
+            </propertyGroup>
+        </propertyGroup>
+    </properties>
+</widget>

@@ -6,16 +6,41 @@ Pluggable web widgets for Mendix Studio Pro, built on [iSPA Element](https://git
 | --- | --- | --- |
 | [iSPA Action Bar](#action-bar) | `tech.ispa.element.actionbar.ActionBar` | A bar at the bottom of the window with a message and buttons |
 | [iSPA Alert](#alert) | `tech.ispa.element.alert.Alert` | A message in a status colour that can be dismissed |
+| [iSPA Avatar](#avatar) | `tech.ispa.element.avatar.Avatar` | Picture of a person or an account, with the initials when there is no picture |
+| [iSPA Avatar Group](#avatar-group) | `tech.ispa.element.avatargroup.AvatarGroup` | Overlapping pictures of the people on a task or a team, with a count of the rest |
 | [iSPA Badge](#badge) | `tech.ispa.element.badge.Badge` | A small label in a status colour |
 | [iSPA Card](#card) | `tech.ispa.element.card.Card` | A box with a title bar around other widgets |
+| [iSPA Chip Group](#chip-group) | `tech.ispa.element.chipgroup.ChipGroup` | Pills to choose one or several objects, such as a category filter |
+| [iSPA Collapse](#collapse) | `tech.ispa.element.collapse.Collapse` | Panels whose headers open and close their content |
+| [iSPA Copy Button](#copy-button) | `tech.ispa.element.copybutton.CopyButton` | Button that copies a value to the clipboard and says so |
 | [iSPA Countdown](#countdown) | `tech.ispa.element.countdown.Countdown` | The time left until a date |
 | [iSPA Date Picker](#date-picker) | `tech.ispa.element.datepicker.DatePicker` | A field for a day, week, month, quarter or year |
 | [iSPA Descriptions](#descriptions) | `tech.ispa.element.descriptions.Descriptions` | Labels and values in columns |
+| [iSPA Divider](#divider) | `tech.ispa.element.divider.Divider` | Line between sections, with or without a text in it |
 | [iSPA Drawer](#drawer) | `tech.ispa.element.drawer.Drawer` | A panel that slides in over the page |
+| [iSPA Empty](#empty) | `tech.ispa.element.empty.Empty` | Placeholder for a list or a panel with nothing in it |
+| [iSPA Input Number](#input-number) | `tech.ispa.element.inputnumber.InputNumber` | Number field with limits, a step and up and down buttons |
 | [iSPA Popover](#popover) | `tech.ispa.element.popover.Popover` | A panel beside a button, on click or hover |
+| [iSPA Progress](#progress) | `tech.ispa.element.progress.Progress` | How far a task has come, as a line or a ring |
+| [iSPA QR Code](#qr-code) | `tech.ispa.element.qrcode.QrCode` | QR code of a link or a short text |
+| [iSPA Range Picker](#range-picker) | `tech.ispa.element.rangepicker.RangePicker` | Field that chooses the first and the last day of a period |
+| [iSPA Rate](#rate) | `tech.ispa.element.rate.Rate` | Row of stars that shows a score or lets the user give one |
+| [iSPA Rating Summary](#rating-summary) | `tech.ispa.element.ratingsummary.RatingSummary` | The average score, the number of reviews and a bar for each number of stars |
+| [iSPA Read More](#read-more) | `tech.ispa.element.readmore.ReadMore` | Long text cut to a number of lines, with a button that shows the rest |
+| [iSPA Result](#result) | `tech.ispa.element.result.Result` | Outcome of an action, with an icon, a title, a line of text and buttons |
+| [iSPA Segmented](#segmented) | `tech.ispa.element.segmented.Segmented` | Row of options for an enumeration or a Boolean, with the chosen one marked |
+| [iSPA Skeleton](#skeleton) | `tech.ispa.element.skeleton.Skeleton` | Grey lines in place of widgets that are being loaded |
+| [iSPA Slider](#slider) | `tech.ispa.element.slider.Slider` | Handle on a line that chooses a number |
+| [iSPA Spin](#spin) | `tech.ispa.element.spin.Spin` | Loading ring, alone or over other widgets |
+| [iSPA Statistic](#statistic) | `tech.ispa.element.statistic.Statistic` | A number with a title, formatted for the language |
 | [iSPA Steps](#steps) | `tech.ispa.element.steps.Steps` | How far a process is, such as an approval |
+| [iSPA Switch](#switch) | `tech.ispa.element.switch.Switch` | On and off control for a Boolean |
+| [iSPA Tag](#tag) | `tech.ispa.element.tag.Tag` | Small label for a category in a chosen colour |
+| [iSPA Time Picker](#time-picker) | `tech.ispa.element.timepicker.TimePicker` | Field that chooses a time of day |
 | [iSPA Timeline](#timeline) | `tech.ispa.element.timeline.Timeline` | Events in order, each with a dot on a line |
+| [iSPA Tooltip](#tooltip) | `tech.ispa.element.tooltip.Tooltip` | Short text beside a widget on hover and keyboard focus |
 | [iSPA Tree](#tree) | `tech.ispa.element.tree.Tree` | Nested objects that open and close, with selection |
+| [iSPA Usage Meter](#usage-meter) | `tech.ispa.element.usagemeter.UsageMeter` | A bar split into parts that shows how much of a limit is used |
 
 The widgets are built with the Mendix 11.16 widget tools and React 19. They have unit tests and run in Chromium with Mendix properties replaced by test values. They have not been checked in Studio Pro yet.
 
@@ -53,6 +78,28 @@ The bar stays at the bottom of the window and lies over the page. Leave some roo
 
 Screen readers read a `'warning'` or `'danger'` alert out at once, and the others when they are free.
 
+## Avatar
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Name | Text template | Read out by screen readers. Its initials show when there is no picture. |
+| Picture | Image | |
+| Address of the picture | Expression, String | Used when no picture is chosen above |
+| Size | Enumeration | Small, Medium, Large or Number of pixels |
+| Pixels | Integer | Only with the size "Number of pixels" |
+| Shape | Enumeration | Round or Square |
+
+## Avatar Group
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Data source | List | One object for each person |
+| Name | Text template | |
+| Address of the picture | Expression, String | Empty: the initials of the name |
+| People shown | Integer | The others are counted at the end |
+| Size | Enumeration | Small, Medium or Large |
+| Texts | Text template | Name of the group and The other people |
+
 ## Badge
 
 | Property | Type | Description |
@@ -80,6 +127,41 @@ if $currentObject/Status = Shop.OrderStatus.Paid then 'success' else 'warning'
 | Loading | Expression, Boolean | Shows grey lines in place of the content while this is true |
 | Size | Enumeration | Default or Small |
 | Show border | Boolean | |
+
+## Chip Group
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Data source | List | One pill for each object |
+| Text | Text template | |
+| Selection | Selection | |
+| Name of the group | Text template | |
+| Name only for screen readers | Boolean | |
+| Size | Enumeration | Small or Medium |
+| Use several rows | Boolean | Off: one row that scrolls sideways |
+| On change | Action | |
+
+Use the selection of this widget as the filter of a list, or read it in the action.
+
+## Collapse
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Panels | List of items | See below |
+| One panel at a time | Boolean | |
+| Look | Enumeration | With border, Without border or Plain |
+| Size | Enumeration | Small, Medium or Large |
+
+Each panel has a **Header**, a text at the **End of the header**, **Content** (created the first time the panel opens, and kept after that), and expressions for **Open at the start** and **Visible**.
+
+## Copy Button
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Value | Expression, String | The text that is copied |
+| Size | Enumeration | Extra small, Small or Medium |
+| On copy | Action | Runs after the value is copied |
+| Texts | Text template | Button, After copying and When the browser refuses |
 
 ## Countdown
 
@@ -124,6 +206,15 @@ The date can also be typed in the format of the field. The field shows the valid
 
 Each item has a **Label**, a **Value** (text template), **Content** (widgets below the value, or in place of it), the number of **Columns** it takes and an expression for **Visible**.
 
+## Divider
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Text | Text template | |
+| Position of the text | Enumeration | Left, Centre or Right |
+| Direction | Enumeration | Horizontal or Vertical. A vertical line stands between widgets on one line and has no text |
+| Dashed | Boolean | |
+
 ## Drawer
 
 | Property | Type | Description |
@@ -142,6 +233,34 @@ Use an attribute of a non-persistable helper object for **Open**. The user needs
 
 The drawer is a native modal dialog, and the browser draws it above everything else. A pop-up page or a message box of Mendix that opens from the drawer is behind it, so set the attribute to false first.
 
+## Empty
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Title | Text template | |
+| Text | Text template | One sentence on why it is empty or what to do next |
+| Button | Widgets | Below the text |
+| Small | Boolean | |
+
+## Input Number
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Attribute | Attribute, Integer, Long or Decimal | |
+| Minimum | Expression, Decimal | |
+| Maximum | Expression, Decimal | |
+| Step | Expression, Decimal | |
+| Decimals | Integer | Set it for a Decimal attribute. -1 keeps the decimals as they are typed. |
+| Placeholder | Text template | |
+| Look | Enumeration | Buttons in the field or Minus and plus beside the field |
+| Size | Enumeration | Small, Medium or Large |
+| Before the field | Text template | Such as a currency sign |
+| After the field | Text template | Such as a unit |
+| On change | Action | |
+| Texts | Text template | Up button and Down button |
+
+A number outside the limits becomes the nearest limit. The arrow keys change the number by one step.
+
 ## Popover
 
 | Property | Type | Description |
@@ -153,6 +272,153 @@ The drawer is a native modal dialog, and the browser draws it above everything e
 | Placement | Enumeration | The panel moves to the other side when there is no room |
 
 Escape and a click outside close the panel.
+
+## Progress
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Value | Expression, Decimal | |
+| Maximum | Expression, Decimal | The value at which the task is done |
+| Colour | Expression, String | `'primary'`, `'success'`, `'warning'`, `'danger'` or `'info'`. Empty: blue, and green when the task is done. |
+| Look | Enumeration | Line or Ring |
+| Size | Enumeration | Default or Small |
+| Show percentage | Boolean | |
+| Texts | Text template | Name |
+
+## QR Code
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Value | Expression, String | The link or the text in the code |
+| Name | Text template | Read out by screen readers |
+| Show download button | Boolean | |
+| Size (px) | Integer | |
+| Error correction | Enumeration | Low, Medium, High or Highest. A higher level can still be read when a part of the code is covered |
+| Colour | Enumeration | Text colour or Primary colour |
+| Texts | Text template | Download button and Value too long |
+
+## Range Picker
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Start | Attribute, Date and time | Gets the first day of the first period |
+| End | Attribute, Date and time | Gets the first day of the last period |
+| Choose a | Enumeration | Day, Week, Month, Quarter or Year |
+| With time | Boolean | Hours and minutes beside the calendar. Only for a day. |
+| Format | String | Such as DD/MM/YYYY or DD/MM/YYYY HH:mm. Empty: YYYY-MM-DD, and the like for the other choices. |
+| First day | Expression, Date and time | Days before it cannot be chosen |
+| Last day | Expression, Date and time | Days after it cannot be chosen |
+| Size | Enumeration | Small, Medium or Large |
+| Show clear button | Boolean | |
+| Language | Text template | Language of the names of months and days, such as `'en-GB'` or `'vi-VN'`. Empty: the language of the page. |
+| On change | Action | Runs once, after both attributes are set |
+| Texts | Text template | Start, End, Now, OK, Clear and Calendar |
+
+Both attributes hold the start of a day: a period from 1 to 3 December ends on 3 December at 00:00. Compare with the day after it to include all of the last day. It works in the time zone of the browser.
+
+## Rate
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Attribute | Attribute, Integer, Long or Decimal | |
+| Stars | Integer | |
+| Half stars | Boolean | Only for a Decimal attribute |
+| Can be cleared | Boolean | A second click on the same star sets the score to 0 |
+| On change | Action | |
+| Texts | Text template | Score |
+
+The label and the editability come from Studio Pro, and the validation message of the attribute is shown.
+
+## Rating Summary
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Average | Expression, Decimal | |
+| Number of reviews | Expression, Integer | |
+| 5 stars | Expression, Integer | |
+| 4 stars | Expression, Integer | |
+| 3 stars | Expression, Integer | |
+| 2 stars | Expression, Integer | |
+| 1 star | Expression, Integer | |
+| Attribute of the filter | Attribute, Integer or Long | Optional. A click on a row sets it to the number of stars, and a second click empties it. |
+| Language | Text template | Language of the numbers, such as `'en-GB'` or `'vi-VN'`. Empty: the language of the page. |
+| On filter | Action | |
+| Texts | Text template | Number of reviews and Name of a row |
+
+## Read More
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Text | Text template | |
+| Content | Widgets | Below the text, or in place of it |
+| Lines | Integer | |
+| Texts | Text template | Show the rest and Show less |
+
+## Result
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Status | Expression, String | `'success'`, `'info'`, `'warning'` or `'error'`. Any other value shows as `'info'`. |
+| Title | Text template | |
+| Text | Text template | |
+| Buttons | Widgets | |
+| Content | Widgets | In a box below the buttons |
+
+## Segmented
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Attribute | Attribute, Enumeration or Boolean | Best with two to five values |
+| Size | Enumeration | Small or Medium |
+| On change | Action | |
+
+The names of the values are the captions of the enumeration in the language of the user.
+
+## Skeleton
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Loading | Expression, Boolean | The lines are shown while this is true |
+| Content | Widgets | Shown when the loading is done |
+| Lines | Integer | |
+| Show a round picture | Boolean | |
+| Texts | Text template | Loading |
+
+## Slider
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Attribute | Attribute, Integer, Long or Decimal | |
+| Minimum | Expression, Decimal | |
+| Maximum | Expression, Decimal | |
+| Step | Expression, Decimal | |
+| Show value | Boolean | |
+| On change | Action | |
+
+The attribute is set when the user lets go of the handle or the key, so the action does not run on each step.
+
+## Spin
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Loading | Expression, Boolean | The ring is shown while this is true |
+| Content | Widgets | Stays in view, dimmed and out of reach while it loads |
+| Text | Text template | Below the ring |
+| Size | Enumeration | Small, Medium or Large |
+| Texts | Text template | Loading |
+
+Without content the ring stands alone, and nothing is shown when the loading is done.
+
+## Statistic
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Title | Text template | |
+| Value | Expression, Decimal | |
+| Decimals | Integer | -1 keeps the decimals of the value, three at most |
+| Before the number | Text template | Such as a currency sign |
+| After the number | Text template | Such as a unit |
+| Language | Text template | Language of the numbers, such as `'en-GB'` or `'vi-VN'`. Empty: the language of the page. |
 
 ## Steps
 
@@ -175,6 +441,45 @@ else ''
 
 The steps stand below each other where there is less than 448 px of room.
 
+## Switch
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Attribute | Attribute, Boolean | |
+| Text when on | Text template | Beside the switch |
+| Text when off | Text template | Beside the switch |
+| Size | Enumeration | Small or Default |
+| Colour when on | Enumeration | Green, Primary, Info, Warning or Danger |
+| Show check and cross | Boolean | |
+| On change | Action | |
+
+## Tag
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Text | Text template | |
+| Colour | Expression, String | A name such as `'blue'`, `'green'`, `'red'`, `'orange'`, `'purple'`, `'success'`, `'warning'` or `'error'`, or a hex or rgb colour |
+| Show border | Boolean | |
+| On remove | Action | Adds a remove button. The action has to take the tag away. |
+| Texts | Text template | Name of the remove button |
+
+## Time Picker
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Attribute | Attribute, Date and time | The day of the attribute stays. Without a value it becomes today. |
+| Format | String | Such as HH:mm, HH:mm:ss or hh:mm A |
+| Placeholder | Text template | |
+| Hours | Integer | |
+| Minutes | Integer | |
+| Seconds | Integer | |
+| Size | Enumeration | Small, Medium or Large |
+| Show clear button | Boolean | |
+| On change | Action | |
+| Texts | Text template | Now, OK and Clear |
+
+The time can also be typed. It works in the time zone of the browser.
+
 ## Timeline
 
 | Property | Type | Description |
@@ -186,6 +491,16 @@ The steps stand below each other where there is less than 448 px of room.
 | Follow the scroll | Boolean | The line fills and the events light up while the user scrolls past them. The colours of the events are not used then. For users who asked for less motion, all events are lit. |
 | Name of the list | Text template | Read out by screen readers, for example "Order history" |
 | Text without events | Text template | Shown when the data source has no objects |
+
+## Tooltip
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Widget | Widgets | The widget the text belongs to. Use a button or a link, so that it can be reached with the keyboard. |
+| Text | Text template | |
+| Placement | Enumeration | Top, Top, start, Top, end, Bottom, Bottom, start, Bottom, end, Left or Right. The text moves to the other side when there is no room |
+
+The text also shows on a disabled button, for example to say why it is disabled.
 
 ## Tree
 
@@ -210,6 +525,20 @@ $currentObject/Shop.Category_Parent/Shop.Category/Code
 ```
 
 The arrow keys move through the tree, open and close.
+
+## Usage Meter
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Parts | List of items | See below |
+| Title | Text template | |
+| Limit | Expression, Decimal | |
+| Unit | Text template | Written after the numbers, such as GB |
+| Warn from (%) | Integer | The part of the limit from which the meter warns |
+| Language | Text template | Language of the numbers, such as `'en-GB'` or `'vi-VN'`. Empty: the language of the page. |
+| Texts | Text template | Used, Near the limit and At the limit |
+
+Each part has a **Label**, a **Value** and a **Colour**.
 
 ## Colours
 

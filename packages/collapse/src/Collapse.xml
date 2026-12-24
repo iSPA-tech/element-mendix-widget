@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<widget id="tech.ispa.element.collapse.Collapse" pluginWidget="true" needsEntityContext="true" offlineCapable="true" supportedPlatform="Web" xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>iSPA Collapse</name>
+    <description>Panels whose headers open and close their content</description>
+    <studioProCategory>iSPA Element</studioProCategory>
+    <studioCategory>iSPA Element</studioCategory>
+    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget#collapse</helpUrl>
+    <properties>
+        <propertyGroup caption="General">
+            <propertyGroup caption="Panels">
+                <property key="panels" type="object" isList="true">
+                    <caption>Panels</caption>
+                    <description />
+                    <properties>
+                        <propertyGroup caption="Panel">
+                            <property key="header" type="textTemplate" required="false">
+                                <caption>Header</caption>
+                                <description />
+                            </property>
+                            <property key="extra" type="textTemplate" required="false">
+                                <caption>End of the header</caption>
+                                <description />
+                            </property>
+                            <property key="content" type="widgets" required="false">
+                                <caption>Content</caption>
+                                <description>Created the first time the panel opens, and kept after that</description>
+                            </property>
+                            <property key="openAtStart" type="expression" defaultValue="false" required="false">
+                                <caption>Open at the start</caption>
+                                <description />
+                                <returnType type="Boolean" />
+                            </property>
+                            <property key="visible" type="expression" defaultValue="true" required="false">
+                                <caption>Visible</caption>
+                                <description />
+                                <returnType type="Boolean" />
+                            </property>
+                        </propertyGroup>
+                    </properties>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="General">
+                <property key="accordion" type="boolean" defaultValue="false">
+                    <caption>One panel at a time</caption>
+                    <description />
+                </property>
+                <property key="look" type="enumeration" defaultValue="bordered">
+                    <caption>Look</caption>
+                    <description />
+                    <enumerationValues>
+                        <enumerationValue key="bordered">With border</enumerationValue>
+                        <enumerationValue key="borderless">Without border</enumerationValue>
+                        <enumerationValue key="ghost">Plain</enumerationValue>
+                    </enumerationValues>
+                </property>
+                <property key="size" type="enumeration" defaultValue="base">
+                    <caption>Size</caption>
+                    <description />
+                    <enumerationValues>
+                        <enumerationValue key="xs">Small</enumerationValue>
+                        <enumerationValue key="base">Medium</enumerationValue>
+                        <enumerationValue key="lg">Large</enumerationValue>
+                    </enumerationValues>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Common">
+                <systemProperty key="Name" />
+                <systemProperty key="Visibility" />
+            </propertyGroup>
+        </propertyGroup>
+    </properties>
+</widget>

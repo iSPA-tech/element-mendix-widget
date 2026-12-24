@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<widget id="tech.ispa.element.avatargroup.AvatarGroup" pluginWidget="true" needsEntityContext="true" offlineCapable="true" supportedPlatform="Web" xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>iSPA Avatar Group</name>
+    <description>Overlapping pictures of the people on a task or a team, with a count of the rest</description>
+    <studioProCategory>iSPA Element</studioProCategory>
+    <studioCategory>iSPA Element</studioCategory>
+    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget#avatar-group</helpUrl>
+    <properties>
+        <propertyGroup caption="General">
+            <propertyGroup caption="People">
+                <property key="data" type="datasource" isList="true">
+                    <caption>Data source</caption>
+                    <description>One object for each person</description>
+                </property>
+                <property key="personName" type="textTemplate" dataSource="data">
+                    <caption>Name</caption>
+                    <description />
+                </property>
+                <property key="pictureUrl" type="expression" dataSource="data" required="false">
+                    <caption>Address of the picture</caption>
+                    <description>Empty: the initials of the name</description>
+                    <returnType type="String" />
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Appearance">
+                <property key="max" type="integer" defaultValue="4">
+                    <caption>People shown</caption>
+                    <description>The others are counted at the end</description>
+                </property>
+                <property key="size" type="enumeration" defaultValue="default">
+                    <caption>Size</caption>
+                    <description />
+                    <enumerationValues>
+                        <enumerationValue key="small">Small</enumerationValue>
+                        <enumerationValue key="default">Medium</enumerationValue>
+                        <enumerationValue key="large">Large</enumerationValue>
+                    </enumerationValues>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Texts">
+                <property key="groupLabel" type="textTemplate" required="false">
+                    <caption>Name of the group</caption>
+                    <description>Read out by screen readers</description>
+                    <translations>
+                        <translation lang="en_US">Members</translation>
+                        <translation lang="vi_VN">Thành viên</translation>
+                    </translations>
+                </property>
+                <property key="moreText" type="textTemplate" required="false">
+                    <caption>The other people</caption>
+                    <description>Read out by screen readers. [count] and [names] are replaced.</description>
+                    <translations>
+                        <translation lang="en_US">[count] more: [names]</translation>
+                        <translation lang="vi_VN">[count] người nữa: [names]</translation>
+                    </translations>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Common">
+                <systemProperty key="Name" />
+                <systemProperty key="Visibility" />
+            </propertyGroup>
+        </propertyGroup>
+    </properties>
+</widget>
