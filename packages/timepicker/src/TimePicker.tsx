@@ -1,13 +1,8 @@
 import type { ReactElement } from 'react'
 import { ITimePicker, IspaProvider } from '@ispa-tech/element-react'
-import { language, texts, useFieldMessage, VIETNAMESE } from 'widget-shared'
+import { language, texts, useFieldMessage, VIETNAMESE, withTime } from 'widget-shared'
 import type { TimePickerContainerProps } from '../typings/TimePickerProps'
 import './ui/TimePicker.css'
-
-/** The day of the first date with the time of the second one. */
-export function withTime(day: Date, time: Date): Date {
-  return new Date(day.getFullYear(), day.getMonth(), day.getDate(), time.getHours(), time.getMinutes(), time.getSeconds())
-}
 
 export function TimePicker(props: TimePickerContainerProps): ReactElement {
   const { id, tabIndex, value, format, placeholder, hourStep, minuteStep, secondStep, size, clearable } = props

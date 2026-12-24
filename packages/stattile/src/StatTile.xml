@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<widget id="tech.ispa.element.stattile.StatTile" pluginWidget="true" needsEntityContext="true" offlineCapable="true" supportedPlatform="Web" xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>iSPA Stat Tile</name>
+    <description>A figure for a dashboard, with its change, a status and a limit</description>
+    <studioProCategory>iSPA Element</studioProCategory>
+    <studioCategory>iSPA Element</studioCategory>
+    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget/blob/main/README.md</helpUrl>
+    <properties>
+        <propertyGroup caption="General">
+            <propertyGroup caption="General">
+                <property key="label" type="textTemplate" required="false">
+                    <caption>Label</caption>
+                    <description />
+                </property>
+                <property key="value" type="expression" required="true">
+                    <caption>Value</caption>
+                    <description />
+                    <returnType type="Decimal" />
+                </property>
+                <property key="format" type="enumeration" defaultValue="number">
+                    <caption>Format</caption>
+                    <description />
+                    <enumerationValues>
+                        <enumerationValue key="number">Number</enumerationValue>
+                        <enumerationValue key="currency">Currency</enumerationValue>
+                        <enumerationValue key="percent">Percent</enumerationValue>
+                    </enumerationValues>
+                </property>
+                <property key="decimals" type="integer" defaultValue="0">
+                    <caption>Decimals</caption>
+                    <description>Only for the format "Number"</description>
+                </property>
+                <property key="currency" type="string" defaultValue="VND" required="false">
+                    <caption>Currency</caption>
+                    <description>Such as VND, USD or EUR. Only for the format "Currency".</description>
+                </property>
+                <property key="compact" type="boolean" defaultValue="true">
+                    <caption>Short large numbers</caption>
+                    <description>From one million up, such as 192.9M</description>
+                </property>
+                <property key="unit" type="textTemplate" required="false">
+                    <caption>After the value</caption>
+                    <description>Such as a unit or / 1,000</description>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Change">
+                <property key="change" type="expression" required="false">
+                    <caption>Change (%)</caption>
+                    <description>Empty: worked out from the earlier value</description>
+                    <returnType type="Decimal" />
+                </property>
+                <property key="previous" type="expression" required="false">
+                    <caption>Earlier value</caption>
+                    <description />
+                    <returnType type="Decimal" />
+                </property>
+                <property key="lowerIsBetter" type="boolean" defaultValue="false">
+                    <caption>Lower is better</caption>
+                    <description>An increase is red and a decrease is green</description>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Status">
+                <property key="colour" type="expression" required="false">
+                    <caption>Colour</caption>
+                    <description>'warning' or 'danger' for a figure that needs attention, 'success' or 'info' for the status text. Empty: neutral.</description>
+                    <returnType type="String" />
+                </property>
+                <property key="status" type="textTemplate" required="false">
+                    <caption>Status text</caption>
+                    <description />
+                </property>
+                <property key="meter" type="expression" required="false">
+                    <caption>Filled part (%)</caption>
+                    <description>A thin bar from 0 to 100, such as how much of a limit is used</description>
+                    <returnType type="Decimal" />
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Content">
+                <property key="description" type="textTemplate" required="false">
+                    <caption>Text</caption>
+                    <description>At the bottom</description>
+                </property>
+                <property key="chart" type="widgets" required="false">
+                    <caption>Chart</caption>
+                    <description>Below the value, such as a small line chart</description>
+                </property>
+                <property key="loading" type="expression" defaultValue="false" required="false">
+                    <caption>Loading</caption>
+                    <description />
+                    <returnType type="Boolean" />
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Texts">
+                <property key="language" type="textTemplate" required="false">
+                    <caption>Language</caption>
+                    <description>Language of the numbers, such as 'en-GB' or 'vi-VN'. Empty: the language of the page.</description>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Common">
+                <systemProperty key="Name" />
+                <systemProperty key="Visibility" />
+            </propertyGroup>
+        </propertyGroup>
+        <propertyGroup caption="Events">
+            <propertyGroup caption="Click">
+                <property key="onClick" type="action" required="false">
+                    <caption>On click</caption>
+                    <description>Makes the whole tile a button</description>
+                </property>
+            </propertyGroup>
+        </propertyGroup>
+    </properties>
+</widget>

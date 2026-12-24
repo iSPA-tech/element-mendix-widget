@@ -77,6 +77,22 @@ importers:
         specifier: 11.16.2
         version: 11.16.2(@jest/transform@30.5.2)(@jest/types@30.5.1)(@types/babel__core@7.20.5)(@types/node@26.6.12)(jest-util@30.5.1)(picomatch@4.0.7)(react-dom@19.3.1(react@19.3.1))(react-native@0.89.1(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)
 
+  packages/attentionstrip:
+    dependencies:
+      '@ispa-tech/element-css':
+        specifier: file:../../.local/css.tgz
+        version: file:.local/css.tgz
+      '@ispa-tech/element-react':
+        specifier: file:../../.local/react.tgz
+        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      widget-shared:
+        specifier: workspace:*
+        version: link:../../shared
+    devDependencies:
+      '@mendix/pluggable-widgets-tools':
+        specifier: 11.16.2
+        version: 11.16.2(@jest/transform@30.5.2)(@jest/types@30.5.1)(@types/babel__core@7.20.5)(@types/node@26.6.12)(jest-util@30.5.1)(picomatch@4.0.7)(react-dom@19.3.1(react@19.3.1))(react-native@0.89.1(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)
+
   packages/avatar:
     dependencies:
       '@ispa-tech/element-css':
@@ -117,6 +133,38 @@ importers:
       '@ispa-tech/element-react':
         specifier: file:../../.local/react.tgz
         version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+    devDependencies:
+      '@mendix/pluggable-widgets-tools':
+        specifier: 11.16.2
+        version: 11.16.2(@jest/transform@30.5.2)(@jest/types@30.5.1)(@types/babel__core@7.20.5)(@types/node@26.6.12)(jest-util@30.5.1)(picomatch@4.0.7)(react-dom@19.3.1(react@19.3.1))(react-native@0.89.1(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)
+
+  packages/badgecount:
+    dependencies:
+      '@ispa-tech/element-css':
+        specifier: file:../../.local/css.tgz
+        version: file:.local/css.tgz
+      '@ispa-tech/element-react':
+        specifier: file:../../.local/react.tgz
+        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      widget-shared:
+        specifier: workspace:*
+        version: link:../../shared
+    devDependencies:
+      '@mendix/pluggable-widgets-tools':
+        specifier: 11.16.2
+        version: 11.16.2(@jest/transform@30.5.2)(@jest/types@30.5.1)(@types/babel__core@7.20.5)(@types/node@26.6.12)(jest-util@30.5.1)(picomatch@4.0.7)(react-dom@19.3.1(react@19.3.1))(react-native@0.89.1(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)
+
+  packages/breadcrumb:
+    dependencies:
+      '@ispa-tech/element-css':
+        specifier: file:../../.local/css.tgz
+        version: file:.local/css.tgz
+      '@ispa-tech/element-react':
+        specifier: file:../../.local/react.tgz
+        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      widget-shared:
+        specifier: workspace:*
+        version: link:../../shared
     devDependencies:
       '@mendix/pluggable-widgets-tools':
         specifier: 11.16.2
@@ -254,6 +302,22 @@ importers:
         specifier: 11.16.2
         version: 11.16.2(@jest/transform@30.5.2)(@jest/types@30.5.1)(@types/babel__core@7.20.5)(@types/node@26.6.12)(jest-util@30.5.1)(picomatch@4.0.7)(react-dom@19.3.1(react@19.3.1))(react-native@0.89.1(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)
 
+  packages/editabletext:
+    dependencies:
+      '@ispa-tech/element-css':
+        specifier: file:../../.local/css.tgz
+        version: file:.local/css.tgz
+      '@ispa-tech/element-react':
+        specifier: file:../../.local/react.tgz
+        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      widget-shared:
+        specifier: workspace:*
+        version: link:../../shared
+    devDependencies:
+      '@mendix/pluggable-widgets-tools':
+        specifier: 11.16.2
+        version: 11.16.2(@jest/transform@30.5.2)(@jest/types@30.5.1)(@types/babel__core@7.20.5)(@types/node@26.6.12)(jest-util@30.5.1)(picomatch@4.0.7)(react-dom@19.3.1(react@19.3.1))(react-native@0.89.1(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)
+
   packages/empty:
     dependencies:
       '@ispa-tech/element-css':
@@ -278,6 +342,35 @@ importers:
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
+    devDependencies:
+      '@mendix/pluggable-widgets-tools':
+        specifier: 11.16.2
+        version: 11.16.2(@jest/transform@30.5.2)(@jest/types@30.5.1)(@types/babel__core@7.20.5)(@types/node@26.6.12)(jest-util@30.5.1)(picomatch@4.0.7)(react-dom@19.3.1(react@19.3.1))(react-native@0.89.1(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)
+
+  packages/lightbox:
+    dependencies:
+      '@ispa-tech/element-css':
+        specifier: file:../../.local/css.tgz
+        version: file:.local/css.tgz
+      '@ispa-tech/element-react':
+        specifier: file:../../.local/react.tgz
+        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      widget-shared:
+        specifier: workspace:*
+        version: link:../../shared
+    devDependencies:
+      '@mendix/pluggable-widgets-tools':
+        specifier: 11.16.2
+        version: 11.16.2(@jest/transform@30.5.2)(@jest/types@30.5.1)(@types/babel__core@7.20.5)(@types/node@26.6.12)(jest-util@30.5.1)(picomatch@4.0.7)(react-dom@19.3.1(react@19.3.1))(react-native@0.89.1(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)
+
+  packages/popconfirm:
+    dependencies:
+      '@ispa-tech/element-css':
+        specifier: file:../../.local/css.tgz
+        version: file:.local/css.tgz
+      '@ispa-tech/element-react':
+        specifier: file:../../.local/react.tgz
+        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
     devDependencies:
       '@mendix/pluggable-widgets-tools':
         specifier: 11.16.2
@@ -482,6 +575,38 @@ importers:
         specifier: 11.16.2
         version: 11.16.2(@jest/transform@30.5.2)(@jest/types@30.5.1)(@types/babel__core@7.20.5)(@types/node@26.6.12)(jest-util@30.5.1)(picomatch@4.0.7)(react-dom@19.3.1(react@19.3.1))(react-native@0.89.1(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)
 
+  packages/statstrip:
+    dependencies:
+      '@ispa-tech/element-css':
+        specifier: file:../../.local/css.tgz
+        version: file:.local/css.tgz
+      '@ispa-tech/element-react':
+        specifier: file:../../.local/react.tgz
+        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      widget-shared:
+        specifier: workspace:*
+        version: link:../../shared
+    devDependencies:
+      '@mendix/pluggable-widgets-tools':
+        specifier: 11.16.2
+        version: 11.16.2(@jest/transform@30.5.2)(@jest/types@30.5.1)(@types/babel__core@7.20.5)(@types/node@26.6.12)(jest-util@30.5.1)(picomatch@4.0.7)(react-dom@19.3.1(react@19.3.1))(react-native@0.89.1(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)
+
+  packages/stattile:
+    dependencies:
+      '@ispa-tech/element-css':
+        specifier: file:../../.local/css.tgz
+        version: file:.local/css.tgz
+      '@ispa-tech/element-react':
+        specifier: file:../../.local/react.tgz
+        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      widget-shared:
+        specifier: workspace:*
+        version: link:../../shared
+    devDependencies:
+      '@mendix/pluggable-widgets-tools':
+        specifier: 11.16.2
+        version: 11.16.2(@jest/transform@30.5.2)(@jest/types@30.5.1)(@types/babel__core@7.20.5)(@types/node@26.6.12)(jest-util@30.5.1)(picomatch@4.0.7)(react-dom@19.3.1(react@19.3.1))(react-native@0.89.1(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)
+
   packages/steps:
     dependencies:
       '@ispa-tech/element-css':
@@ -541,6 +666,38 @@ importers:
         version: 11.16.2(@jest/transform@30.5.2)(@jest/types@30.5.1)(@types/babel__core@7.20.5)(@types/node@26.6.12)(jest-util@30.5.1)(picomatch@4.0.7)(react-dom@19.3.1(react@19.3.1))(react-native@0.89.1(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)
 
   packages/timepicker:
+    dependencies:
+      '@ispa-tech/element-css':
+        specifier: file:../../.local/css.tgz
+        version: file:.local/css.tgz
+      '@ispa-tech/element-react':
+        specifier: file:../../.local/react.tgz
+        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      widget-shared:
+        specifier: workspace:*
+        version: link:../../shared
+    devDependencies:
+      '@mendix/pluggable-widgets-tools':
+        specifier: 11.16.2
+        version: 11.16.2(@jest/transform@30.5.2)(@jest/types@30.5.1)(@types/babel__core@7.20.5)(@types/node@26.6.12)(jest-util@30.5.1)(picomatch@4.0.7)(react-dom@19.3.1(react@19.3.1))(react-native@0.89.1(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)
+
+  packages/timerangepicker:
+    dependencies:
+      '@ispa-tech/element-css':
+        specifier: file:../../.local/css.tgz
+        version: file:.local/css.tgz
+      '@ispa-tech/element-react':
+        specifier: file:../../.local/react.tgz
+        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      widget-shared:
+        specifier: workspace:*
+        version: link:../../shared
+    devDependencies:
+      '@mendix/pluggable-widgets-tools':
+        specifier: 11.16.2
+        version: 11.16.2(@jest/transform@30.5.2)(@jest/types@30.5.1)(@types/babel__core@7.20.5)(@types/node@26.6.12)(jest-util@30.5.1)(picomatch@4.0.7)(react-dom@19.3.1(react@19.3.1))(react-native@0.89.1(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)
+
+  packages/togglebutton:
     dependencies:
       '@ispa-tech/element-css':
         specifier: file:../../.local/css.tgz
@@ -1461,15 +1618,15 @@ packages:
     engines: {node: '>=12'}
 
   '@ispa-tech/element-core@file:.local/core.tgz':
-    resolution: {integrity: sha512-7lgZlcF4MvBA8Kwxh3GO08QWh4ALO0bjMZchyz0sT4RJRDasLLR7+pG8eCy40YoxMShiyiA3gpEMOeaoYPUWEA==, tarball: file:.local/core.tgz}
+    resolution: {integrity: sha512-2H3IWCmYR3zNEKycb1k+GxOA5ro3amLDCH9h7ViYTByI0BfaOj4E/ndSVm2nNtiNI1KI+9ZnpKOlKYvXfjnRJw==, tarball: file:.local/core.tgz}
     version: 2026.12.11
 
   '@ispa-tech/element-css@file:.local/css.tgz':
-    resolution: {integrity: sha512-XL2uBBiwxwxCuZs+b4/nDD7ACeQnUpR1gnkaaW7/UTupLFiwdJr7PnUGjPCFSYjBTcT0JPTpg6xUNDNvWj2Yow==, tarball: file:.local/css.tgz}
+    resolution: {integrity: sha512-B4S5ZYlR8N2z1lPE8cwXlOt33Ui0J09GdPq8+Xz6FsfaIKVavpFIZARzDyNlod+NZsYoYXfVoRoq+oZXZWtH2w==, tarball: file:.local/css.tgz}
     version: 2026.12.11
 
   '@ispa-tech/element-react@file:.local/react.tgz':
-    resolution: {integrity: sha512-WeA2LnuMM8hptqIFoLouf/u6zc4+he8WDRSo3VTQkwzmuCArfm8PrmG69e5WzJf2DX99a0DCNVT9tEg4Ed+NVA==, tarball: file:.local/react.tgz}
+    resolution: {integrity: sha512-6bTvmbHLHYFjODvfL4uodEgzFsfYWkRnmxRDTY5sEO2qa4OCnz2Vp0DXG7mb8PwE2Io9y1MTFlfJxilXW5hiWQ==, tarball: file:.local/react.tgz}
     version: 2026.12.11
     peerDependencies:
       '@ispa-tech/element-css': 2026.12.11

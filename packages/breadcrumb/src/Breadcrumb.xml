@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<widget id="tech.ispa.element.breadcrumb.Breadcrumb" pluginWidget="true" needsEntityContext="true" offlineCapable="true" supportedPlatform="Web" xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>iSPA Breadcrumb</name>
+    <description>The way from the first page to this one</description>
+    <studioProCategory>iSPA Element</studioProCategory>
+    <studioCategory>iSPA Element</studioCategory>
+    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget/blob/main/README.md</helpUrl>
+    <properties>
+        <propertyGroup caption="General">
+            <propertyGroup caption="Pages">
+                <property key="pages" type="object" isList="true">
+                    <caption>Pages</caption>
+                    <description />
+                    <properties>
+                        <propertyGroup caption="Page">
+                            <property key="pageText" type="textTemplate" required="false">
+                                <caption>Text</caption>
+                                <description />
+                            </property>
+                            <property key="visible" type="expression" defaultValue="true" required="false">
+                                <caption>Visible</caption>
+                                <description />
+                                <returnType type="Boolean" />
+                            </property>
+                            <property key="onOpen" type="action" required="false">
+                                <caption>On click</caption>
+                                <description>Such as Show page. The last page of the list is the current one, and is not a link.</description>
+                            </property>
+                        </propertyGroup>
+                    </properties>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Appearance">
+                <property key="separator" type="enumeration" defaultValue="chevron">
+                    <caption>Between the pages</caption>
+                    <description />
+                    <enumerationValues>
+                        <enumerationValue key="chevron">Arrow</enumerationValue>
+                        <enumerationValue key="slash">Slash</enumerationValue>
+                    </enumerationValues>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Texts">
+                <property key="label" type="textTemplate" required="false">
+                    <caption>Name</caption>
+                    <description>Read out by screen readers</description>
+                    <translations>
+                        <translation lang="en_US">Breadcrumb</translation>
+                        <translation lang="vi_VN">Đường dẫn trang</translation>
+                    </translations>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Common">
+                <systemProperty key="Name" />
+                <systemProperty key="Visibility" />
+            </propertyGroup>
+        </propertyGroup>
+    </properties>
+</widget>

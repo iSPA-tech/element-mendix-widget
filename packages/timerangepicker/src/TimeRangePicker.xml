@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<widget id="tech.ispa.element.timerangepicker.TimeRangePicker" pluginWidget="true" needsEntityContext="true" offlineCapable="true" supportedPlatform="Web" xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>iSPA Time Range Picker</name>
+    <description>Field that chooses the start and the end of a period in a day</description>
+    <studioProCategory>iSPA Element</studioProCategory>
+    <studioCategory>iSPA Element</studioCategory>
+    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget/blob/main/README.md</helpUrl>
+    <properties>
+        <propertyGroup caption="General">
+            <propertyGroup caption="General">
+                <property key="start" type="attribute">
+                    <caption>Start</caption>
+                    <description>The day of the attribute stays. Without a value it becomes today.</description>
+                    <attributeTypes>
+                        <attributeType name="DateTime" />
+                    </attributeTypes>
+                </property>
+                <property key="end" type="attribute">
+                    <caption>End</caption>
+                    <description>The day of the attribute stays. Without a value it becomes today.</description>
+                    <attributeTypes>
+                        <attributeType name="DateTime" />
+                    </attributeTypes>
+                </property>
+                <property key="format" type="string" defaultValue="HH:mm" required="false">
+                    <caption>Format</caption>
+                    <description>Such as HH:mm, HH:mm:ss or hh:mm A</description>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Steps">
+                <property key="hourStep" type="integer" defaultValue="1">
+                    <caption>Hours</caption>
+                    <description />
+                </property>
+                <property key="minuteStep" type="integer" defaultValue="1">
+                    <caption>Minutes</caption>
+                    <description />
+                </property>
+                <property key="secondStep" type="integer" defaultValue="1">
+                    <caption>Seconds</caption>
+                    <description />
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Appearance">
+                <property key="size" type="enumeration" defaultValue="base">
+                    <caption>Size</caption>
+                    <description />
+                    <enumerationValues>
+                        <enumerationValue key="sm">Small</enumerationValue>
+                        <enumerationValue key="base">Medium</enumerationValue>
+                        <enumerationValue key="lg">Large</enumerationValue>
+                    </enumerationValues>
+                </property>
+                <property key="clearable" type="boolean" defaultValue="true">
+                    <caption>Show clear button</caption>
+                    <description />
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Texts">
+                <property key="startText" type="textTemplate" required="false">
+                    <caption>Start</caption>
+                    <description />
+                    <translations>
+                        <translation lang="en_US">Start time</translation>
+                        <translation lang="vi_VN">Giờ bắt đầu</translation>
+                    </translations>
+                </property>
+                <property key="endText" type="textTemplate" required="false">
+                    <caption>End</caption>
+                    <description />
+                    <translations>
+                        <translation lang="en_US">End time</translation>
+                        <translation lang="vi_VN">Giờ kết thúc</translation>
+                    </translations>
+                </property>
+                <property key="okText" type="textTemplate" required="false">
+                    <caption>OK</caption>
+                    <description />
+                    <translations>
+                        <translation lang="en_US">OK</translation>
+                        <translation lang="vi_VN">OK</translation>
+                    </translations>
+                </property>
+                <property key="clearText" type="textTemplate" required="false">
+                    <caption>Clear</caption>
+                    <description>Read out by screen readers</description>
+                    <translations>
+                        <translation lang="en_US">Clear</translation>
+                        <translation lang="vi_VN">Xóa</translation>
+                    </translations>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Common">
+                <systemProperty key="Label" />
+                <systemProperty key="Name" />
+                <systemProperty key="Visibility" />
+                <systemProperty key="Editability" />
+            </propertyGroup>
+        </propertyGroup>
+        <propertyGroup caption="Events">
+            <propertyGroup caption="Change">
+                <property key="onChange" type="action" required="false">
+                    <caption>On change</caption>
+                    <description>Runs once, after both attributes are set</description>
+                </property>
+            </propertyGroup>
+        </propertyGroup>
+    </properties>
+</widget>

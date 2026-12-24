@@ -6,9 +6,12 @@ Pluggable web widgets for Mendix Studio Pro, built on [iSPA Element](https://git
 | --- | --- | --- |
 | [iSPA Action Bar](#action-bar) | `tech.ispa.element.actionbar.ActionBar` | A bar at the bottom of the window with a message and buttons |
 | [iSPA Alert](#alert) | `tech.ispa.element.alert.Alert` | A message in a status colour that can be dismissed |
+| [iSPA Attention Strip](#attention-strip) | `tech.ispa.element.attentionstrip.AttentionStrip` | The things that wait for the user, each with a count and a button |
 | [iSPA Avatar](#avatar) | `tech.ispa.element.avatar.Avatar` | Picture of a person or an account, with the initials when there is no picture |
 | [iSPA Avatar Group](#avatar-group) | `tech.ispa.element.avatargroup.AvatarGroup` | Overlapping pictures of the people on a task or a team, with a count of the rest |
 | [iSPA Badge](#badge) | `tech.ispa.element.badge.Badge` | A small label in a status colour |
+| [iSPA Badge Count](#badge-count) | `tech.ispa.element.badgecount.BadgeCount` | A count or a dot at the corner of another widget |
+| [iSPA Breadcrumb](#breadcrumb) | `tech.ispa.element.breadcrumb.Breadcrumb` | The way from the first page to this one |
 | [iSPA Card](#card) | `tech.ispa.element.card.Card` | A box with a title bar around other widgets |
 | [iSPA Chip Group](#chip-group) | `tech.ispa.element.chipgroup.ChipGroup` | Pills to choose one or several objects, such as a category filter |
 | [iSPA Collapse](#collapse) | `tech.ispa.element.collapse.Collapse` | Panels whose headers open and close their content |
@@ -18,8 +21,11 @@ Pluggable web widgets for Mendix Studio Pro, built on [iSPA Element](https://git
 | [iSPA Descriptions](#descriptions) | `tech.ispa.element.descriptions.Descriptions` | Labels and values in columns |
 | [iSPA Divider](#divider) | `tech.ispa.element.divider.Divider` | Line between sections, with or without a text in it |
 | [iSPA Drawer](#drawer) | `tech.ispa.element.drawer.Drawer` | A panel that slides in over the page |
+| [iSPA Editable Text](#editable-text) | `tech.ispa.element.editabletext.EditableText` | Text with a pencil that turns it into a field |
 | [iSPA Empty](#empty) | `tech.ispa.element.empty.Empty` | Placeholder for a list or a panel with nothing in it |
 | [iSPA Input Number](#input-number) | `tech.ispa.element.inputnumber.InputNumber` | Number field with limits, a step and up and down buttons |
+| [iSPA Lightbox](#lightbox) | `tech.ispa.element.lightbox.Lightbox` | Small pictures that open large, one after the other |
+| [iSPA Popconfirm](#popconfirm) | `tech.ispa.element.popconfirm.Popconfirm` | A question beside a button before its action runs |
 | [iSPA Popover](#popover) | `tech.ispa.element.popover.Popover` | A panel beside a button, on click or hover |
 | [iSPA Progress](#progress) | `tech.ispa.element.progress.Progress` | How far a task has come, as a line or a ring |
 | [iSPA QR Code](#qr-code) | `tech.ispa.element.qrcode.QrCode` | QR code of a link or a short text |
@@ -32,12 +38,16 @@ Pluggable web widgets for Mendix Studio Pro, built on [iSPA Element](https://git
 | [iSPA Skeleton](#skeleton) | `tech.ispa.element.skeleton.Skeleton` | Grey lines in place of widgets that are being loaded |
 | [iSPA Slider](#slider) | `tech.ispa.element.slider.Slider` | Handle on a line that chooses a number |
 | [iSPA Spin](#spin) | `tech.ispa.element.spin.Spin` | Loading ring, alone or over other widgets |
+| [iSPA Stat Strip](#stat-strip) | `tech.ispa.element.statstrip.StatStrip` | Several figures side by side in one box |
+| [iSPA Stat Tile](#stat-tile) | `tech.ispa.element.stattile.StatTile` | A figure for a dashboard, with its change, a status and a limit |
 | [iSPA Statistic](#statistic) | `tech.ispa.element.statistic.Statistic` | A number with a title, formatted for the language |
 | [iSPA Steps](#steps) | `tech.ispa.element.steps.Steps` | How far a process is, such as an approval |
 | [iSPA Switch](#switch) | `tech.ispa.element.switch.Switch` | On and off control for a Boolean |
 | [iSPA Tag](#tag) | `tech.ispa.element.tag.Tag` | Small label for a category in a chosen colour |
 | [iSPA Time Picker](#time-picker) | `tech.ispa.element.timepicker.TimePicker` | Field that chooses a time of day |
+| [iSPA Time Range Picker](#time-range-picker) | `tech.ispa.element.timerangepicker.TimeRangePicker` | Field that chooses the start and the end of a period in a day |
 | [iSPA Timeline](#timeline) | `tech.ispa.element.timeline.Timeline` | Events in order, each with a dot on a line |
+| [iSPA Toggle Button](#toggle-button) | `tech.ispa.element.togglebutton.ToggleButton` | Button that stays pressed, such as a like or a bookmark |
 | [iSPA Tooltip](#tooltip) | `tech.ispa.element.tooltip.Tooltip` | Short text beside a widget on hover and keyboard focus |
 | [iSPA Tree](#tree) | `tech.ispa.element.tree.Tree` | Nested objects that open and close, with selection |
 | [iSPA Usage Meter](#usage-meter) | `tech.ispa.element.usagemeter.UsageMeter` | A bar split into parts that shows how much of a limit is used |
@@ -78,6 +88,16 @@ The bar stays at the bottom of the window and lies over the page. Leave some roo
 
 Screen readers read a `'warning'` or `'danger'` alert out at once, and the others when they are free.
 
+## Attention Strip
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Items | List of items | See below |
+| Items shown | Integer | |
+| Texts | Text template | Title and Button |
+
+Each item has a **Label**, a **Count**, a **Text**, a **Colour**, a **Button** and an action. An item with a count of 0 is not shown, and the strip is not shown when no item is left.
+
 ## Avatar
 
 | Property | Type | Description |
@@ -116,6 +136,31 @@ To colour a badge by status, use an expression such as:
 ```
 if $currentObject/Status = Shop.OrderStatus.Paid then 'success' else 'warning'
 ```
+
+## Badge Count
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Content | Widgets | The widget that gets the count at its corner, such as a button. Empty: the count stands alone. |
+| Count | Expression, Integer | |
+| Look | Enumeration | Number or Dot. The dot is there while the count is not 0 |
+| Highest number | Integer | A higher count shows as 99+ |
+| Show zero | Boolean | |
+| Move to the right (px) | Integer | A negative number moves it to the left |
+| Move down (px) | Integer | A negative number moves it up |
+| Texts | Text template | Count |
+
+With a count of 0 nothing is shown over the content, unless **Show 0** is on.
+
+## Breadcrumb
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Pages | List of items | See below |
+| Between the pages | Enumeration | Arrow or Slash |
+| Texts | Text template | Name |
+
+Each page has a **Text**, an expression for **Visible** and an action, which is usually **Show page**. The last page is the current one and is shown as text. Studio Pro gives a widget no access to the navigation menu, so the pages are entered here.
 
 ## Card
 
@@ -162,6 +207,8 @@ Each panel has a **Header**, a text at the **End of the header**, **Content** (c
 | Size | Enumeration | Extra small, Small or Medium |
 | On copy | Action | Runs after the value is copied |
 | Texts | Text template | Button, After copying and When the browser refuses |
+
+Browsers allow copying only on a page with https, or on localhost.
 
 ## Countdown
 
@@ -233,6 +280,21 @@ Use an attribute of a non-persistable helper object for **Open**. The user needs
 
 The drawer is a native modal dialog, and the browser draws it above everything else. A pop-up page or a message box of Mendix that opens from the drawer is behind it, so set the attribute to false first.
 
+## Editable Text
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Attribute | Attribute, String | |
+| Name of the field | Text template | Read out by screen readers |
+| Placeholder | Text template | Shown while the attribute is empty |
+| Required | Boolean | An empty text is not saved |
+| Longest text | Integer | Number of characters. 0: no limit. |
+| Show as | Enumeration | Text, Heading 1, Heading 2, Heading 3 or Heading 4. A heading has the look that the theme of the app gives it |
+| On save | Action | Runs after the attribute is set |
+| Texts | Text template | Pencil, Save button, Cancel button and Empty text |
+
+Enter or the button saves, Escape cancels. The attribute is set when the user saves, not on each key. The action **On save** should commit the object.
+
 ## Empty
 
 | Property | Type | Description |
@@ -260,6 +322,37 @@ The drawer is a native modal dialog, and the browser draws it above everything e
 | Texts | Text template | Up button and Down button |
 
 A number outside the limits becomes the nearest limit. The arrow keys change the number by one step.
+
+## Lightbox
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Data source | List | One picture for each object |
+| Address | Expression, String | The web address of the picture |
+| Address of the small picture | Expression, String | Empty: the picture itself |
+| Description | Text template | What the picture shows, for screen readers |
+| Caption | Text template | Below the large picture |
+| Pictures | List of items | See below |
+| Columns | Integer | From 2 to 4. A phone shows two. |
+| Shape of the small pictures | String | Width and height, such as 4/3, 1/1 or 16/9 |
+| Texts | Text template | Close button, Zoom button, Previous button, Next button and Counter |
+
+Mendix does not let an image property use a list. For pictures from a list, give the address of each one as an expression, for example from an attribute that holds a link. Images of the app are added under **Pictures**, one by one.
+
+## Popconfirm
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Trigger | Widgets | A button or a link without an action of its own |
+| Question | Text template | |
+| Text | Text template | Below the question |
+| Dangerous | Boolean | Makes the icon and the OK button red |
+| Placement | Enumeration | Top, Top, start, Top, end, Bottom, Bottom, start, Bottom, end, Left or Right. The panel moves to the other side when there is no room |
+| On OK | Action | |
+| On cancel | Action | |
+| Texts | Text template | OK button and Cancel button |
+
+The question closes at once on OK. Mendix shows the progress and the errors of the action itself.
 
 ## Popover
 
@@ -409,6 +502,43 @@ The attribute is set when the user lets go of the handle or the key, so the acti
 
 Without content the ring stands alone, and nothing is shown when the loading is done.
 
+## Stat Strip
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Figures | List of items | See below |
+| Columns | Integer | On a wide screen, from 2 to 6. A phone shows one or two. |
+| Currency | String | Such as VND, USD or EUR. Only for the format "Currency". |
+| Short large numbers | Boolean | From one million up, such as 192.9M |
+| Language | Text template | Language of the numbers, such as `'en-GB'` or `'vi-VN'`. Empty: the language of the page. |
+
+Each figure has the properties of a **Stat Tile**, without the chart and the filled part, and an expression for **Visible**.
+
+## Stat Tile
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Label | Text template | |
+| Value | Expression, Decimal | |
+| Format | Enumeration | Number, Currency or Percent |
+| Decimals | Integer | Only for the format "Number" |
+| Currency | String | Such as VND, USD or EUR. Only for the format "Currency". |
+| Short large numbers | Boolean | From one million up, such as 192.9M |
+| After the value | Text template | Such as a unit or / 1,000 |
+| Change (%) | Expression, Decimal | Empty: worked out from the earlier value |
+| Earlier value | Expression, Decimal | |
+| Lower is better | Boolean | An increase is red and a decrease is green |
+| Colour | Expression, String | `'warning'` or `'danger'` for a figure that needs attention, `'success'` or `'info'` for the status text. Empty: neutral. |
+| Status text | Text template | |
+| Filled part (%) | Expression, Decimal | A thin bar from 0 to 100, such as how much of a limit is used |
+| Text | Text template | At the bottom |
+| Chart | Widgets | Below the value, such as a small line chart |
+| Loading | Expression, Boolean | |
+| Language | Text template | Language of the numbers, such as `'en-GB'` or `'vi-VN'`. Empty: the language of the page. |
+| On click | Action | Makes the whole tile a button |
+
+The change is worked out from the earlier value when it is not given. The chart area takes any widget, such as a chart from the Marketplace. Put several figures in a **Stat Strip** to get one row with lines between them.
+
 ## Statistic
 
 | Property | Type | Description |
@@ -480,6 +610,23 @@ The steps stand below each other where there is less than 448 px of room.
 
 The time can also be typed. It works in the time zone of the browser.
 
+## Time Range Picker
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Start | Attribute, Date and time | The day of the attribute stays. Without a value it becomes today. |
+| End | Attribute, Date and time | The day of the attribute stays. Without a value it becomes today. |
+| Format | String | Such as HH:mm, HH:mm:ss or hh:mm A |
+| Hours | Integer | |
+| Minutes | Integer | |
+| Seconds | Integer | |
+| Size | Enumeration | Small, Medium or Large |
+| Show clear button | Boolean | |
+| On change | Action | Runs once, after both attributes are set |
+| Texts | Text template | Start, End, OK and Clear |
+
+Each attribute keeps its date and gets only a new time. A range over midnight is not possible: the earlier time becomes the start. It works in the time zone of the browser.
+
 ## Timeline
 
 | Property | Type | Description |
@@ -492,6 +639,19 @@ The time can also be typed. It works in the time zone of the browser.
 | Name of the list | Text template | Read out by screen readers, for example "Order history" |
 | Text without events | Text template | Shown when the data source has no objects |
 
+## Toggle Button
+
+| Property | Type | Description |
+| --- | --- | --- |
+| Attribute | Attribute, Boolean | |
+| Text | Text template | The same whether it is pressed or not. Screen readers hear which it is. |
+| Icon | Enumeration | Heart, Bookmark or Star |
+| Count | Expression, Integer | After the text |
+| Size | Enumeration | Extra small, Small or Medium |
+| On change | Action | |
+
+The count is not changed by the widget. Let the action change it, for example with a nanoflow that also saves the object.
+
 ## Tooltip
 
 | Property | Type | Description |
@@ -500,7 +660,7 @@ The time can also be typed. It works in the time zone of the browser.
 | Text | Text template | |
 | Placement | Enumeration | Top, Top, start, Top, end, Bottom, Bottom, start, Bottom, end, Left or Right. The text moves to the other side when there is no room |
 
-The text also shows on a disabled button, for example to say why it is disabled.
+A disabled button does not get the focus or the pointer, so it shows no tooltip.
 
 ## Tree
 

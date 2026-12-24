@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<widget id="tech.ispa.element.lightbox.Lightbox" pluginWidget="true" needsEntityContext="true" offlineCapable="true" supportedPlatform="Web" xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>iSPA Lightbox</name>
+    <description>Small pictures that open large, one after the other</description>
+    <studioProCategory>iSPA Element</studioProCategory>
+    <studioCategory>iSPA Element</studioCategory>
+    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget/blob/main/README.md</helpUrl>
+    <properties>
+        <propertyGroup caption="General">
+            <propertyGroup caption="Pictures of a list">
+                <property key="data" type="datasource" isList="true" required="false">
+                    <caption>Data source</caption>
+                    <description>One picture for each object</description>
+                </property>
+                <property key="address" type="expression" dataSource="data" required="false">
+                    <caption>Address</caption>
+                    <description>The web address of the picture</description>
+                    <returnType type="String" />
+                </property>
+                <property key="thumbnail" type="expression" dataSource="data" required="false">
+                    <caption>Address of the small picture</caption>
+                    <description>Empty: the picture itself</description>
+                    <returnType type="String" />
+                </property>
+                <property key="alt" type="textTemplate" dataSource="data" required="false">
+                    <caption>Description</caption>
+                    <description>What the picture shows, for screen readers</description>
+                </property>
+                <property key="caption" type="textTemplate" dataSource="data" required="false">
+                    <caption>Caption</caption>
+                    <description>Below the large picture</description>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Chosen pictures">
+                <property key="pictures" type="object" isList="true" required="false">
+                    <caption>Pictures</caption>
+                    <description>After the pictures of the list</description>
+                    <properties>
+                        <propertyGroup caption="Picture">
+                            <property key="image" type="image" required="true">
+                                <caption>Picture</caption>
+                                <description />
+                            </property>
+                            <property key="imageAlt" type="textTemplate" required="false">
+                                <caption>Description</caption>
+                                <description>What the picture shows, for screen readers</description>
+                            </property>
+                            <property key="imageCaption" type="textTemplate" required="false">
+                                <caption>Caption</caption>
+                                <description />
+                            </property>
+                        </propertyGroup>
+                    </properties>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Appearance">
+                <property key="columns" type="integer" defaultValue="3">
+                    <caption>Columns</caption>
+                    <description>From 2 to 4. A phone shows two.</description>
+                </property>
+                <property key="ratio" type="string" defaultValue="4/3" required="false">
+                    <caption>Shape of the small pictures</caption>
+                    <description>Width and height, such as 4/3, 1/1 or 16/9</description>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Texts">
+                <property key="closeText" type="textTemplate" required="false">
+                    <caption>Close button</caption>
+                    <description>Read out by screen readers</description>
+                    <translations>
+                        <translation lang="en_US">Close</translation>
+                        <translation lang="vi_VN">Đóng</translation>
+                    </translations>
+                </property>
+                <property key="zoomText" type="textTemplate" required="false">
+                    <caption>Zoom button</caption>
+                    <description>Read out by screen readers</description>
+                    <translations>
+                        <translation lang="en_US">Zoom</translation>
+                        <translation lang="vi_VN">Phóng to</translation>
+                    </translations>
+                </property>
+                <property key="previousText" type="textTemplate" required="false">
+                    <caption>Previous button</caption>
+                    <description>Read out by screen readers</description>
+                    <translations>
+                        <translation lang="en_US">Previous image</translation>
+                        <translation lang="vi_VN">Ảnh trước</translation>
+                    </translations>
+                </property>
+                <property key="nextText" type="textTemplate" required="false">
+                    <caption>Next button</caption>
+                    <description>Read out by screen readers</description>
+                    <translations>
+                        <translation lang="en_US">Next image</translation>
+                        <translation lang="vi_VN">Ảnh sau</translation>
+                    </translations>
+                </property>
+                <property key="counterText" type="textTemplate" required="false">
+                    <caption>Counter</caption>
+                    <description>[n] and [total] are replaced</description>
+                    <translations>
+                        <translation lang="en_US">[n] of [total]</translation>
+                        <translation lang="vi_VN">[n] trên [total]</translation>
+                    </translations>
+                </property>
+            </propertyGroup>
+            <propertyGroup caption="Common">
+                <systemProperty key="Name" />
+                <systemProperty key="Visibility" />
+            </propertyGroup>
+        </propertyGroup>
+    </properties>
+</widget>
