@@ -9,6 +9,21 @@ import { Big } from "big.js";
 
 export type FormatEnum = "number" | "currency" | "percent";
 
+export type CurrencyChoiceEnum =
+    | "VND"
+    | "USD"
+    | "EUR"
+    | "GBP"
+    | "JPY"
+    | "CNY"
+    | "KRW"
+    | "THB"
+    | "SGD"
+    | "AUD"
+    | "custom";
+
+export type ColourChoiceEnum = "auto" | "success" | "info" | "warning" | "danger" | "expression";
+
 export interface StatTileContainerProps {
     name: string;
     class: string;
@@ -18,12 +33,14 @@ export interface StatTileContainerProps {
     value: DynamicValue<Big>;
     format: FormatEnum;
     decimals: number;
+    currencyChoice: CurrencyChoiceEnum;
     currency: string;
     compact: boolean;
     unit?: DynamicValue<string>;
     change?: DynamicValue<Big>;
     previous?: DynamicValue<Big>;
     lowerIsBetter: boolean;
+    colourChoice: ColourChoiceEnum;
     colour?: DynamicValue<string>;
     status?: DynamicValue<string>;
     meter?: DynamicValue<Big>;
@@ -49,12 +66,14 @@ export interface StatTilePreviewProps {
     value: string;
     format: FormatEnum;
     decimals: number | null;
+    currencyChoice: CurrencyChoiceEnum;
     currency: string;
     compact: boolean;
     unit: string;
     change: string;
     previous: string;
     lowerIsBetter: boolean;
+    colourChoice: ColourChoiceEnum;
     colour: string;
     status: string;
     meter: string;

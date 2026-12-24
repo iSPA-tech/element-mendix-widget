@@ -11,7 +11,7 @@ const slot = { renderer: ({ caption, children }: { caption?: string; children?: 
 
 it('shows the texts, the buttons and the content', () => {
   const { container } = render(
-    <Result name="result1" class="mx-name-result1" status={v('error')} title={v('Thanh toán lỗi')} subtitle={v('Thử lại sau')} buttons={<button>Thử lại</button>} content={<p>Mã 51</p>} />,
+    <Result name="result1" class="mx-name-result1" statusChoice="error" title={v('Thanh toán lỗi')} subtitle={v('Thử lại sau')} buttons={<button>Thử lại</button>} content={<p>Mã 51</p>} />,
   )
   expect(screen.getByRole('heading', { name: 'Thanh toán lỗi' })).toBeTruthy()
   expect(container.textContent).toContain('Thử lại sau')
@@ -20,11 +20,11 @@ it('shows the texts, the buttons and the content', () => {
 })
 
 it('shows an unknown status', () => {
-  render(<Result name="result1" class="" status={v('constructor')} title={v('Title')} />)
+  render(<Result name="result1" class="" statusChoice="expression" status={v('constructor')} title={v('Title')} />)
   expect(screen.getByRole('heading')).toBeTruthy()
 })
 
 it('previews both places', () => {
-  const { container } = render(<Preview {...previewProps({ status: "'warning'", title: '', subtitle: '', buttons: slot, content: slot })} />)
+  const { container } = render(<Preview {...previewProps({ statusChoice: 'expression', status: "'warning'", title: '', subtitle: '', buttons: slot, content: slot })} />)
   expect(Array.from(container.querySelectorAll('[data-slot]')).map((el) => el.getAttribute('data-slot'))).toEqual(['Buttons', 'Content'])
 })

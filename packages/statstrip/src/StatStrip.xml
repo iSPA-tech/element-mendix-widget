@@ -33,7 +33,7 @@
                             </property>
                             <property key="decimals" type="integer" defaultValue="0">
                                 <caption>Decimals</caption>
-                                <description>Only for the format "Number"</description>
+                                <description />
                             </property>
                             <property key="unit" type="textTemplate" required="false">
                                 <caption>After the value</caption>
@@ -53,9 +53,21 @@
                                 <caption>Lower is better</caption>
                                 <description>An increase is red and a decrease is green</description>
                             </property>
-                            <property key="colour" type="expression" required="false">
+                            <property key="colourChoice" type="enumeration" defaultValue="auto">
                                 <caption>Colour</caption>
-                                <description>'warning' or 'danger' for a figure that needs attention, 'success' or 'info' for the status text. Empty: neutral.</description>
+                                <description>Warning and Danger colour the figure and the status text, Success and Info the status text only</description>
+                                <enumerationValues>
+                                    <enumerationValue key="auto">Neutral</enumerationValue>
+                                    <enumerationValue key="success">Success</enumerationValue>
+                                    <enumerationValue key="info">Info</enumerationValue>
+                                    <enumerationValue key="warning">Warning</enumerationValue>
+                                    <enumerationValue key="danger">Danger</enumerationValue>
+                                    <enumerationValue key="expression">By expression</enumerationValue>
+                                </enumerationValues>
+                            </property>
+                            <property key="colour" type="expression" required="false">
+                                <caption>Expression for the colour</caption>
+                                <description>Gives 'success', 'info', 'warning' or 'danger'. Any other value is neutral.</description>
                                 <returnType type="String" />
                             </property>
                             <property key="status" type="textTemplate" required="false">
@@ -84,9 +96,26 @@
                     <caption>Columns</caption>
                     <description>On a wide screen, from 2 to 6. A phone shows one or two.</description>
                 </property>
-                <property key="currency" type="string" defaultValue="VND" required="false">
+                <property key="currencyChoice" type="enumeration" defaultValue="VND">
                     <caption>Currency</caption>
-                    <description>Such as VND, USD or EUR. Only for the format "Currency".</description>
+                    <description />
+                    <enumerationValues>
+                        <enumerationValue key="VND">VND</enumerationValue>
+                        <enumerationValue key="USD">USD</enumerationValue>
+                        <enumerationValue key="EUR">EUR</enumerationValue>
+                        <enumerationValue key="GBP">GBP</enumerationValue>
+                        <enumerationValue key="JPY">JPY</enumerationValue>
+                        <enumerationValue key="CNY">CNY</enumerationValue>
+                        <enumerationValue key="KRW">KRW</enumerationValue>
+                        <enumerationValue key="THB">THB</enumerationValue>
+                        <enumerationValue key="SGD">SGD</enumerationValue>
+                        <enumerationValue key="AUD">AUD</enumerationValue>
+                        <enumerationValue key="custom">Other</enumerationValue>
+                    </enumerationValues>
+                </property>
+                <property key="currency" type="string" required="false">
+                    <caption>Other currency</caption>
+                    <description>Three letters, such as CHF</description>
                 </property>
                 <property key="compact" type="boolean" defaultValue="true">
                     <caption>Short large numbers</caption>

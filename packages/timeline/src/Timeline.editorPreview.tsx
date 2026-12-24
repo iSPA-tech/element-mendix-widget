@@ -1,14 +1,12 @@
 import type { ReactElement } from 'react'
 import { ITimeline, ITimelineItem } from '@ispa-tech/element-react'
+import { chosen, literal } from 'widget-shared'
 import type { TimelinePreviewProps } from '../typings/TimelineProps'
 import { EventText } from './EventText'
 
-// An expression arrives as typed. A plain text ('success') can be shown; anything else is only known in the running app.
-const literal = (expression: string): string | undefined => /^\s*'([^']*)'\s*$/.exec(expression)?.[1]
-
 export function preview(props: TimelinePreviewProps): ReactElement {
   const Content = props.content.renderer
-  const color = literal(props.eventColor)
+  const color = props.colourChoice === 'value' ? props.colourValue : chosen(props.colourChoice, literal(props.eventColor))
   return (
     <ITimeline className={props.class} style={props.styleObject} progress={props.progress}>
       <ITimelineItem color={color}>

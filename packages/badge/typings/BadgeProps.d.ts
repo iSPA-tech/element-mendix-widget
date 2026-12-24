@@ -6,6 +6,17 @@
 import { ActionValue, DynamicValue } from "mendix";
 import { CSSProperties } from "react";
 
+export type ColourChoiceEnum =
+    | "default"
+    | "secondary"
+    | "primary"
+    | "success"
+    | "info"
+    | "warning"
+    | "danger"
+    | "none"
+    | "expression";
+
 export type SizeEnum = "sm" | "md" | "lg";
 
 export interface BadgeContainerProps {
@@ -14,7 +25,9 @@ export interface BadgeContainerProps {
     style?: CSSProperties;
     tabIndex?: number;
     text: DynamicValue<string>;
-    variant: DynamicValue<string>;
+    colourChoice: ColourChoiceEnum;
+    variant?: DynamicValue<string>;
+    colourClass: string;
     size: SizeEnum;
     dot: boolean;
     onRemove?: ActionValue;
@@ -33,7 +46,9 @@ export interface BadgePreviewProps {
     renderMode: "design" | "xray" | "structure";
     translate: (text: string) => string;
     text: string;
+    colourChoice: ColourChoiceEnum;
     variant: string;
+    colourClass: string;
     size: SizeEnum;
     dot: boolean;
     onRemove: {} | null;

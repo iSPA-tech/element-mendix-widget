@@ -9,7 +9,7 @@ const v = <T,>(value: T) => ({ status: 'available', value }) as never
 const previewProps = (props: object) => ({ class: 'mx-1', readOnly: false, ...props }) as never as Parameters<typeof Preview>[0]
 const attribute = (value: unknown, more: object = {}) => ({ status: 'available', value, readOnly: false, validation: undefined, setValue: vi.fn(), ...more })
 
-const base = { name: 'range1', id: 'range1', picker: 'date', showTime: false, format: 'DD/MM/YYYY', size: 'base', clearable: true, startText: v('Từ ngày'), endText: v('Đến ngày') } as const
+const base = { name: 'range1', id: 'range1', picker: 'date', showTime: false, formatChoice: 'dmySlash', format: '', size: 'base', clearable: true, startText: v('Từ ngày'), endText: v('Đến ngày') } as const
 const action = () => ({ canExecute: true, isExecuting: false, execute: vi.fn() })
 const day = (date: string) => fireEvent.click(document.querySelector(`[data-date="${date}"]`)!)
 const inputs = (container: HTMLElement) => Array.from(container.querySelectorAll('input'))

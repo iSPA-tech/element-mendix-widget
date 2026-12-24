@@ -1,17 +1,17 @@
 import type { ReactElement } from 'react'
 import { IRangePicker, IspaProvider } from '@ispa-tech/element-react'
-import { language, outside, texts, timeOf, useFieldMessage, VIETNAMESE } from 'widget-shared'
+import { dateFormat, language, outside, texts, timeOf, useFieldMessage, VIETNAMESE } from 'widget-shared'
 import type { RangePickerContainerProps } from '../typings/RangePickerProps'
 import './ui/RangePicker.css'
 
 export function RangePicker(props: RangePickerContainerProps): ReactElement {
-  const { id, tabIndex, start, end, picker, showTime, format, minDate, maxDate, size, clearable, onChange } = props
+  const { id, tabIndex, start, end, picker, showTime, formatChoice, minDate, maxDate, size, clearable, onChange } = props
   const validation = start.validation || end.validation
   const { aria, message } = useFieldMessage(validation)
+  const format = dateFormat(formatChoice, props.format, picker, showTime)
   const locale = language(props.language?.value)
   const own = {
     ...(locale.startsWith('vi') ? VIETNAMESE : {}),
-    'ispa.timepicker.now': props.nowText,
     'ispa.datepicker.ok': props.okText,
     'ispa.datepicker.clear': props.clearText,
     'ispa.datepicker.calendar': props.calendarText,

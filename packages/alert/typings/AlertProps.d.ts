@@ -6,12 +6,16 @@
 import { ActionValue, DynamicValue } from "mendix";
 import { ComponentType, CSSProperties, ReactNode } from "react";
 
+export type ColourChoiceEnum = "default" | "success" | "info" | "warning" | "danger" | "none" | "expression";
+
 export interface AlertContainerProps {
     name: string;
     class: string;
     style?: CSSProperties;
     tabIndex?: number;
+    colourChoice: ColourChoiceEnum;
     variant?: DynamicValue<string>;
+    colourClass: string;
     title?: DynamicValue<string>;
     text?: DynamicValue<string>;
     content?: ReactNode;
@@ -34,7 +38,9 @@ export interface AlertPreviewProps {
     readOnly: boolean;
     renderMode: "design" | "xray" | "structure";
     translate: (text: string) => string;
+    colourChoice: ColourChoiceEnum;
     variant: string;
+    colourClass: string;
     title: string;
     text: string;
     content: { widgetCount: number; renderer: ComponentType<{ children: ReactNode; caption?: string }> };

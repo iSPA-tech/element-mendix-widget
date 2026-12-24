@@ -35,11 +35,23 @@
                 </property>
                 <property key="showTime" type="boolean" defaultValue="false">
                     <caption>With time</caption>
-                    <description>Hours and minutes beside the calendar. Only for a day.</description>
+                    <description>Hours and minutes beside the calendar</description>
+                </property>
+                <property key="formatChoice" type="enumeration" defaultValue="ymd">
+                    <caption>Format</caption>
+                    <description>For a month the day is left out. With time, the hours and minutes come after the day.</description>
+                    <enumerationValues>
+                        <enumerationValue key="ymd">2026-12-31 (YYYY-MM-DD)</enumerationValue>
+                        <enumerationValue key="dmySlash">31/12/2026 (DD/MM/YYYY)</enumerationValue>
+                        <enumerationValue key="dmyDash">31-12-2026 (DD-MM-YYYY)</enumerationValue>
+                        <enumerationValue key="dmyDot">31.12.2026 (DD.MM.YYYY)</enumerationValue>
+                        <enumerationValue key="mdySlash">12/31/2026 (MM/DD/YYYY)</enumerationValue>
+                        <enumerationValue key="custom">Other</enumerationValue>
+                    </enumerationValues>
                 </property>
                 <property key="format" type="string" required="false">
-                    <caption>Format</caption>
-                    <description>Such as DD/MM/YYYY or DD/MM/YYYY HH:mm. Empty: YYYY-MM-DD, and the like for the other choices.</description>
+                    <caption>Other format</caption>
+                    <description>Such as D MMM YYYY or DD/MM/YYYY hh:mm A. Empty: the usual format of the choice.</description>
                 </property>
             </propertyGroup>
             <propertyGroup caption="Limits">
@@ -84,14 +96,6 @@
                     <translations>
                         <translation lang="en_US">End date</translation>
                         <translation lang="vi_VN">Ngày kết thúc</translation>
-                    </translations>
-                </property>
-                <property key="nowText" type="textTemplate" required="false">
-                    <caption>Now</caption>
-                    <description />
-                    <translations>
-                        <translation lang="en_US">Now</translation>
-                        <translation lang="vi_VN">Bây giờ</translation>
                     </translations>
                 </property>
                 <property key="okText" type="textTemplate" required="false">

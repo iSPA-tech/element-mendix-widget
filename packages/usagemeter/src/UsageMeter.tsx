@@ -1,6 +1,6 @@
 import type { ReactElement } from 'react'
 import { IspaProvider, IUsageMeter } from '@ispa-tech/element-react'
-import { language, numberOf, texts } from 'widget-shared'
+import { chosen, language, numberOf, texts } from 'widget-shared'
 import type { UsageMeterContainerProps } from '../typings/UsageMeterProps'
 import './ui/UsageMeter.css'
 
@@ -11,7 +11,7 @@ export function UsageMeter(props: UsageMeterContainerProps): ReactElement {
       <IUsageMeter
         className={className}
         style={style}
-        segments={parts.map((part) => ({ label: part.partLabel?.value ?? '', value: numberOf(part.partValue) ?? 0, color: part.partColour?.value }))}
+        segments={parts.map((part) => ({ label: part.partLabel?.value ?? '', value: numberOf(part.partValue) ?? 0, color: chosen(part.colourChoice, part.partColour?.value) }))}
         max={numberOf(maximum) ?? 100}
         unit={unit?.value}
         warnAt={warnAt / 100}

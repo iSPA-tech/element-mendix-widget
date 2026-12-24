@@ -19,12 +19,13 @@ const rows = [
   { id: '2', url: '', what: 'Chưa có ảnh' },
   { id: '3', url: '/xe.jpg', what: 'Xe giao hàng' },
 ]
-const base = { name: 'pictures1', class: 'mx-name-pictures1', columns: 3, ratio: '4/3', pictures: [] as never[], closeText: v('Đóng'), zoomText: v('Phóng to'), previousText: v('Ảnh trước'), nextText: v('Ảnh sau'), counterText: v('[n] trên [total]') } as const
+const base = { name: 'pictures1', class: 'mx-name-pictures1', columns: 3, ratioChoice: 'ratio16x9', ratio: '', pictures: [] as never[], closeText: v('Đóng'), zoomText: v('Phóng to'), previousText: v('Ảnh trước'), nextText: v('Ảnh sau'), counterText: v('[n] trên [total]') } as const
 const fromList = { data: list(rows), address: field('url'), thumbnail: field('small'), alt: field('what'), caption: field('note') }
 const thumbs = () => screen.getAllByRole('link').map((link) => link.querySelector('img')!)
 
 it('shows the pictures of the list and then the chosen ones, without the empty ones', () => {
   render(<Lightbox {...base} {...fromList} pictures={[{ image: v({ uri: '/logo.png' }), imageAlt: v('Biểu tượng') } as never]} />)
+  expect(document.querySelector<HTMLElement>('.ispa-lightbox')!.outerHTML).toMatch(/16 ?\/ ?9/)
   expect(thumbs().map((img) => [img.getAttribute('src'), img.alt])).toEqual([
     ['/kho-nho.jpg', 'Kho hàng'],
     ['/xe.jpg', 'Xe giao hàng'],
@@ -48,6 +49,6 @@ it('shows nothing without pictures', () => {
 })
 
 it('previews as many pictures as columns', () => {
-  const { container } = render(<Preview {...previewProps({ columns: 4, ratio: '' })} />)
+  const { container } = render(<Preview {...previewProps({ columns: 4, ratioChoice: 'custom', ratio: '' })} />)
   expect(container.querySelectorAll('img')).toHaveLength(4)
 })

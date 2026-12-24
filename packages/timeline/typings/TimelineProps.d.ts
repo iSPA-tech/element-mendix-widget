@@ -6,6 +6,18 @@
 import { DynamicValue, ListExpressionValue, ListValue, ListWidgetValue } from "mendix";
 import { ComponentType, CSSProperties, ReactNode } from "react";
 
+export type ColourChoiceEnum =
+    | "blue"
+    | "green"
+    | "red"
+    | "gray"
+    | "processing"
+    | "success"
+    | "warning"
+    | "error"
+    | "value"
+    | "expression";
+
 export interface TimelineContainerProps {
     name: string;
     class: string;
@@ -15,7 +27,9 @@ export interface TimelineContainerProps {
     eventTitle?: ListExpressionValue<string>;
     eventTime?: ListExpressionValue<string>;
     eventText?: ListExpressionValue<string>;
+    colourChoice: ColourChoiceEnum;
     eventColor?: ListExpressionValue<string>;
+    colourValue: string;
     content?: ListWidgetValue;
     progress: boolean;
     listLabel?: DynamicValue<string>;
@@ -37,7 +51,9 @@ export interface TimelinePreviewProps {
     eventTitle: string;
     eventTime: string;
     eventText: string;
+    colourChoice: ColourChoiceEnum;
     eventColor: string;
+    colourValue: string;
     content: { widgetCount: number; renderer: ComponentType<{ children: ReactNode; caption?: string }> };
     progress: boolean;
     listLabel: string;

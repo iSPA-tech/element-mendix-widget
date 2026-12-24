@@ -7,10 +7,13 @@ import { ActionValue, DynamicValue } from "mendix";
 import { Big } from "big.js";
 import { CSSProperties } from "react";
 
+export type ColourChoiceEnum = "warning" | "danger" | "expression";
+
 export interface ItemsType {
     itemLabel?: DynamicValue<string>;
     count: DynamicValue<Big>;
     itemText?: DynamicValue<string>;
+    colourChoice: ColourChoiceEnum;
     colour?: DynamicValue<string>;
     buttonText?: DynamicValue<string>;
     primary: boolean;
@@ -21,6 +24,7 @@ export interface ItemsPreviewType {
     itemLabel: string;
     count: string;
     itemText: string;
+    colourChoice: ColourChoiceEnum;
     colour: string;
     buttonText: string;
     primary: boolean;

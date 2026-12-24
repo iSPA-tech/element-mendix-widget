@@ -8,10 +8,27 @@
     <properties>
         <propertyGroup caption="General">
             <propertyGroup caption="General">
-                <property key="variant" type="expression" defaultValue="'info'" required="false">
+                <property key="colourChoice" type="enumeration" defaultValue="info">
                     <caption>Colour</caption>
-                    <description>One of 'default', 'info', 'success', 'warning' or 'danger'. Any other value shows as 'default'. Screen readers read a warning or danger alert out at once.</description>
+                    <description>Screen readers read a Warning or Danger alert out at once</description>
+                    <enumerationValues>
+                        <enumerationValue key="default">Default</enumerationValue>
+                        <enumerationValue key="success">Success</enumerationValue>
+                        <enumerationValue key="info">Info</enumerationValue>
+                        <enumerationValue key="warning">Warning</enumerationValue>
+                        <enumerationValue key="danger">Danger</enumerationValue>
+                        <enumerationValue key="none">Own class</enumerationValue>
+                        <enumerationValue key="expression">By expression</enumerationValue>
+                    </enumerationValues>
+                </property>
+                <property key="variant" type="expression" required="false">
+                    <caption>Expression for the colour</caption>
+                    <description>Gives 'default', 'success', 'info', 'warning' or 'danger'. Any other value shows as 'default'.</description>
                     <returnType type="String" />
+                </property>
+                <property key="colourClass" type="string" required="false">
+                    <caption>Class name</caption>
+                    <description>A class from the theme of the app that sets the background, the text and, when there is to be one, the border. It can also come from Dynamic classes.</description>
                 </property>
                 <property key="title" type="textTemplate" required="false">
                     <caption>Title</caption>

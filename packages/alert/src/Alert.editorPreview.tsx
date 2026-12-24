@@ -1,18 +1,16 @@
 import type { ReactElement } from 'react'
 import { IAlert } from '@ispa-tech/element-react'
+import { chosen, literal, withClass } from 'widget-shared'
 import type { AlertPreviewProps } from '../typings/AlertProps'
-
-// An expression arrives as typed. A plain text ('success') can be shown; anything else is only known in the running app.
-const literal = (expression: string): string | undefined => /^\s*'([^']*)'\s*$/.exec(expression)?.[1]
 
 export function preview(props: AlertPreviewProps): ReactElement {
   const Content = props.content.renderer
   const Actions = props.actions.renderer
   return (
     <IAlert
-      className={props.class}
+      className={withClass(props.class, props.colourChoice, props.colourClass)}
       style={props.styleObject}
-      variant={literal(props.variant)}
+      variant={chosen(props.colourChoice, literal(props.variant))}
       title={props.title || undefined}
       action={
         <Actions caption="Buttons">

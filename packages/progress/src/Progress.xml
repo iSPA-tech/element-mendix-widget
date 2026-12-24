@@ -18,9 +18,22 @@
                     <description>The value at which the task is done</description>
                     <returnType type="Decimal" />
                 </property>
-                <property key="colour" type="expression" required="false">
+                <property key="colourChoice" type="enumeration" defaultValue="auto">
                     <caption>Colour</caption>
-                    <description>'primary', 'success', 'warning', 'danger' or 'info'. Empty: blue, and green when the task is done.</description>
+                    <description>Automatic: blue, and green when the task is done</description>
+                    <enumerationValues>
+                        <enumerationValue key="auto">Automatic</enumerationValue>
+                        <enumerationValue key="primary">Primary</enumerationValue>
+                        <enumerationValue key="success">Success</enumerationValue>
+                        <enumerationValue key="info">Info</enumerationValue>
+                        <enumerationValue key="warning">Warning</enumerationValue>
+                        <enumerationValue key="danger">Danger</enumerationValue>
+                        <enumerationValue key="expression">By expression</enumerationValue>
+                    </enumerationValues>
+                </property>
+                <property key="colour" type="expression" required="false">
+                    <caption>Expression for the colour</caption>
+                    <description>Gives 'primary', 'success', 'info', 'warning' or 'danger'. Any other value is the automatic colour.</description>
                     <returnType type="String" />
                 </property>
             </propertyGroup>

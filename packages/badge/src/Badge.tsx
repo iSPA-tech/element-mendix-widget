@@ -1,15 +1,16 @@
 import type { ReactElement } from 'react'
 import { IBadge, IspaProvider } from '@ispa-tech/element-react'
+import { chosen, withClass } from 'widget-shared'
 import type { BadgeContainerProps } from '../typings/BadgeProps'
 import './ui/Badge.css'
 
-export function Badge({ class: className, style, text, variant, size, dot, onRemove, removeLabel }: BadgeContainerProps): ReactElement {
+export function Badge({ class: className, style, text, colourChoice, variant, colourClass, size, dot, onRemove, removeLabel }: BadgeContainerProps): ReactElement {
   return (
     <IspaProvider t={(_key, fallback) => removeLabel?.value || fallback}>
       <IBadge
-        className={className}
+        className={withClass(className, colourChoice, colourClass)}
         style={style}
-        variant={variant.value}
+        variant={chosen(colourChoice, variant?.value)}
         size={size}
         dot={dot}
         dismissible={onRemove?.canExecute === true}

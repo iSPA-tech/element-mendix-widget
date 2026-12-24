@@ -7,15 +7,27 @@ import { Big } from "big.js";
 import { DynamicValue } from "mendix";
 import { CSSProperties } from "react";
 
+export type ColourChoiceEnum =
+    | "auto"
+    | "neutral"
+    | "primary"
+    | "success"
+    | "info"
+    | "warning"
+    | "danger"
+    | "expression";
+
 export interface PartsType {
     partLabel?: DynamicValue<string>;
     partValue: DynamicValue<Big>;
+    colourChoice: ColourChoiceEnum;
     partColour?: DynamicValue<string>;
 }
 
 export interface PartsPreviewType {
     partLabel: string;
     partValue: string;
+    colourChoice: ColourChoiceEnum;
     partColour: string;
 }
 

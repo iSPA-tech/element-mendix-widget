@@ -1,5 +1,6 @@
 import type { ReactElement } from 'react'
 import { IResult } from '@ispa-tech/element-react'
+import { chosen, literal } from 'widget-shared'
 import type { ResultPreviewProps } from '../typings/ResultProps'
 
 export function preview(props: ResultPreviewProps): ReactElement {
@@ -9,7 +10,7 @@ export function preview(props: ResultPreviewProps): ReactElement {
     <IResult
       className={props.class}
       style={props.styleObject}
-      status={/^'(\w+)'$/.exec(props.status)?.[1]}
+      status={chosen(props.statusChoice, literal(props.status))}
       title={props.title || 'Title'}
       subTitle={props.subtitle}
       extra={

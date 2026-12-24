@@ -10,7 +10,7 @@ const v = <T,>(value: T) => ({ status: 'available', value }) as never
 const previewProps = (props: object) => ({ class: 'mx-1', readOnly: false, ...props }) as never as Parameters<typeof Preview>[0]
 
 const attribute = (value?: Date, more: object = {}) => ({ status: 'available', value, readOnly: false, validation: undefined, setValue: vi.fn(), ...more })
-const base = { name: 'date1', id: 'date1', picker: 'date', showTime: false, format: 'DD/MM/YYYY', size: 'base', clearable: true } as const
+const base = { name: 'date1', id: 'date1', picker: 'date', showTime: false, formatChoice: 'dmySlash', format: '', size: 'base', clearable: true } as const
 const field = () => screen.getByRole<HTMLInputElement>('combobox')
 
 it('shows the attribute in the format and sets the day that is chosen', () => {
@@ -22,6 +22,16 @@ it('shows the attribute in the format and sets the day that is chosen', () => {
   fireEvent.click(document.querySelector('[data-date="2026-12-24"]')!)
   // The time of the attribute stays.
   expect(value.setValue).toHaveBeenCalledExactlyOnceWith(new Date(2026, 11, 24, 8, 30))
+})
+
+it('writes the time after the day, and a typed format as it is', () => {
+  const value = attribute(new Date(2026, 11, 23, 8, 30)) as never
+  const { rerender } = render(<DatePicker {...base} showTime value={value} />)
+  expect(field().value).toBe('23/12/2026 08:30')
+  rerender(<DatePicker {...base} picker="month" value={value} />)
+  expect(field().value).toBe('12/2026')
+  rerender(<DatePicker {...base} formatChoice="custom" format="YYYY.MM.DD" value={value} />)
+  expect(field().value).toBe('2026.12.23')
 })
 
 it('clears the attribute with undefined', () => {

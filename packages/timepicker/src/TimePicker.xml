@@ -15,9 +15,19 @@
                         <attributeType name="DateTime" />
                     </attributeTypes>
                 </property>
-                <property key="format" type="string" defaultValue="HH:mm" required="false">
+                <property key="formatChoice" type="enumeration" defaultValue="hm">
                     <caption>Format</caption>
-                    <description>Such as HH:mm, HH:mm:ss or hh:mm A</description>
+                    <description />
+                    <enumerationValues>
+                        <enumerationValue key="hm">14:30 (HH:mm)</enumerationValue>
+                        <enumerationValue key="hms">14:30:05 (HH:mm:ss)</enumerationValue>
+                        <enumerationValue key="hma">02:30 PM (hh:mm A)</enumerationValue>
+                        <enumerationValue key="custom">Other</enumerationValue>
+                    </enumerationValues>
+                </property>
+                <property key="format" type="string" required="false">
+                    <caption>Other format</caption>
+                    <description>Such as HH.mm or hh:mm:ss A</description>
                 </property>
                 <property key="placeholder" type="textTemplate" required="false">
                     <caption>Placeholder</caption>

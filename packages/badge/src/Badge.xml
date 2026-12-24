@@ -15,10 +15,29 @@
                         <translation lang="en_US">Badge</translation>
                     </translations>
                 </property>
-                <property key="variant" type="expression" defaultValue="'default'">
+                <property key="colourChoice" type="enumeration" defaultValue="default">
                     <caption>Colour</caption>
-                    <description>One of 'default', 'secondary', 'primary', 'success', 'warning', 'danger' or 'info'. Any other value shows as 'default'.</description>
+                    <description />
+                    <enumerationValues>
+                        <enumerationValue key="default">Default</enumerationValue>
+                        <enumerationValue key="secondary">Secondary</enumerationValue>
+                        <enumerationValue key="primary">Primary</enumerationValue>
+                        <enumerationValue key="success">Success</enumerationValue>
+                        <enumerationValue key="info">Info</enumerationValue>
+                        <enumerationValue key="warning">Warning</enumerationValue>
+                        <enumerationValue key="danger">Danger</enumerationValue>
+                        <enumerationValue key="none">Own class</enumerationValue>
+                        <enumerationValue key="expression">By expression</enumerationValue>
+                    </enumerationValues>
+                </property>
+                <property key="variant" type="expression" required="false">
+                    <caption>Expression for the colour</caption>
+                    <description>Gives 'default', 'secondary', 'primary', 'success', 'info', 'warning' or 'danger'. Any other value shows as 'default'.</description>
                     <returnType type="String" />
+                </property>
+                <property key="colourClass" type="string" required="false">
+                    <caption>Class name</caption>
+                    <description>A class from the theme of the app that sets the background, the text and, when there is to be one, the border. It can also come from Dynamic classes.</description>
                 </property>
                 <property key="size" type="enumeration" defaultValue="md">
                     <caption>Size</caption>

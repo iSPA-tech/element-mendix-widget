@@ -6,7 +6,7 @@ import './ui/Steps.css'
 const STATUSES = ['wait', 'process', 'finish', 'error']
 
 export function Steps(props: StepsContainerProps): ReactElement | null {
-  const { class: className, style, data, stepTitle, stepSubtitle, stepDescription, stepStatus, current, size, finishText, errorText } = props
+  const { class: className, style, data, stepTitle, stepSubtitle, stepDescription, stepStatusChoice, stepStatus, current, size, finishText, errorText } = props
   // While the data source reloads it still has the previous items, so the steps do not blink.
   const items = data.items ?? []
   if (items.length === 0) return null
@@ -19,7 +19,7 @@ export function Steps(props: StepsContainerProps): ReactElement | null {
         size={size}
         current={Number(current?.value ?? 1) - 1}
         items={items.map((item) => {
-          const status = stepStatus?.get(item).value
+          const status = stepStatusChoice === 'expression' ? stepStatus?.get(item).value : undefined
           return {
             key: item.id,
             title: stepTitle?.get(item).value,

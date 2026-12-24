@@ -9,7 +9,7 @@ const v = <T,>(value: T) => ({ status: 'available', value }) as never
 const previewProps = (props: object) => ({ class: 'mx-1', readOnly: false, ...props }) as never as Parameters<typeof Preview>[0]
 
 const base = { name: 'usage1', class: 'mx-name-usage1', warnAt: 80 } as const
-const parts = [{ partLabel: v('Photos'), partValue: v(50) }, { partLabel: v('Mail'), partValue: v(35), partColour: v('info') }] as never
+const parts = [{ partLabel: v('Photos'), partValue: v(50), colourChoice: 'auto' }, { partLabel: v('Mail'), partValue: v(35), colourChoice: 'expression', partColour: v('info') }] as never
 
 it('adds the parts and warns near the limit', () => {
   const { container, rerender } = render(
@@ -25,6 +25,7 @@ it('adds the parts and warns near the limit', () => {
 })
 
 it('previews each part', () => {
-  const { container } = render(<Preview {...previewProps({ parts: [{ partLabel: 'Photos' }, { partLabel: '' }], label: '', unit: 'GB' })} />)
+  const { container } = render(<Preview {...previewProps({ parts: [{ partLabel: 'Photos', colourChoice: 'auto', partColour: '' }, { partLabel: '', colourChoice: 'danger', partColour: '' }], label: '', unit: 'GB' })} />)
   expect(container.textContent).toContain('Photos')
+  expect(container.innerHTML).toContain('--danger')
 })

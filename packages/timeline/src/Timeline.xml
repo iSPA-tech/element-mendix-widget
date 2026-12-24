@@ -24,10 +24,30 @@
                     <caption>Text</caption>
                     <description />
                 </property>
-                <property key="eventColor" type="expression" dataSource="data" required="false">
+                <property key="colourChoice" type="enumeration" defaultValue="blue">
                     <caption>Colour</caption>
-                    <description>Colour of the dot: 'blue', 'green', 'red', 'gray', 'processing', 'success', 'warning', 'error', or a hex or rgb colour. Any other value shows as 'blue'.</description>
+                    <description>The colour of the dots</description>
+                    <enumerationValues>
+                        <enumerationValue key="blue">Blue</enumerationValue>
+                        <enumerationValue key="green">Green</enumerationValue>
+                        <enumerationValue key="red">Red</enumerationValue>
+                        <enumerationValue key="gray">Grey</enumerationValue>
+                        <enumerationValue key="processing">Processing</enumerationValue>
+                        <enumerationValue key="success">Success</enumerationValue>
+                        <enumerationValue key="warning">Warning</enumerationValue>
+                        <enumerationValue key="error">Error</enumerationValue>
+                        <enumerationValue key="value">Own colour</enumerationValue>
+                        <enumerationValue key="expression">By expression</enumerationValue>
+                    </enumerationValues>
+                </property>
+                <property key="eventColor" type="expression" dataSource="data" required="false">
+                    <caption>Expression for the colour</caption>
+                    <description>Gives 'blue', 'green', 'red', 'gray', 'processing', 'success', 'warning' or 'error'. It can also give a hex or rgb colour. Any other value shows as 'blue'.</description>
                     <returnType type="String" />
+                </property>
+                <property key="colourValue" type="string" required="false">
+                    <caption>Colour value</caption>
+                    <description>A hex or rgb colour, such as #1e3a8a</description>
                 </property>
                 <property key="content" type="widgets" dataSource="data" required="false">
                     <caption>Content</caption>

@@ -14,7 +14,7 @@ const orders: Order[] = [
 const list = (items: Order[] | undefined, status = 'available') => ({ status, items }) as never
 const field = (key: keyof Order) => ({ get: (item: Order) => ({ status: 'available', value: item[key] }) }) as never
 const text = (value: string) => ({ status: 'available', value }) as never
-const base = { name: 'timeline1', class: 'mx-name-timeline1', progress: false, eventTitle: field('title'), eventTime: field('time'), eventColor: field('color') } as const
+const base = { name: 'timeline1', class: 'mx-name-timeline1', progress: false, colourChoice: 'expression', colourValue: '', eventTitle: field('title'), eventTime: field('time'), eventColor: field('color') } as const
 
 it('shows one item for each object, in the order of the data source', () => {
   render(<Timeline {...base} data={list(orders)} listLabel={text('Order history')} />)
@@ -24,6 +24,13 @@ it('shows one item for each object, in the order of the data source', () => {
   expect(items[0]!.className).toContain('--gray')
   expect(items[1]!.querySelector<HTMLElement>('[data-part="dot"]')!.style.backgroundColor).toBe('rgb(124, 58, 237)')
   expect(items[2]!.className).toContain('--blue')
+})
+
+it('gives every dot the chosen colour', () => {
+  const { rerender } = render(<Timeline {...base} colourChoice="green" data={list(orders)} />)
+  expect(screen.getAllByRole('listitem').every((item) => item.className.includes('--green'))).toBe(true)
+  rerender(<Timeline {...base} colourChoice="value" colourValue="#7c3aed" data={list(orders)} />)
+  expect(document.querySelector<HTMLElement>('[data-part="dot"]')!.style.backgroundColor).toBe('rgb(124, 58, 237)')
 })
 
 it('puts the widgets of the content below the texts', () => {
@@ -56,7 +63,7 @@ it('switches the motion on for itself with progress', () => {
 
 it('previews with the names of the attributes and the dropzone of the content', () => {
   const content = { widgetCount: 0, renderer: ({ caption }: { caption?: string }) => <i>{caption}</i> }
-  render(<Preview {...({ class: '', eventTitle: '{Title}', eventTime: '', eventText: '', eventColor: "'success'", content, progress: false } as never as Parameters<typeof Preview>[0])} />)
+  render(<Preview {...({ class: '', eventTitle: '{Title}', eventTime: '', eventText: '', colourChoice: 'expression', eventColor: "'success'", content, progress: false } as never as Parameters<typeof Preview>[0])} />)
   expect(screen.getAllByText('{Title}')).toHaveLength(2)
   expect(screen.getByText('Content of the event')).toBeTruthy()
   expect(screen.getAllByRole('listitem')[0]!.className).toContain('--success')

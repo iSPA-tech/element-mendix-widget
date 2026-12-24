@@ -1,13 +1,14 @@
 import type { ReactElement } from 'react'
 import { IspaProvider, ITimeRangePicker } from '@ispa-tech/element-react'
-import { language, texts, useFieldMessage, VIETNAMESE, withTime } from 'widget-shared'
+import { language, texts, timeFormat, useFieldMessage, VIETNAMESE, withTime } from 'widget-shared'
 import type { TimeRangePickerContainerProps } from '../typings/TimeRangePickerProps'
 import './ui/TimeRangePicker.css'
 
 export function TimeRangePicker(props: TimeRangePickerContainerProps): ReactElement {
-  const { id, tabIndex, start, end, format, hourStep, minuteStep, secondStep, size, clearable, onChange } = props
+  const { id, tabIndex, start, end, formatChoice, hourStep, minuteStep, secondStep, size, clearable, onChange } = props
   const validation = start.validation || end.validation
   const { aria, message } = useFieldMessage(validation)
+  const format = timeFormat(formatChoice, props.format)
   const locale = language()
   return (
     <IspaProvider t={texts({ ...(locale.startsWith('vi') ? VIETNAMESE : {}), 'ispa.datepicker.ok': props.okText, 'ispa.timepicker.clear': props.clearText })}>
@@ -24,7 +25,7 @@ export function TimeRangePicker(props: TimeRangePickerContainerProps): ReactElem
             // Not the action of each attribute: that would run between the two.
             if (onChange?.canExecute) onChange.execute()
           }}
-          format={format || 'HH:mm'}
+          format={format}
           use12Hours={/a/i.test(format)}
           locale={locale}
           placeholder={[props.startText?.value ?? '', props.endText?.value ?? '']}

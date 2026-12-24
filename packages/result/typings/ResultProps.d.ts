@@ -6,11 +6,14 @@
 import { ComponentType, CSSProperties, ReactNode } from "react";
 import { DynamicValue } from "mendix";
 
+export type StatusChoiceEnum = "success" | "info" | "warning" | "error" | "expression";
+
 export interface ResultContainerProps {
     name: string;
     class: string;
     style?: CSSProperties;
     tabIndex?: number;
+    statusChoice: StatusChoiceEnum;
     status?: DynamicValue<string>;
     title?: DynamicValue<string>;
     subtitle?: DynamicValue<string>;
@@ -29,6 +32,7 @@ export interface ResultPreviewProps {
     readOnly: boolean;
     renderMode: "design" | "xray" | "structure";
     translate: (text: string) => string;
+    statusChoice: StatusChoiceEnum;
     status: string;
     title: string;
     subtitle: string;

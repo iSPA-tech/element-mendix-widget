@@ -10,7 +10,7 @@ const previewProps = (props: object) => ({ class: 'mx-1', readOnly: false, ...pr
 const attribute = (value: unknown, more: object = {}) => ({ status: 'available', value, readOnly: false, validation: undefined, setValue: vi.fn(), ...more })
 const action = () => ({ canExecute: true, isExecuting: false, execute: vi.fn() })
 
-const base = { name: 'hours1', id: 'hours1', format: 'HH:mm', hourStep: 1, minuteStep: 1, secondStep: 1, size: 'base', clearable: true, startText: v('Từ giờ'), endText: v('Đến giờ'), okText: v('Xong'), clearText: v('Xóa') } as const
+const base = { name: 'hours1', id: 'hours1', formatChoice: 'hm', format: '', hourStep: 1, minuteStep: 1, secondStep: 1, size: 'base', clearable: true, startText: v('Từ giờ'), endText: v('Đến giờ'), okText: v('Xong'), clearText: v('Xóa') } as const
 const inputs = (container: HTMLElement) => Array.from(container.querySelectorAll('input'))
 
 it('keeps the day of each attribute, and runs the action once after both', () => {

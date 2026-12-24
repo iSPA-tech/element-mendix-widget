@@ -7,6 +7,8 @@ import { DynamicValue, EditableValue } from "mendix";
 
 export type PickerEnum = "date" | "week" | "month" | "quarter" | "year";
 
+export type FormatChoiceEnum = "ymd" | "dmySlash" | "dmyDash" | "dmyDot" | "mdySlash" | "custom";
+
 export type SizeEnum = "sm" | "base" | "lg";
 
 export interface DatePickerContainerProps {
@@ -16,6 +18,7 @@ export interface DatePickerContainerProps {
     value: EditableValue<Date>;
     picker: PickerEnum;
     showTime: boolean;
+    formatChoice: FormatChoiceEnum;
     format: string;
     placeholder?: DynamicValue<string>;
     minDate?: DynamicValue<Date>;
@@ -37,6 +40,7 @@ export interface DatePickerPreviewProps {
     value: string;
     picker: PickerEnum;
     showTime: boolean;
+    formatChoice: FormatChoiceEnum;
     format: string;
     placeholder: string;
     minDate: string;

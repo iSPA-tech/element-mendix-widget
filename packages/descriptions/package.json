@@ -20,7 +20,8 @@
   },
   "dependencies": {
     "@ispa-tech/element-css": "^2026.12.12",
-    "@ispa-tech/element-react": "^2026.12.12"
+    "@ispa-tech/element-react": "^2026.12.12",
+    "widget-shared": "workspace:*"
   },
   "devDependencies": {
     "@mendix/pluggable-widgets-tools": "11.16.2"

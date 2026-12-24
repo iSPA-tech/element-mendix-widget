@@ -9,6 +9,8 @@ import { CSSProperties } from "react";
 
 export type FormatEnum = "number" | "currency" | "percent";
 
+export type ColourChoiceEnum = "auto" | "success" | "info" | "warning" | "danger" | "expression";
+
 export interface TilesType {
     label?: DynamicValue<string>;
     value: DynamicValue<Big>;
@@ -18,12 +20,26 @@ export interface TilesType {
     change?: DynamicValue<Big>;
     previous?: DynamicValue<Big>;
     lowerIsBetter: boolean;
+    colourChoice: ColourChoiceEnum;
     colour?: DynamicValue<string>;
     status?: DynamicValue<string>;
     description?: DynamicValue<string>;
     visible?: DynamicValue<boolean>;
     onClick?: ActionValue;
 }
+
+export type CurrencyChoiceEnum =
+    | "VND"
+    | "USD"
+    | "EUR"
+    | "GBP"
+    | "JPY"
+    | "CNY"
+    | "KRW"
+    | "THB"
+    | "SGD"
+    | "AUD"
+    | "custom";
 
 export interface TilesPreviewType {
     label: string;
@@ -34,6 +50,7 @@ export interface TilesPreviewType {
     change: string;
     previous: string;
     lowerIsBetter: boolean;
+    colourChoice: ColourChoiceEnum;
     colour: string;
     status: string;
     description: string;
@@ -48,6 +65,7 @@ export interface StatStripContainerProps {
     tabIndex?: number;
     tiles: TilesType[];
     columns: number;
+    currencyChoice: CurrencyChoiceEnum;
     currency: string;
     compact: boolean;
     language?: DynamicValue<string>;
@@ -66,6 +84,7 @@ export interface StatStripPreviewProps {
     translate: (text: string) => string;
     tiles: TilesPreviewType[];
     columns: number | null;
+    currencyChoice: CurrencyChoiceEnum;
     currency: string;
     compact: boolean;
     language: string;

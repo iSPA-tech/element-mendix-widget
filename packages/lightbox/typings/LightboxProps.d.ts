@@ -12,6 +12,8 @@ export interface PicturesType {
     imageCaption?: DynamicValue<string>;
 }
 
+export type RatioChoiceEnum = "ratio4x3" | "ratio3x2" | "ratio16x9" | "ratio1x1" | "ratio3x4" | "custom";
+
 export interface PicturesPreviewType {
     image: { type: "static"; imageUrl: string } | { type: "dynamic"; entity: string } | null;
     imageAlt: string;
@@ -30,6 +32,7 @@ export interface LightboxContainerProps {
     caption?: ListExpressionValue<string>;
     pictures: PicturesType[];
     columns: number;
+    ratioChoice: RatioChoiceEnum;
     ratio: string;
     closeText?: DynamicValue<string>;
     zoomText?: DynamicValue<string>;
@@ -56,6 +59,7 @@ export interface LightboxPreviewProps {
     caption: string;
     pictures: PicturesPreviewType[];
     columns: number | null;
+    ratioChoice: RatioChoiceEnum;
     ratio: string;
     closeText: string;
     zoomText: string;

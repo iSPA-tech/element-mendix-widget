@@ -11,10 +11,10 @@ const previewProps = (props: object) => ({ class: 'mx-1', readOnly: false, ...pr
 const action = (canExecute = true) => ({ canExecute, isExecuting: false, execute: vi.fn() })
 
 const base = { name: 'attention1', class: 'mx-name-attention1', maximum: 6, title: v('Cần xử lý'), openText: v('Xử lý') } as const
-const item = (label: string, count: number, more: object = {}) => ({ itemLabel: v(label), count: v(new Big(count)), colour: v('warning'), primary: false, ...more }) as never
+const item = (label: string, count: number, more: object = {}) => ({ itemLabel: v(label), count: v(new Big(count)), colourChoice: 'warning', primary: false, ...more }) as never
 
 it('shows what waits, dangers first, and leaves out a count of 0', () => {
-  render(<AttentionStrip {...base} items={[item('Phiếu chờ duyệt', 5), item('Hết hạn', 0), item('Quá hạn', 1, { colour: v('danger') })]} />)
+  render(<AttentionStrip {...base} items={[item('Phiếu chờ duyệt', 5), item('Hết hạn', 0), item('Quá hạn', 1, { colourChoice: 'expression', colour: v('danger') })]} />)
   const rows = screen.getAllByRole('listitem').map((row) => row.textContent)
   expect(rows).toHaveLength(2)
   expect(rows[0]).toContain('Quá hạn')
@@ -43,7 +43,7 @@ it('is not there when nothing waits', () => {
 })
 
 it('previews every item in the order of the properties', () => {
-  const row = { itemLabel: '', itemText: '', buttonText: '', primary: false }
+  const row = { itemLabel: '', itemText: '', colourChoice: 'warning', colour: '', buttonText: '', primary: false }
   render(<Preview {...previewProps({ title: '', openText: 'Open', items: [{ ...row, itemLabel: 'First' }, { ...row, itemLabel: 'Second' }] })} />)
   expect(screen.getAllByRole('listitem').map((el) => /First|Second/.exec(el.textContent!)?.[0])).toEqual(['First', 'Second'])
 })

@@ -5,6 +5,8 @@
  */
 import { DynamicValue, EditableValue } from "mendix";
 
+export type FormatChoiceEnum = "hm" | "hms" | "hma" | "custom";
+
 export type SizeEnum = "sm" | "base" | "lg";
 
 export interface TimePickerContainerProps {
@@ -12,6 +14,7 @@ export interface TimePickerContainerProps {
     tabIndex?: number;
     id: string;
     value: EditableValue<Date>;
+    formatChoice: FormatChoiceEnum;
     format: string;
     placeholder?: DynamicValue<string>;
     hourStep: number;
@@ -29,6 +32,7 @@ export interface TimePickerPreviewProps {
     renderMode: "design" | "xray" | "structure";
     translate: (text: string) => string;
     value: string;
+    formatChoice: FormatChoiceEnum;
     format: string;
     placeholder: string;
     hourStep: number | null;

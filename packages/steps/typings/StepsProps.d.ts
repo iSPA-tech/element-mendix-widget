@@ -7,6 +7,8 @@ import { DynamicValue, ListExpressionValue, ListValue } from "mendix";
 import { Big } from "big.js";
 import { CSSProperties } from "react";
 
+export type StepStatusChoiceEnum = "auto" | "expression";
+
 export type SizeEnum = "default" | "small";
 
 export interface StepsContainerProps {
@@ -18,6 +20,7 @@ export interface StepsContainerProps {
     stepTitle?: ListExpressionValue<string>;
     stepSubtitle?: ListExpressionValue<string>;
     stepDescription?: ListExpressionValue<string>;
+    stepStatusChoice: StepStatusChoiceEnum;
     stepStatus?: ListExpressionValue<string>;
     current?: DynamicValue<Big>;
     size: SizeEnum;
@@ -40,6 +43,7 @@ export interface StepsPreviewProps {
     stepTitle: string;
     stepSubtitle: string;
     stepDescription: string;
+    stepStatusChoice: StepStatusChoiceEnum;
     stepStatus: string;
     current: string;
     size: SizeEnum;

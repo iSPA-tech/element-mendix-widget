@@ -52,7 +52,7 @@ Pluggable web widgets for Mendix Studio Pro, built on [iSPA Element](https://git
 | [iSPA Tree](#tree) | `tech.ispa.element.tree.Tree` | Nested objects that open and close, with selection |
 | [iSPA Usage Meter](#usage-meter) | `tech.ispa.element.usagemeter.UsageMeter` | A bar split into parts that shows how much of a limit is used |
 
-The widgets are built with the Mendix 11.16 widget tools and React 19. They have unit tests and run in Chromium with Mendix properties replaced by test values. They have not been checked in Studio Pro yet.
+The widgets are built with the Mendix 11.16 widget tools and React 19. They have unit tests and run in Chromium with Mendix properties replaced by test values. An earlier build was loaded in Studio Pro 11.11. This one has not been checked there yet.
 
 ## Install
 
@@ -62,6 +62,10 @@ The widgets are built with the Mendix 11.16 widget tools and React 19. They have
 4. Find the widget in the toolbox under **iSPA Element**.
 
 The widgets have to be inside a data container, such as a data view.
+
+After a new version of a widget, right-click it in Studio Pro and choose **Update all widgets**.
+
+A property is in the dialog only when it has an effect. **Class name**, for example, is there with the colour **Own class**, and **Pixels** with the size **Number of pixels**.
 
 ## Action Bar
 
@@ -77,16 +81,18 @@ The bar stays at the bottom of the window and lies over the page. Leave some roo
 
 | Property | Type | Description |
 | --- | --- | --- |
-| Colour | Expression, String | `'default'`, `'info'`, `'success'`, `'warning'` or `'danger'`. Any other value shows as `'default'`. |
+| Colour | Enumeration | Default, Success, Info, Warning, Danger, Own class or By expression |
+| Expression for the colour | Expression, String | With **By expression**: `'default'`, `'success'`, `'info'`, `'warning'` or `'danger'`. Any other value shows as `'default'`. |
+| Class name | String | With **Own class**, see [Own colours](#own-colours) |
 | Title, Text | Text template | |
 | Content | Widgets | Below the text |
 | Buttons | Widgets | At the end of the message |
 | Show icon, Coloured edge | Boolean | |
 | Can be dismissed | Boolean | The message ends with a button that hides it. It shows again when the page opens again. |
-| On dismiss | Action | Runs after the message is hidden, for example to remember that the user has read it |
+| On dismiss | Action | With **Can be dismissed**. Runs after the message is hidden, for example to remember that the user has read it |
 | Name of the dismiss button | Text template | Read out by screen readers |
 
-Screen readers read a `'warning'` or `'danger'` alert out at once, and the others when they are free.
+Screen readers read a Warning or Danger alert out at once, and the others when they are free.
 
 ## Attention Strip
 
@@ -96,7 +102,7 @@ Screen readers read a `'warning'` or `'danger'` alert out at once, and the other
 | Items shown | Integer | |
 | Texts | Text template | Title and Button |
 
-Each item has a **Label**, a **Count**, a **Text**, a **Colour**, a **Button** and an action. An item with a count of 0 is not shown, and the strip is not shown when no item is left.
+Each item has a **Label**, a **Count**, a **Text**, a **Colour** (Warning, Danger or By expression), a **Button** and an action. An item with Danger comes before the others. An item with a count of 0 is not shown, and the strip is not shown when no item is left.
 
 ## Avatar
 
@@ -106,7 +112,7 @@ Each item has a **Label**, a **Count**, a **Text**, a **Colour**, a **Button** a
 | Picture | Image | |
 | Address of the picture | Expression, String | Used when no picture is chosen above |
 | Size | Enumeration | Small, Medium, Large or Number of pixels |
-| Pixels | Integer | Only with the size "Number of pixels" |
+| Pixels | Integer | With the size **Number of pixels** |
 | Shape | Enumeration | Round or Square |
 
 ## Avatar Group
@@ -125,13 +131,15 @@ Each item has a **Label**, a **Count**, a **Text**, a **Colour**, a **Button** a
 | Property | Type | Description |
 | --- | --- | --- |
 | Text | Text template | The text of the badge |
-| Colour | Expression, String | `'default'`, `'secondary'`, `'primary'`, `'success'`, `'warning'`, `'danger'` or `'info'`. Any other value shows as `'default'`. |
+| Colour | Enumeration | Default, Secondary, Primary, Success, Info, Warning, Danger, Own class or By expression |
+| Expression for the colour | Expression, String | With **By expression**: `'default'`, `'secondary'`, `'primary'`, `'success'`, `'info'`, `'warning'` or `'danger'`. Any other value shows as `'default'`. |
+| Class name | String | With **Own class**, see [Own colours](#own-colours) |
 | Size | Enumeration | Small, Medium or Large |
 | Show dot | Boolean | A dot before the text, in the colour of the text |
 | On remove | Action | Adds a remove button. The action has to take the badge away, for example by deleting the object. The button is left out while the user may not run the action. |
 | Name of the remove button | Text template | Read out by screen readers |
 
-To colour a badge by status, use an expression such as:
+To colour a badge by status, choose **By expression** and use an expression such as:
 
 ```
 if $currentObject/Status = Shop.OrderStatus.Paid then 'success' else 'warning'
@@ -230,8 +238,9 @@ The countdown uses the clock of the user's device. Check the time on the server 
 | --- | --- | --- |
 | Attribute | Attribute, Date and time | |
 | Choose a | Enumeration | Day, Week, Month, Quarter or Year. The attribute gets the first day of the period. |
-| With time | Boolean | Hours and minutes beside the calendar. Only for a day. |
-| Format | String | Such as `DD/MM/YYYY` or `DD/MM/YYYY HH:mm`. These are not the letters of Mendix: the day is `DD` and the year `YYYY`. Empty: `YYYY-MM-DD`, and the like for the other choices. |
+| With time | Boolean | Hours and minutes beside the calendar, for a day |
+| Format | Enumeration | 2026-12-31, 31/12/2026, 31-12-2026, 31.12.2026, 12/31/2026 or Other. A month leaves the day out, and **With time** adds the hours and minutes. |
+| Other format | String | With **Other**, and for a week, a quarter and a year. Such as `D MMM YYYY` or `DD/MM/YYYY hh:mm A`. These are not the letters of Mendix: the day is `DD` and the year `YYYY`. Empty: the usual format, such as `YYYY-MM-DD`. |
 | Placeholder | Text template | |
 | First day, Last day | Expression, Date and time | Days outside them cannot be chosen |
 | Size | Enumeration | Small, Medium or Large |
@@ -334,7 +343,8 @@ A number outside the limits becomes the nearest limit. The arrow keys change the
 | Caption | Text template | Below the large picture |
 | Pictures | List of items | See below |
 | Columns | Integer | From 2 to 4. A phone shows two. |
-| Shape of the small pictures | String | Width and height, such as 4/3, 1/1 or 16/9 |
+| Shape of the small pictures | Enumeration | 4 : 3, 3 : 2, 16 : 9, 1 : 1 (square), 3 : 4 (upright) or Other |
+| Other shape | String | With **Other**: the width and the height, such as 21/9 |
 | Texts | Text template | Close button, Zoom button, Previous button, Next button and Counter |
 
 Mendix does not let an image property use a list. For pictures from a list, give the address of each one as an expression, for example from an attribute that holds a link. Images of the app are added under **Pictures**, one by one.
@@ -372,7 +382,8 @@ Escape and a click outside close the panel.
 | --- | --- | --- |
 | Value | Expression, Decimal | |
 | Maximum | Expression, Decimal | The value at which the task is done |
-| Colour | Expression, String | `'primary'`, `'success'`, `'warning'`, `'danger'` or `'info'`. Empty: blue, and green when the task is done. |
+| Colour | Enumeration | Automatic (blue, and green when the task is done), Primary, Success, Info, Warning, Danger or By expression |
+| Expression for the colour | Expression, String | With **By expression**: `'primary'`, `'success'`, `'info'`, `'warning'` or `'danger'`. Any other value is the automatic colour. |
 | Look | Enumeration | Line or Ring |
 | Size | Enumeration | Default or Small |
 | Show percentage | Boolean | |
@@ -397,15 +408,16 @@ Escape and a click outside close the panel.
 | Start | Attribute, Date and time | Gets the first day of the first period |
 | End | Attribute, Date and time | Gets the first day of the last period |
 | Choose a | Enumeration | Day, Week, Month, Quarter or Year |
-| With time | Boolean | Hours and minutes beside the calendar. Only for a day. |
-| Format | String | Such as DD/MM/YYYY or DD/MM/YYYY HH:mm. Empty: YYYY-MM-DD, and the like for the other choices. |
+| With time | Boolean | Hours and minutes beside the calendar, for a day |
+| Format | Enumeration | 2026-12-31, 31/12/2026, 31-12-2026, 31.12.2026, 12/31/2026 or Other. A month leaves the day out, and **With time** adds the hours and minutes. |
+| Other format | String | With **Other**, and for a week, a quarter and a year. Such as `D MMM YYYY` or `DD/MM/YYYY hh:mm A`. These are not the letters of Mendix: the day is `DD` and the year `YYYY`. Empty: the usual format, such as `YYYY-MM-DD`. |
 | First day | Expression, Date and time | Days before it cannot be chosen |
 | Last day | Expression, Date and time | Days after it cannot be chosen |
 | Size | Enumeration | Small, Medium or Large |
 | Show clear button | Boolean | |
 | Language | Text template | Language of the names of months and days, such as `'en-GB'` or `'vi-VN'`. Empty: the language of the page. |
 | On change | Action | Runs once, after both attributes are set |
-| Texts | Text template | Start, End, Now, OK, Clear and Calendar |
+| Texts | Text template | Start, End, OK, Clear and Calendar |
 
 Both attributes hold the start of a day: a period from 1 to 3 December ends on 3 December at 00:00. Compare with the day after it to include all of the last day. It works in the time zone of the browser.
 
@@ -451,7 +463,8 @@ The label and the editability come from Studio Pro, and the validation message o
 
 | Property | Type | Description |
 | --- | --- | --- |
-| Status | Expression, String | `'success'`, `'info'`, `'warning'` or `'error'`. Any other value shows as `'info'`. |
+| Status | Enumeration | Success, Info, Warning, Error or By expression |
+| Expression for the status | Expression, String | With **By expression**: `'success'`, `'info'`, `'warning'` or `'error'`. Any other value shows as `'info'`. |
 | Title | Text template | |
 | Text | Text template | |
 | Buttons | Widgets | |
@@ -508,7 +521,8 @@ Without content the ring stands alone, and nothing is shown when the loading is 
 | --- | --- | --- |
 | Figures | List of items | See below |
 | Columns | Integer | On a wide screen, from 2 to 6. A phone shows one or two. |
-| Currency | String | Such as VND, USD or EUR. Only for the format "Currency". |
+| Currency | Enumeration | With the format **Currency**: VND, USD, EUR, GBP, JPY, CNY, KRW, THB, SGD, AUD or Other |
+| Other currency | String | With **Other**: three letters, such as CHF |
 | Short large numbers | Boolean | From one million up, such as 192.9M |
 | Language | Text template | Language of the numbers, such as `'en-GB'` or `'vi-VN'`. Empty: the language of the page. |
 
@@ -521,14 +535,16 @@ Each figure has the properties of a **Stat Tile**, without the chart and the fil
 | Label | Text template | |
 | Value | Expression, Decimal | |
 | Format | Enumeration | Number, Currency or Percent |
-| Decimals | Integer | Only for the format "Number" |
-| Currency | String | Such as VND, USD or EUR. Only for the format "Currency". |
+| Decimals | Integer | With the format **Number** |
+| Currency | Enumeration | With the format **Currency**: VND, USD, EUR, GBP, JPY, CNY, KRW, THB, SGD, AUD or Other |
+| Other currency | String | With **Other**: three letters, such as CHF |
 | Short large numbers | Boolean | From one million up, such as 192.9M |
 | After the value | Text template | Such as a unit or / 1,000 |
 | Change (%) | Expression, Decimal | Empty: worked out from the earlier value |
 | Earlier value | Expression, Decimal | |
 | Lower is better | Boolean | An increase is red and a decrease is green |
-| Colour | Expression, String | `'warning'` or `'danger'` for a figure that needs attention, `'success'` or `'info'` for the status text. Empty: neutral. |
+| Colour | Enumeration | Neutral, Success, Info, Warning, Danger or By expression. Warning and Danger colour the figure and the status text, Success and Info the status text only. |
+| Expression for the colour | Expression, String | With **By expression**: `'success'`, `'info'`, `'warning'` or `'danger'`. Any other value is neutral. |
 | Status text | Text template | |
 | Filled part (%) | Expression, Decimal | A thin bar from 0 to 100, such as how much of a limit is used |
 | Text | Text template | At the bottom |
@@ -556,12 +572,13 @@ The change is worked out from the earlier value when it is not given. The chart 
 | --- | --- | --- |
 | Data source | List | One object for each step, shown in the order of the data source |
 | Title, Text beside the title, Description | Text template | |
-| Status | Expression, String | `'wait'`, `'process'`, `'finish'` or `'error'`. Any other value, and an empty one, is decided by the current step. |
+| Status of the steps | Enumeration | By the current step or By expression |
+| Expression for the status | Expression, String | With **By expression**: `'wait'`, `'process'`, `'finish'` or `'error'`. Any other value, and an empty one, is decided by the current step. |
 | Current step | Expression, Integer | Number of the step that is being worked on, from 1. The steps before it show as completed. |
 | Size | Enumeration | Default or Small |
 | Completed, Error | Text template | Read out by screen readers |
 
-For an approval, take the status from the object of each step:
+For an approval, choose **By expression** and take the status from the object of each step:
 
 ```
 if $currentObject/Decision = Shop.Decision.Approved then 'finish'
@@ -588,7 +605,10 @@ The steps stand below each other where there is less than 448 px of room.
 | Property | Type | Description |
 | --- | --- | --- |
 | Text | Text template | |
-| Colour | Expression, String | A name such as `'blue'`, `'green'`, `'red'`, `'orange'`, `'purple'`, `'success'`, `'warning'` or `'error'`, or a hex or rgb colour |
+| Colour | Enumeration | Default, Success, Processing, Warning, Error, Red, Volcano, Orange, Yellow, Lime, Green, Cyan, Blue, Geekblue, Purple, Magenta, Pink, Own colour, Own class or By expression |
+| Expression for the colour | Expression, String | With **By expression**: one of the names in small letters, such as `'green'`, or a hex or rgb colour. Any other value shows as `'default'`. |
+| Colour value | String | With **Own colour**: a hex or rgb colour, such as `#1e3a8a` |
+| Class name | String | With **Own class**, see [Own colours](#own-colours) |
 | Show border | Boolean | |
 | On remove | Action | Adds a remove button. The action has to take the tag away. |
 | Texts | Text template | Name of the remove button |
@@ -598,11 +618,12 @@ The steps stand below each other where there is less than 448 px of room.
 | Property | Type | Description |
 | --- | --- | --- |
 | Attribute | Attribute, Date and time | The day of the attribute stays. Without a value it becomes today. |
-| Format | String | Such as HH:mm, HH:mm:ss or hh:mm A |
+| Format | Enumeration | 14:30, 14:30:05, 02:30 PM or Other |
+| Other format | String | With **Other**, such as `HH.mm` or `hh:mm:ss A` |
 | Placeholder | Text template | |
 | Hours | Integer | |
 | Minutes | Integer | |
-| Seconds | Integer | |
+| Seconds | Integer | With a format that has seconds |
 | Size | Enumeration | Small, Medium or Large |
 | Show clear button | Boolean | |
 | On change | Action | |
@@ -616,10 +637,11 @@ The time can also be typed. It works in the time zone of the browser.
 | --- | --- | --- |
 | Start | Attribute, Date and time | The day of the attribute stays. Without a value it becomes today. |
 | End | Attribute, Date and time | The day of the attribute stays. Without a value it becomes today. |
-| Format | String | Such as HH:mm, HH:mm:ss or hh:mm A |
+| Format | Enumeration | 14:30, 14:30:05, 02:30 PM or Other |
+| Other format | String | With **Other**, such as `HH.mm` or `hh:mm:ss A` |
 | Hours | Integer | |
 | Minutes | Integer | |
-| Seconds | Integer | |
+| Seconds | Integer | With a format that has seconds |
 | Size | Enumeration | Small, Medium or Large |
 | Show clear button | Boolean | |
 | On change | Action | Runs once, after both attributes are set |
@@ -633,7 +655,9 @@ Each attribute keeps its date and gets only a new time. A range over midnight is
 | --- | --- | --- |
 | Data source | List | One object for each event, shown in the order of the data source |
 | Title, Time, Text | Text template | The texts of an event |
-| Colour | Expression, String | Colour of the dot: `'blue'`, `'green'`, `'red'`, `'gray'`, `'processing'`, `'success'`, `'warning'`, `'error'`, or a hex or rgb colour. Any other value shows as `'blue'`. |
+| Colour | Enumeration | The colour of the dots: Blue, Green, Red, Grey, Processing, Success, Warning, Error, Own colour or By expression |
+| Expression for the colour | Expression, String | With **By expression**, for each event: `'blue'`, `'green'`, `'red'`, `'gray'`, `'processing'`, `'success'`, `'warning'` or `'error'`, or a hex or rgb colour. Any other value shows as `'blue'`. |
+| Colour value | String | With **Own colour**: a hex or rgb colour, such as `#1e3a8a` |
 | Content | Widgets | Widgets below the texts of each event |
 | Follow the scroll | Boolean | The line fills and the events light up while the user scrolls past them. The colours of the events are not used then. For users who asked for less motion, all events are lit. |
 | Name of the list | Text template | Read out by screen readers, for example "Order history" |
@@ -698,7 +722,7 @@ The arrow keys move through the tree, open and close.
 | Language | Text template | Language of the numbers, such as `'en-GB'` or `'vi-VN'`. Empty: the language of the page. |
 | Texts | Text template | Used, Near the limit and At the limit |
 
-Each part has a **Label**, a **Value** and a **Colour**.
+Each part has a **Label**, a **Value** and a **Colour**: Automatic (by how much of the limit is used), Neutral, Primary, Success, Info, Warning, Danger or By expression.
 
 ## Colours
 
@@ -715,6 +739,20 @@ The widgets read their colours from CSS variables. Set a variable on `:root` in 
 The same names exist for `success`, `warning`, `danger` and `info`. Text and lines use `--color-ink`, `--color-ink-muted`, `--color-surface` and `--color-border`. Font and font size come from the page.
 
 Dark mode is on inside an element with the class `dark` or the attribute `data-theme="dark"`, usually `<html>`. A colour set on `:root` also applies there, so set its dark value on `.dark` as well.
+
+### Own colours
+
+A Badge, an Alert and a Tag also take a class of your theme. Choose **Own class** as the colour and enter the class name, without a dot. The widget keeps its shape and leaves all colours to the class, whichever file loads first:
+
+```css
+.badge-gold {
+  background: #fef3c7;
+  color: #92400e;
+  border-color: #f59e0b;
+}
+```
+
+Without `border-color` there is no border. For a class that depends on the data, choose **Own class**, leave the class name empty and use **Dynamic classes** on the Appearance tab.
 
 ## Development
 

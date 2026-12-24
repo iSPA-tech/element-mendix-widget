@@ -24,9 +24,17 @@
                     <caption>Description</caption>
                     <description />
                 </property>
+                <property key="stepStatusChoice" type="enumeration" defaultValue="auto">
+                    <caption>Status of the steps</caption>
+                    <description />
+                    <enumerationValues>
+                        <enumerationValue key="auto">By the current step</enumerationValue>
+                        <enumerationValue key="expression">By expression</enumerationValue>
+                    </enumerationValues>
+                </property>
                 <property key="stepStatus" type="expression" dataSource="data" required="false">
-                    <caption>Status</caption>
-                    <description>'wait', 'process', 'finish' or 'error'. Any other value, and an empty one, is decided by the current step.</description>
+                    <caption>Expression for the status</caption>
+                    <description>Gives 'wait', 'process', 'finish' or 'error' for a step. Any other value, and an empty one, is decided by the current step.</description>
                     <returnType type="String" />
                 </property>
             </propertyGroup>

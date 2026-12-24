@@ -12,7 +12,7 @@ type Step = { id: string; title: string; by?: string; status?: string }
 const steps: Step[] = [{ id: '1', title: 'Request' }, { id: '2', title: 'Manager', by: 'An' }, { id: '3', title: 'Finance' }]
 const list = (items: Step[] | undefined, status = 'available') => ({ status, items }) as never
 const field = (key: keyof Step) => ({ get: (item: Step) => v(item[key]) }) as never
-const base = { name: 'steps1', class: 'mx-name-steps1', size: 'default', data: list(steps), stepTitle: field('title'), stepSubtitle: field('by'), stepStatus: field('status') } as const
+const base = { name: 'steps1', class: 'mx-name-steps1', size: 'default', data: list(steps), stepTitle: field('title'), stepSubtitle: field('by'), stepStatusChoice: 'auto', stepStatus: field('status') } as const
 const states = () => screen.getAllByRole('listitem').map((item) => item.dataset.status)
 
 it('counts the current step from 1', () => {
@@ -24,8 +24,14 @@ it('counts the current step from 1', () => {
 
 it('takes the status of the object, and the texts for screen readers', () => {
   const data = list([{ ...steps[0]!, status: 'finish' }, { ...steps[1]!, status: 'error' }, { ...steps[2]!, status: 'nope' }])
-  render(<Steps {...base} data={data} finishText={v('Đã duyệt')} errorText={v('Từ chối')} />)
+  render(<Steps {...base} data={data} stepStatusChoice="expression" finishText={v('Đã duyệt')} errorText={v('Từ chối')} />)
   expect(states()).toEqual(['finish', 'error', 'wait'])
+  cleanup()
+  // Without the choice the current step decides alone.
+  render(<Steps {...base} data={data} finishText={v('Đã duyệt')} errorText={v('Từ chối')} />)
+  expect(states()).toEqual(['process', 'wait', 'wait'])
+  cleanup()
+  render(<Steps {...base} data={data} stepStatusChoice="expression" finishText={v('Đã duyệt')} errorText={v('Từ chối')} />)
   expect(screen.getAllByRole('listitem').map((item) => item.querySelector('[data-part="title-row"]')!.textContent)).toEqual(['Đã duyệtRequest', 'Từ chốiManagerAn', 'Finance'])
 })
 

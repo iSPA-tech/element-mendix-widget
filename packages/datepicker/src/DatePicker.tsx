@@ -1,12 +1,13 @@
 import { useId, type ReactElement } from 'react'
 import { IDatePicker, IspaProvider } from '@ispa-tech/element-react'
 import type { DatePickerContainerProps } from '../typings/DatePickerProps'
-import { language, outside, timeOf, VIETNAMESE } from 'widget-shared'
+import { dateFormat, language, outside, timeOf, VIETNAMESE } from 'widget-shared'
 import './ui/DatePicker.css'
 
 export function DatePicker(props: DatePickerContainerProps): ReactElement {
-  const { id, tabIndex, value, picker, showTime, format, placeholder, minDate, maxDate, size, clearable } = props
+  const { id, tabIndex, value, picker, showTime, formatChoice, placeholder, minDate, maxDate, size, clearable } = props
   const messageId = useId()
+  const format = dateFormat(formatChoice, props.format, picker, showTime)
   const locale = language(props.language?.value)
   const texts: Record<string, string | undefined> = {
     ...(locale.startsWith('vi') ? VIETNAMESE : {}),

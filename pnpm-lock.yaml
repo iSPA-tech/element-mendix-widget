@@ -72,6 +72,9 @@ importers:
       '@ispa-tech/element-react':
         specifier: file:../../.local/react.tgz
         version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      widget-shared:
+        specifier: workspace:*
+        version: link:../../shared
     devDependencies:
       '@mendix/pluggable-widgets-tools':
         specifier: 11.16.2
@@ -133,6 +136,9 @@ importers:
       '@ispa-tech/element-react':
         specifier: file:../../.local/react.tgz
         version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      widget-shared:
+        specifier: workspace:*
+        version: link:../../shared
     devDependencies:
       '@mendix/pluggable-widgets-tools':
         specifier: 11.16.2
@@ -271,6 +277,9 @@ importers:
       '@ispa-tech/element-react':
         specifier: file:../../.local/react.tgz
         version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      widget-shared:
+        specifier: workspace:*
+        version: link:../../shared
     devDependencies:
       '@mendix/pluggable-widgets-tools':
         specifier: 11.16.2
@@ -284,6 +293,9 @@ importers:
       '@ispa-tech/element-react':
         specifier: file:../../.local/react.tgz
         version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      widget-shared:
+        specifier: workspace:*
+        version: link:../../shared
     devDependencies:
       '@mendix/pluggable-widgets-tools':
         specifier: 11.16.2
@@ -297,6 +309,9 @@ importers:
       '@ispa-tech/element-react':
         specifier: file:../../.local/react.tgz
         version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      widget-shared:
+        specifier: workspace:*
+        version: link:../../shared
     devDependencies:
       '@mendix/pluggable-widgets-tools':
         specifier: 11.16.2
@@ -493,6 +508,9 @@ importers:
       '@ispa-tech/element-react':
         specifier: file:../../.local/react.tgz
         version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      widget-shared:
+        specifier: workspace:*
+        version: link:../../shared
     devDependencies:
       '@mendix/pluggable-widgets-tools':
         specifier: 11.16.2
@@ -615,6 +633,9 @@ importers:
       '@ispa-tech/element-react':
         specifier: file:../../.local/react.tgz
         version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      widget-shared:
+        specifier: workspace:*
+        version: link:../../shared
     devDependencies:
       '@mendix/pluggable-widgets-tools':
         specifier: 11.16.2
@@ -660,6 +681,9 @@ importers:
       '@ispa-tech/element-react':
         specifier: file:../../.local/react.tgz
         version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      widget-shared:
+        specifier: workspace:*
+        version: link:../../shared
     devDependencies:
       '@mendix/pluggable-widgets-tools':
         specifier: 11.16.2
@@ -1618,15 +1642,15 @@ packages:
     engines: {node: '>=12'}
 
   '@ispa-tech/element-core@file:.local/core.tgz':
-    resolution: {integrity: sha512-2H3IWCmYR3zNEKycb1k+GxOA5ro3amLDCH9h7ViYTByI0BfaOj4E/ndSVm2nNtiNI1KI+9ZnpKOlKYvXfjnRJw==, tarball: file:.local/core.tgz}
+    resolution: {integrity: sha512-ITIllgJLxXhoZrjvrEQaH+K/R6G3knWInW7aL5TVAHCc6C6fKpDmxFM9qXz5VJuHB92ALsNvpcZUrA86D6OeIg==, tarball: file:.local/core.tgz}
     version: 2026.12.11
 
   '@ispa-tech/element-css@file:.local/css.tgz':
-    resolution: {integrity: sha512-B4S5ZYlR8N2z1lPE8cwXlOt33Ui0J09GdPq8+Xz6FsfaIKVavpFIZARzDyNlod+NZsYoYXfVoRoq+oZXZWtH2w==, tarball: file:.local/css.tgz}
+    resolution: {integrity: sha512-NZUtyTBt2Q2no7SLBaTyGKYuWasqYPQYTXOcPBmPudjPZuQ3Cd3AfmEYOoqFClsVgVQHIj/KbHn/Lg34YsdpdA==, tarball: file:.local/css.tgz}
     version: 2026.12.11
 
   '@ispa-tech/element-react@file:.local/react.tgz':
-    resolution: {integrity: sha512-6bTvmbHLHYFjODvfL4uodEgzFsfYWkRnmxRDTY5sEO2qa4OCnz2Vp0DXG7mb8PwE2Io9y1MTFlfJxilXW5hiWQ==, tarball: file:.local/react.tgz}
+    resolution: {integrity: sha512-6lXjgZRTLHBQGCGONjJPXi9sT3O3I0GTfS7Ut961oXlBQ2rblg4T6HOHVv99zBCgznv+8lx/JO1Gpy0Y2YJviw==, tarball: file:.local/react.tgz}
     version: 2026.12.11
     peerDependencies:
       '@ispa-tech/element-css': 2026.12.11

@@ -10,12 +10,12 @@ const action = (canExecute = true) => ({ canExecute, isExecuting: false, execute
 const slot = { widgetCount: 0, renderer: ({ caption }: { caption?: string }) => <i>{caption}</i> }
 const previewProps = (props: object) => ({ class: 'mx-1', readOnly: false, ...props }) as never as Parameters<typeof Preview>[0]
 
-const base = { name: 'alert1', class: 'mx-name-alert1', showIcon: true, accent: false, dismissible: false } as const
+const base = { name: 'alert1', class: 'mx-name-alert1', colourChoice: 'info', colourClass: '', showIcon: true, accent: false, dismissible: false } as const
 
 it('is read out at once only for a warning or a danger', () => {
-  const { rerender } = render(<Alert {...base} variant={v('danger')} title={v('Not saved')} text={v('Try again')} />)
+  const { rerender } = render(<Alert {...base} colourChoice="danger" title={v('Not saved')} text={v('Try again')} />)
   expect(screen.getByRole('alert').textContent).toBe('Not savedTry again')
-  rerender(<Alert {...base} variant={v('success')} text={v('Saved')} />)
+  rerender(<Alert {...base} colourChoice="expression" variant={v('success')} text={v('Saved')} />)
   expect(screen.getByRole('status').textContent).toBe('Saved')
 })
 
@@ -41,8 +41,14 @@ it('holds widgets below the text and buttons at the end', () => {
   expect(screen.getByRole('button', { name: 'Undo' })).toBeTruthy()
 })
 
+it('leaves the colours to an own class', () => {
+  render(<Alert {...base} colourChoice="none" colourClass="alert-gold" text={v('Saved')} />)
+  expect(screen.getByRole('status').className).toContain('ispa-alert--none')
+  expect(screen.getByRole('status').className).toContain('mx-name-alert1 alert-gold')
+})
+
 it('previews the colour that is written as a text', () => {
-  render(<Preview {...previewProps({ variant: "'danger'", title: '', text: 'Hello', content: slot, actions: slot, showIcon: true, accent: false, dismissible: true })} />)
+  render(<Preview {...previewProps({ colourChoice: 'expression', variant: "'danger'", colourClass: '', title: '', text: 'Hello', content: slot, actions: slot, showIcon: true, accent: false, dismissible: true })} />)
   expect(screen.getByRole('alert').textContent).toContain('Hello')
   expect(screen.getByText('Buttons')).toBeTruthy()
 })

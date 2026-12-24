@@ -7,6 +7,8 @@ import { Big } from "big.js";
 import { DynamicValue } from "mendix";
 import { CSSProperties } from "react";
 
+export type ColourChoiceEnum = "auto" | "primary" | "success" | "info" | "warning" | "danger" | "expression";
+
 export type LookEnum = "line" | "circle";
 
 export type SizeEnum = "default" | "small";
@@ -18,6 +20,7 @@ export interface ProgressContainerProps {
     tabIndex?: number;
     value: DynamicValue<Big>;
     maximum?: DynamicValue<Big>;
+    colourChoice: ColourChoiceEnum;
     colour?: DynamicValue<string>;
     look: LookEnum;
     size: SizeEnum;
@@ -38,6 +41,7 @@ export interface ProgressPreviewProps {
     translate: (text: string) => string;
     value: string;
     maximum: string;
+    colourChoice: ColourChoiceEnum;
     colour: string;
     look: LookEnum;
     size: SizeEnum;

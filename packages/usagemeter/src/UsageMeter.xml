@@ -22,9 +22,23 @@
                                 <description />
                                 <returnType type="Decimal" />
                             </property>
-                            <property key="partColour" type="expression" required="false">
+                            <property key="colourChoice" type="enumeration" defaultValue="auto">
                                 <caption>Colour</caption>
-                                <description>'primary', 'success', 'warning', 'danger' or 'info', or 'neutral'. Empty: by how much of the limit is used.</description>
+                                <description>Automatic: by how much of the limit is used</description>
+                                <enumerationValues>
+                                    <enumerationValue key="auto">Automatic</enumerationValue>
+                                    <enumerationValue key="neutral">Neutral</enumerationValue>
+                                    <enumerationValue key="primary">Primary</enumerationValue>
+                                    <enumerationValue key="success">Success</enumerationValue>
+                                    <enumerationValue key="info">Info</enumerationValue>
+                                    <enumerationValue key="warning">Warning</enumerationValue>
+                                    <enumerationValue key="danger">Danger</enumerationValue>
+                                    <enumerationValue key="expression">By expression</enumerationValue>
+                                </enumerationValues>
+                            </property>
+                            <property key="partColour" type="expression" required="false">
+                                <caption>Expression for the colour</caption>
+                                <description>Gives 'neutral', 'primary', 'success', 'info', 'warning' or 'danger'. Any other value is the automatic colour.</description>
                                 <returnType type="String" />
                             </property>
                         </propertyGroup>

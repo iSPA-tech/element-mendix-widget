@@ -7,6 +7,8 @@ import { ActionValue, DynamicValue, EditableValue } from "mendix";
 
 export type PickerEnum = "date" | "week" | "month" | "quarter" | "year";
 
+export type FormatChoiceEnum = "ymd" | "dmySlash" | "dmyDash" | "dmyDot" | "mdySlash" | "custom";
+
 export type SizeEnum = "sm" | "base" | "lg";
 
 export interface RangePickerContainerProps {
@@ -17,6 +19,7 @@ export interface RangePickerContainerProps {
     end: EditableValue<Date>;
     picker: PickerEnum;
     showTime: boolean;
+    formatChoice: FormatChoiceEnum;
     format: string;
     minDate?: DynamicValue<Date>;
     maxDate?: DynamicValue<Date>;
@@ -24,7 +27,6 @@ export interface RangePickerContainerProps {
     clearable: boolean;
     startText?: DynamicValue<string>;
     endText?: DynamicValue<string>;
-    nowText?: DynamicValue<string>;
     okText?: DynamicValue<string>;
     clearText?: DynamicValue<string>;
     calendarText?: DynamicValue<string>;
@@ -40,6 +42,7 @@ export interface RangePickerPreviewProps {
     end: string;
     picker: PickerEnum;
     showTime: boolean;
+    formatChoice: FormatChoiceEnum;
     format: string;
     minDate: string;
     maxDate: string;
@@ -47,7 +50,6 @@ export interface RangePickerPreviewProps {
     clearable: boolean;
     startText: string;
     endText: string;
-    nowText: string;
     okText: string;
     clearText: string;
     calendarText: string;
