@@ -2,20 +2,3 @@
 @import "@ispa-tech/element-css/dist/tokens.css";
 @import "@ispa-tech/element-css/dist/avatar.css";
 @import "@ispa-tech/element-css/dist/avatar-group.css";
-
-/* The overlap of Element hides a part of the second initial. Here the letters are smaller and the avatars overlap less. */
-.ispa-avatar-group > .ispa-avatar:not(:last-child) {
-    margin-inline-end: -4px;
-}
-.ispa-avatar-group > .ispa-avatar--small:not(:last-child) {
-    margin-inline-end: -2px;
-}
-.ispa-avatar-group > .ispa-avatar--small {
-    font-size: 10px;
-}
-.ispa-avatar-group > .ispa-avatar--default {
-    font-size: 12px;
-}
-.ispa-avatar-group > .ispa-avatar--large {
-    font-size: 14px;
-}

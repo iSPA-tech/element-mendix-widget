@@ -1461,15 +1461,15 @@ packages:
     engines: {node: '>=12'}
 
   '@ispa-tech/element-core@file:.local/core.tgz':
-    resolution: {integrity: sha512-sxvWvqaK8ePoa7Jhlh3AYjREdAifGT5AckHQjKaZI6vWXf/tGdpZFLiUYOUd7qpQdScrEgXOcH0KPhejvkTXEg==, tarball: file:.local/core.tgz}
+    resolution: {integrity: sha512-eATefq6reWo5F0+eI/RJ7KLCxl570jtmr79tb7PnUUYR8amneBEc6B1+ZgB+AIRoS7eJBEFShG1G4uvpxIy+8Q==, tarball: file:.local/core.tgz}
     version: 2026.12.11
 
   '@ispa-tech/element-css@file:.local/css.tgz':
-    resolution: {integrity: sha512-19dRva/oAjrS7xmTyUfL6kap+FgzWuFY4PRJA7MswAjcQh/n5JxTNHgQPq2d1qWhnMYntGu2eALWoSsYxszevQ==, tarball: file:.local/css.tgz}
+    resolution: {integrity: sha512-Y9Eps5SlUjd7um+tMs9WmvbCUTZJ1HebeWakA4ZlKRRbuxSawg1gKI7J6iTExfhReNVyVeERjK49vLr6JbfNuw==, tarball: file:.local/css.tgz}
     version: 2026.12.11
 
   '@ispa-tech/element-react@file:.local/react.tgz':
-    resolution: {integrity: sha512-/IfHa7IGxKwKQYHsRA+6nOIcw3KDNV7TMvuYEzHWvE2BpOQ57K1Jy8zILCTTGyx3OKggAvKv8z2jio3kKqTB0A==, tarball: file:.local/react.tgz}
+    resolution: {integrity: sha512-WeA2LnuMM8hptqIFoLouf/u6zc4+he8WDRSo3VTQkwzmuCArfm8PrmG69e5WzJf2DX99a0DCNVT9tEg4Ed+NVA==, tarball: file:.local/react.tgz}
     version: 2026.12.11
     peerDependencies:
       '@ispa-tech/element-css': 2026.12.11
