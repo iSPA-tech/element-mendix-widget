@@ -1461,11 +1461,11 @@ packages:
     engines: {node: '>=12'}
 
   '@ispa-tech/element-core@file:.local/core.tgz':
-    resolution: {integrity: sha512-eATefq6reWo5F0+eI/RJ7KLCxl570jtmr79tb7PnUUYR8amneBEc6B1+ZgB+AIRoS7eJBEFShG1G4uvpxIy+8Q==, tarball: file:.local/core.tgz}
+    resolution: {integrity: sha512-7lgZlcF4MvBA8Kwxh3GO08QWh4ALO0bjMZchyz0sT4RJRDasLLR7+pG8eCy40YoxMShiyiA3gpEMOeaoYPUWEA==, tarball: file:.local/core.tgz}
     version: 2026.12.11
 
   '@ispa-tech/element-css@file:.local/css.tgz':
-    resolution: {integrity: sha512-Y9Eps5SlUjd7um+tMs9WmvbCUTZJ1HebeWakA4ZlKRRbuxSawg1gKI7J6iTExfhReNVyVeERjK49vLr6JbfNuw==, tarball: file:.local/css.tgz}
+    resolution: {integrity: sha512-XL2uBBiwxwxCuZs+b4/nDD7ACeQnUpR1gnkaaW7/UTupLFiwdJr7PnUGjPCFSYjBTcT0JPTpg6xUNDNvWj2Yow==, tarball: file:.local/css.tgz}
     version: 2026.12.11
 
   '@ispa-tech/element-react@file:.local/react.tgz':
