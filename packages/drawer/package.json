@@ -13,8 +13,8 @@
     "developmentPort": 3000
   },
   "scripts": {
-    "build": "pluggable-widgets-tools build:web",
-    "release": "pluggable-widgets-tools release:web",
+    "build": "pluggable-widgets-tools build:web && node ../../scripts/finish.mjs",
+    "release": "pluggable-widgets-tools release:web && node ../../scripts/finish.mjs",
     "lint": "tsc --noEmit",
     "test": "vitest run"
   },

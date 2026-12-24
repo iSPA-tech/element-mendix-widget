@@ -4,7 +4,7 @@
     <description>Overlapping pictures of the people on a task or a team, with a count of the rest</description>
     <studioProCategory>iSPA Element</studioProCategory>
     <studioCategory>iSPA Element</studioCategory>
-    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget#avatar-group</helpUrl>
+    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget/blob/main/README.md</helpUrl>
     <properties>
         <propertyGroup caption="General">
             <propertyGroup caption="People">

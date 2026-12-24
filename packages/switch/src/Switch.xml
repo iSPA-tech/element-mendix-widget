@@ -4,7 +4,7 @@
     <description>On and off control for a Boolean</description>
     <studioProCategory>iSPA Element</studioProCategory>
     <studioCategory>iSPA Element</studioCategory>
-    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget#switch</helpUrl>
+    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget/blob/main/README.md</helpUrl>
     <properties>
         <propertyGroup caption="General">
             <propertyGroup caption="General">

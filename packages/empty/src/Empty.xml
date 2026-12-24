@@ -4,7 +4,7 @@
     <description>Placeholder for a list or a panel with nothing in it</description>
     <studioProCategory>iSPA Element</studioProCategory>
     <studioCategory>iSPA Element</studioCategory>
-    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget#empty</helpUrl>
+    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget/blob/main/README.md</helpUrl>
     <properties>
         <propertyGroup caption="General">
             <propertyGroup caption="General">

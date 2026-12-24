@@ -4,7 +4,7 @@
     <description>Bar at the bottom of the window with a message and buttons, for unsaved changes or selected rows</description>
     <studioProCategory>iSPA Element</studioProCategory>
     <studioCategory>iSPA Element</studioCategory>
-    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget#action-bar</helpUrl>
+    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget/blob/main/README.md</helpUrl>
     <properties>
         <propertyGroup caption="General">
             <propertyGroup caption="General">

@@ -4,7 +4,7 @@
     <description>How far a task has come, as a line or a ring</description>
     <studioProCategory>iSPA Element</studioProCategory>
     <studioCategory>iSPA Element</studioCategory>
-    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget#progress</helpUrl>
+    <helpUrl>https://github.com/iSPA-tech/element-mendix-widget/blob/main/README.md</helpUrl>
     <properties>
         <propertyGroup caption="General">
             <propertyGroup caption="General">

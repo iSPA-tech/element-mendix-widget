@@ -567,7 +567,7 @@ pnpm lint
 pnpm test
 ```
 
-`pnpm build` writes each package to `packages/<widget>/dist/<version>/`.
+`pnpm build` writes each package to `packages/<widget>/dist/<version>/`. `pnpm release` does the same without source maps, for a small file.
 
 ## License
 
