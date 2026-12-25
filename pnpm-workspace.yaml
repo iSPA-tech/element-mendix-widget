@@ -2,8 +2,5 @@ packages:
   - packages/*
   - shared
 overrides:
-  '@ispa-tech/element-core': file:.local/core.tgz
-  '@ispa-tech/element-css': file:.local/css.tgz
-  '@ispa-tech/element-react': file:.local/react.tgz
   # Packs the .mpk. From 6.2 it loads a native module that needs Node 24.12.
   zip-a-folder: 6.1.1

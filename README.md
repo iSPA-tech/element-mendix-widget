@@ -52,12 +52,12 @@ Pluggable web widgets for Mendix Studio Pro, built on [iSPA Element](https://git
 | [iSPA Tree](#tree) | `tech.ispa.element.tree.Tree` | Nested objects that open and close, with selection |
 | [iSPA Usage Meter](#usage-meter) | `tech.ispa.element.usagemeter.UsageMeter` | A bar split into parts that shows how much of a limit is used |
 
-The widgets are built with the Mendix 11.16 widget tools and React 19. They have unit tests and run in Chromium with Mendix properties replaced by test values. An earlier build was loaded in Studio Pro 11.11. This one has not been checked there yet.
+The widgets are built with the Mendix 11.16 widget tools and React 19. They have unit tests and run in Chromium with Mendix properties replaced by test values. They were tried in Studio Pro 11.11, though not with every setting. The structure mode shows each widget with its texts, its colours and the places for other widgets.
 
 ## Install
 
-1. Build the widgets (see [Development](#development)).
-2. Copy the `.mpk` file from `packages/<widget>/dist/<version>/` to the `widgets` folder of your Mendix app.
+1. Download the `.mpk` file of a widget, or the zip file with all of them, from the [releases](https://github.com/iSPA-tech/element-mendix-widget/releases).
+2. Copy the `.mpk` files to the `widgets` folder of your Mendix app.
 3. In Studio Pro, choose **App > Synchronize App Directory**.
 4. Find the widget in the toolbox under **iSPA Element**.
 
@@ -766,6 +766,8 @@ pnpm test
 ```
 
 `pnpm build` writes each package to `packages/<widget>/dist/<version>/`. `pnpm release` does the same without source maps, for a small file.
+
+`pnpm pictures` draws the icons and tiles of the toolbox again from `scripts/pictures.mjs`. The structure mode of a widget is `getPreview` in its `editorConfig.ts`.
 
 ## License
 

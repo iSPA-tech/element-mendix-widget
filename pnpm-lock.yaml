@@ -5,9 +5,6 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  '@ispa-tech/element-core': file:.local/core.tgz
-  '@ispa-tech/element-css': file:.local/css.tgz
-  '@ispa-tech/element-react': file:.local/react.tgz
   zip-a-folder: 6.1.1
 
 importers:
@@ -57,11 +54,11 @@ importers:
   packages/actionbar:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -73,11 +70,11 @@ importers:
   packages/alert:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -89,11 +86,11 @@ importers:
   packages/attentionstrip:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -105,11 +102,11 @@ importers:
   packages/avatar:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -121,11 +118,11 @@ importers:
   packages/avatargroup:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -137,11 +134,11 @@ importers:
   packages/badge:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -153,11 +150,11 @@ importers:
   packages/badgecount:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -169,11 +166,11 @@ importers:
   packages/breadcrumb:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -185,11 +182,11 @@ importers:
   packages/card:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -201,11 +198,11 @@ importers:
   packages/chipgroup:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -217,11 +214,11 @@ importers:
   packages/collapse:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -233,11 +230,11 @@ importers:
   packages/copybutton:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -249,11 +246,11 @@ importers:
   packages/countdown:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -265,11 +262,11 @@ importers:
   packages/datepicker:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -281,11 +278,11 @@ importers:
   packages/descriptions:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -297,11 +294,11 @@ importers:
   packages/divider:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -313,11 +310,11 @@ importers:
   packages/drawer:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -329,11 +326,11 @@ importers:
   packages/editabletext:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -345,11 +342,11 @@ importers:
   packages/empty:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -361,11 +358,11 @@ importers:
   packages/inputnumber:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -377,11 +374,11 @@ importers:
   packages/lightbox:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -393,11 +390,11 @@ importers:
   packages/popconfirm:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -409,11 +406,11 @@ importers:
   packages/popover:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -425,11 +422,11 @@ importers:
   packages/progress:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -441,11 +438,11 @@ importers:
   packages/qrcode:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -457,11 +454,11 @@ importers:
   packages/rangepicker:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -473,11 +470,11 @@ importers:
   packages/rate:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -489,11 +486,11 @@ importers:
   packages/ratingsummary:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -505,11 +502,11 @@ importers:
   packages/readmore:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -521,11 +518,11 @@ importers:
   packages/result:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -537,11 +534,11 @@ importers:
   packages/segmented:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -553,11 +550,11 @@ importers:
   packages/skeleton:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -569,11 +566,11 @@ importers:
   packages/slider:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -585,11 +582,11 @@ importers:
   packages/spin:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -601,11 +598,11 @@ importers:
   packages/statistic:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -617,11 +614,11 @@ importers:
   packages/statstrip:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -633,11 +630,11 @@ importers:
   packages/stattile:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -649,11 +646,11 @@ importers:
   packages/steps:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -665,11 +662,11 @@ importers:
   packages/switch:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -681,11 +678,11 @@ importers:
   packages/tag:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -697,11 +694,11 @@ importers:
   packages/timeline:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -713,11 +710,11 @@ importers:
   packages/timepicker:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -729,11 +726,11 @@ importers:
   packages/timerangepicker:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -745,11 +742,11 @@ importers:
   packages/togglebutton:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -761,11 +758,11 @@ importers:
   packages/tooltip:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -777,11 +774,11 @@ importers:
   packages/tree:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -793,11 +790,11 @@ importers:
   packages/usagemeter:
     dependencies:
       '@ispa-tech/element-css':
-        specifier: file:../../.local/css.tgz
-        version: file:.local/css.tgz
+        specifier: ^2026.12.12
+        version: 2026.12.12
       '@ispa-tech/element-react':
-        specifier: file:../../.local/react.tgz
-        version: file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2026.12.12
+        version: 2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       widget-shared:
         specifier: workspace:*
         version: link:../../shared
@@ -1668,19 +1665,16 @@ packages:
     resolution: {integrity: sha512-RQgQ4uQ+pLbqXfOmieB91ejmLwvSgv9nLx6sT6sD83s7umBypgg+OIBOBbEUiJXrfpnp9j0mRhYYdzp9uqq3lA==}
     engines: {node: '>=12'}
 
-  '@ispa-tech/element-core@file:.local/core.tgz':
-    resolution: {integrity: sha512-ITIllgJLxXhoZrjvrEQaH+K/R6G3knWInW7aL5TVAHCc6C6fKpDmxFM9qXz5VJuHB92ALsNvpcZUrA86D6OeIg==, tarball: file:.local/core.tgz}
-    version: 2026.12.11
+  '@ispa-tech/element-core@2026.12.12':
+    resolution: {integrity: sha512-UAHhHQbXoDFcVg2PtbD050DCTiei5Uc9BEMxDUbNPOsgITYd/Xsm8yzfTig+ULKVWygK9WfqsL6GK0gsm3w/CQ==}
 
-  '@ispa-tech/element-css@file:.local/css.tgz':
-    resolution: {integrity: sha512-NZUtyTBt2Q2no7SLBaTyGKYuWasqYPQYTXOcPBmPudjPZuQ3Cd3AfmEYOoqFClsVgVQHIj/KbHn/Lg34YsdpdA==, tarball: file:.local/css.tgz}
-    version: 2026.12.11
+  '@ispa-tech/element-css@2026.12.12':
+    resolution: {integrity: sha512-HcanrY0TYSh4sD8RQ36Ue65uA7RAxRJDZS6BtQD+y10KD+kKrWZsIW0ij0oNOe7U5egFrpIccQ+nWlnohmYwxg==}
 
-  '@ispa-tech/element-react@file:.local/react.tgz':
-    resolution: {integrity: sha512-6lXjgZRTLHBQGCGONjJPXi9sT3O3I0GTfS7Ut961oXlBQ2rblg4T6HOHVv99zBCgznv+8lx/JO1Gpy0Y2YJviw==, tarball: file:.local/react.tgz}
-    version: 2026.12.11
+  '@ispa-tech/element-react@2026.12.12':
+    resolution: {integrity: sha512-vaaXOZ3NDQnn6bR19s8fZ4MuWb+5cek+G9JaR3rz8jt8m+0IoFs+InYTelGWIr9GDBux1ZeUQ0YI9/xjSqmnIg==}
     peerDependencies:
-      '@ispa-tech/element-css': 2026.12.11
+      '@ispa-tech/element-css': 2026.12.12
       react: '>=18'
       react-dom: '>=18'
 
@@ -7357,19 +7351,19 @@ snapshots:
 
   '@isaacs/ttlcache@1.4.1': {}
 
-  '@ispa-tech/element-core@file:.local/core.tgz':
+  '@ispa-tech/element-core@2026.12.12':
     dependencies:
       '@floating-ui/dom': 1.8.1
       '@tanstack/table-core': 8.21.3
       async-validator: 4.2.5
       qrcode-generator: 2.0.4
 
-  '@ispa-tech/element-css@file:.local/css.tgz': {}
+  '@ispa-tech/element-css@2026.12.12': {}
 
-  '@ispa-tech/element-react@file:.local/react.tgz(@ispa-tech/element-css@file:.local/css.tgz)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@ispa-tech/element-react@2026.12.12(@ispa-tech/element-css@2026.12.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@ispa-tech/element-core': file:.local/core.tgz
-      '@ispa-tech/element-css': file:.local/css.tgz
+      '@ispa-tech/element-core': 2026.12.12
+      '@ispa-tech/element-css': 2026.12.12
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
