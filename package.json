@@ -10,9 +10,11 @@
     "build": "pnpm -r build",
     "release": "pnpm --filter widget-shared build && pnpm -r release",
     "lint": "pnpm -r lint",
-    "test": "pnpm -r test"
+    "test": "pnpm -r test",
+    "pictures": "node scripts/pictures.mjs"
   },
   "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
     "@testing-library/react": "^16.3.3",
     "@types/big.js": "^6.2.2",
     "@types/node": "^24.19.5",

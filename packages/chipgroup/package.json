@@ -2,7 +2,7 @@
   "name": "chipgroup",
   "widgetName": "ChipGroup",
   "version": "1.0.0",
-  "description": "Pills to choose one or several objects, such as a category filter.",
+  "description": "A row of pills to choose one or several objects. Use it to filter a list by category, status or tag.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

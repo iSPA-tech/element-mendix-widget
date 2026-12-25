@@ -2,7 +2,7 @@
   "name": "avatar",
   "widgetName": "Avatar",
   "version": "1.0.0",
-  "description": "Picture of a person or an account, with the initials when there is no picture.",
+  "description": "The picture of a person or an account, with the initials when there is no picture. Use it in lists, headers and profiles.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

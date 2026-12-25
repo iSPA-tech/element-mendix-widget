@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <widget id="tech.ispa.element.popover.Popover" pluginWidget="true" needsEntityContext="true" offlineCapable="true" supportedPlatform="Web" xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
     <name>iSPA Popover</name>
-    <description>Panel with a title and content that opens beside a widget on click or hover</description>
+    <description>A panel with a title and any widgets that opens beside another widget, on click or hover. Use it for more information or a small menu.</description>
     <studioProCategory>iSPA Element</studioProCategory>
     <studioCategory>iSPA Element</studioCategory>
     <helpUrl>https://github.com/iSPA-tech/element-mendix-widget/blob/main/README.md</helpUrl>

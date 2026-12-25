@@ -2,7 +2,7 @@
   "name": "togglebutton",
   "widgetName": "ToggleButton",
   "version": "1.0.0",
-  "description": "Button that stays pressed, such as a like or a bookmark.",
+  "description": "A button that stays pressed, with a heart, a bookmark or a star and an optional count. Use it to like, save or follow.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <widget id="tech.ispa.element.avatargroup.AvatarGroup" pluginWidget="true" needsEntityContext="true" offlineCapable="true" supportedPlatform="Web" xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
     <name>iSPA Avatar Group</name>
-    <description>Overlapping pictures of the people on a task or a team, with a count of the rest</description>
+    <description>Overlapping pictures of several people, with a count of those that do not fit. Use it for the members of a team or the people on a task.</description>
     <studioProCategory>iSPA Element</studioProCategory>
     <studioCategory>iSPA Element</studioCategory>
     <helpUrl>https://github.com/iSPA-tech/element-mendix-widget/blob/main/README.md</helpUrl>

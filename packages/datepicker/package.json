@@ -2,7 +2,7 @@
   "name": "datepicker",
   "widgetName": "DatePicker",
   "version": "1.0.0",
-  "description": "Field that chooses a day, week, month, quarter or year from a calendar.",
+  "description": "A field with a calendar for a day, week, month, quarter or year, with or without a time. It writes the choice to a date attribute.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

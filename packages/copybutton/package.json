@@ -2,7 +2,7 @@
   "name": "copybutton",
   "widgetName": "CopyButton",
   "version": "1.0.0",
-  "description": "Button that copies a value to the clipboard and says so.",
+  "description": "A button that copies a value to the clipboard and says so. Use it next to a code, a link or a reference number.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

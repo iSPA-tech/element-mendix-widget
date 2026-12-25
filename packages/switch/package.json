@@ -2,7 +2,7 @@
   "name": "switch",
   "widgetName": "Switch",
   "version": "1.0.0",
-  "description": "On and off control for a Boolean.",
+  "description": "An on and off control for a Boolean, with an optional text for each state. Use it for a setting that takes effect at once.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

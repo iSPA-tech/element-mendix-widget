@@ -2,7 +2,7 @@
   "name": "timerangepicker",
   "widgetName": "TimeRangePicker",
   "version": "1.0.0",
-  "description": "Field that chooses the start and the end of a period in a day.",
+  "description": "A field that chooses a start and an end on the same day, such as opening hours or a meeting. It writes both to date attributes.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <widget id="tech.ispa.element.countdown.Countdown" pluginWidget="true" needsEntityContext="true" offlineCapable="true" supportedPlatform="Web" xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
     <name>iSPA Countdown</name>
-    <description>Time left until a date, in days, hours, minutes and seconds</description>
+    <description>The time left until a date in days, hours, minutes and seconds. Use it for a deadline or a launch; it can run an action at the end.</description>
     <studioProCategory>iSPA Element</studioProCategory>
     <studioCategory>iSPA Element</studioCategory>
     <helpUrl>https://github.com/iSPA-tech/element-mendix-widget/blob/main/README.md</helpUrl>

@@ -2,7 +2,7 @@
   "name": "ratingsummary",
   "widgetName": "RatingSummary",
   "version": "1.0.0",
-  "description": "The average score, the number of reviews and a bar for each number of stars.",
+  "description": "The average score, the number of reviews and a bar for each number of stars. A click on a bar can filter the reviews.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

@@ -2,7 +2,7 @@
   "name": "stattile",
   "widgetName": "StatTile",
   "version": "1.0.0",
-  "description": "A figure for a dashboard, with its change, a status and a limit.",
+  "description": "One figure of a dashboard, with the change since the last period, a status, a limit and room for a chart.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

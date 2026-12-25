@@ -2,7 +2,7 @@
   "name": "editabletext",
   "widgetName": "EditableText",
   "version": "1.0.0",
-  "description": "Text with a pencil that turns it into a field.",
+  "description": "A text that turns into a field when the user clicks the pencil. Use it for a title or a name that seldom changes.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

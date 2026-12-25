@@ -2,7 +2,7 @@
   "name": "tag",
   "widgetName": "Tag",
   "version": "1.0.0",
-  "description": "Small label for a category in a chosen colour.",
+  "description": "A small label in a colour of your choice, with an optional remove button. Use it for categories, keywords and filters.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

@@ -2,7 +2,7 @@
   "name": "timepicker",
   "widgetName": "TimePicker",
   "version": "1.0.0",
-  "description": "Field that chooses a time of day.",
+  "description": "A field that chooses a time of day in steps of hours, minutes and seconds. It writes the time to a date attribute.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

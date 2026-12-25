@@ -1,4 +1,4 @@
-import { hide, type Group } from 'widget-shared/editor'
+import { hide, icon, palette, rangeField, type Group, type PreviewNode } from 'widget-shared/editor'
 import type { RangePickerPreviewProps } from '../typings/RangePickerProps'
 
 export function getProperties(values: RangePickerPreviewProps, properties: Group[]): Group[] {
@@ -12,4 +12,10 @@ export function getProperties(values: RangePickerPreviewProps, properties: Group
     okText: !withTime,
     clearText: !values.clearable,
   })
+}
+
+/** What the structure mode of Studio Pro shows. */
+export function getPreview(values: RangePickerPreviewProps, dark: boolean): PreviewNode {
+  const c = palette(dark)
+  return rangeField(c, values.start, values.startText || 'Start date', values.end, values.endText || 'End date', icon('calendar', c.muted))
 }

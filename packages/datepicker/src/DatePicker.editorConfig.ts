@@ -1,4 +1,4 @@
-import { hide, type Group } from 'widget-shared/editor'
+import { field, hide, icon, palette, shown, type Group, type PreviewNode } from 'widget-shared/editor'
 import type { DatePickerPreviewProps } from '../typings/DatePickerProps'
 
 export function getProperties(values: DatePickerPreviewProps, properties: Group[]): Group[] {
@@ -14,4 +14,10 @@ export function getProperties(values: DatePickerPreviewProps, properties: Group[
     okText: !withTime,
     clearText: !values.clearable,
   })
+}
+
+/** What the structure mode of Studio Pro shows. */
+export function getPreview(values: DatePickerPreviewProps, dark: boolean): PreviewNode {
+  const c = palette(dark)
+  return field(c, shown(values.value), values.placeholder || 'Select date', icon('calendar', c.muted))
 }

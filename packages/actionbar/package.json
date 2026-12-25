@@ -2,7 +2,7 @@
   "name": "actionbar",
   "widgetName": "ActionBar",
   "version": "1.0.0",
-  "description": "Bar at the bottom of the window with a message and buttons, for unsaved changes or selected rows.",
+  "description": "A bar at the bottom of the window with a message and buttons. Use it for a form with unsaved changes or for the selected rows of a list.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",
@@ -20,7 +20,8 @@
   },
   "dependencies": {
     "@ispa-tech/element-css": "^2026.12.12",
-    "@ispa-tech/element-react": "^2026.12.12"
+    "@ispa-tech/element-react": "^2026.12.12",
+    "widget-shared": "workspace:*"
   },
   "devDependencies": {
     "@mendix/pluggable-widgets-tools": "11.16.2"

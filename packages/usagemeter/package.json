@@ -2,7 +2,7 @@
   "name": "usagemeter",
   "widgetName": "UsageMeter",
   "version": "1.0.0",
-  "description": "A bar split into parts that shows how much of a limit is used.",
+  "description": "A bar split into coloured parts that shows how much of a limit is used, with a warning near the end. Use it for storage, a budget or a quota.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

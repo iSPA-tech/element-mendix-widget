@@ -2,7 +2,7 @@
   "name": "divider",
   "widgetName": "Divider",
   "version": "1.0.0",
-  "description": "Line between sections, with or without a text in it.",
+  "description": "A line between two parts of a page, across or upright, with or without a text in it.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

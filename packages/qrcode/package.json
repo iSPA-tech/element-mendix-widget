@@ -2,7 +2,7 @@
   "name": "qrcode",
   "widgetName": "QrCode",
   "version": "1.0.0",
-  "description": "QR code of a link or a short text.",
+  "description": "A QR code of a link or a short text, which the user can download. Use it on tickets, labels and payment pages.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

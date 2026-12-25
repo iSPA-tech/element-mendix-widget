@@ -2,7 +2,7 @@
   "name": "collapse",
   "widgetName": "Collapse",
   "version": "1.0.0",
-  "description": "Panels whose headers open and close their content.",
+  "description": "Panels that open and close when the user clicks their header. Use it for long forms, questions and answers, and details that not everybody needs.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

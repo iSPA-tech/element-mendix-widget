@@ -2,7 +2,7 @@
   "name": "statstrip",
   "widgetName": "StatStrip",
   "version": "1.0.0",
-  "description": "Several figures side by side in one box.",
+  "description": "Several figures side by side in one box, each with its change and its status. Use it at the top of a dashboard.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

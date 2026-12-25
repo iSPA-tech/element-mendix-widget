@@ -2,7 +2,7 @@
   "name": "progress",
   "widgetName": "Progress",
   "version": "1.0.0",
-  "description": "How far a task has come, as a line or a ring.",
+  "description": "How far a task has come, as a line or a ring with the percentage. Use it for an upload, an import or a goal.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

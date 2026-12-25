@@ -2,7 +2,7 @@
   "name": "spin",
   "widgetName": "Spin",
   "version": "1.0.0",
-  "description": "Loading ring, alone or over other widgets.",
+  "description": "A turning ring that says the app is busy, alone or over other widgets, with an optional text.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

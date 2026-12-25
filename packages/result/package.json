@@ -2,7 +2,7 @@
   "name": "result",
   "widgetName": "Result",
   "version": "1.0.0",
-  "description": "Outcome of an action, with an icon, a title, a line of text and buttons.",
+  "description": "The outcome of an action, with an icon, a title, a text and buttons. Use it on the page after a payment, a request or an error.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

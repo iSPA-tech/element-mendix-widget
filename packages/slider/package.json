@@ -2,7 +2,7 @@
   "name": "slider",
   "widgetName": "Slider",
   "version": "1.0.0",
-  "description": "Handle on a line that chooses a number.",
+  "description": "A handle on a line that chooses a number between a minimum and a maximum. It writes the number to an attribute when the user lets go.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

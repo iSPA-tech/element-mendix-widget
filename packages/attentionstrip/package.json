@@ -2,7 +2,7 @@
   "name": "attentionstrip",
   "widgetName": "AttentionStrip",
   "version": "1.0.0",
-  "description": "The things that wait for the user, each with a count and a button.",
+  "description": "A short list of what waits for the user, each with a count and a button. Use it at the top of a dashboard; an item with a count of 0 is left out.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

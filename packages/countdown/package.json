@@ -2,7 +2,7 @@
   "name": "countdown",
   "widgetName": "Countdown",
   "version": "1.0.0",
-  "description": "Time left until a date, in days, hours, minutes and seconds.",
+  "description": "The time left until a date in days, hours, minutes and seconds. Use it for a deadline or a launch; it can run an action at the end.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

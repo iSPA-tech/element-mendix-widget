@@ -2,7 +2,7 @@
   "name": "readmore",
   "widgetName": "ReadMore",
   "version": "1.0.0",
-  "description": "Long text cut to a number of lines, with a button that shows the rest.",
+  "description": "A long text or other widgets cut to a number of lines, with a button that shows the rest.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

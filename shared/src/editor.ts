@@ -2,6 +2,9 @@
  * For the `editorConfig` of a widget: which properties the dialog of Studio Pro shows, and what is missing. Studio Pro runs it in an engine
  * with ES5 only, so no newer methods of arrays, objects or texts here.
  */
+export { chosen, literal } from './choice.js'
+export * from './structure.js'
+
 type Conditions<Values> = Partial<Record<keyof Values & string, boolean>>
 interface Property {
   key: string

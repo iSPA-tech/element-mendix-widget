@@ -2,7 +2,7 @@
   "name": "alert",
   "widgetName": "Alert",
   "version": "1.0.0",
-  "description": "Message in a status colour, with an icon, an optional title and a dismiss button.",
+  "description": "A message in a status colour, with an icon, a title and buttons. Use it for a notice that stays on the page until the user has dealt with it.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

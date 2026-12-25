@@ -2,7 +2,7 @@
   "name": "descriptions",
   "widgetName": "Descriptions",
   "version": "1.0.0",
-  "description": "Read-only list of labels and values in columns.",
+  "description": "Labels and values side by side in one or more columns. Use it to show the details of an object that is not being edited.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

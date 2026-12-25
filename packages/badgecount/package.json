@@ -2,7 +2,7 @@
   "name": "badgecount",
   "widgetName": "BadgeCount",
   "version": "1.0.0",
-  "description": "A count or a dot at the corner of another widget.",
+  "description": "A count or a dot at the corner of another widget. Use it on a button or an icon for unread messages or open tasks.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

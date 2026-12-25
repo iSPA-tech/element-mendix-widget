@@ -2,7 +2,7 @@
   "name": "rate",
   "widgetName": "Rate",
   "version": "1.0.0",
-  "description": "Row of stars that shows a score or lets the user give one.",
+  "description": "A row of stars that shows a score or lets the user give one, in whole or half stars. It writes the score to an attribute.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

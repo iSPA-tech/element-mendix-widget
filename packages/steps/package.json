@@ -2,7 +2,7 @@
   "name": "steps",
   "widgetName": "Steps",
   "version": "1.0.0",
-  "description": "Row of numbered steps that shows how far a process is, such as an approval.",
+  "description": "Numbered steps with the current one marked. Use it to show how far an order, a request or an approval has come.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

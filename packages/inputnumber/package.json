@@ -2,7 +2,7 @@
   "name": "inputnumber",
   "widgetName": "InputNumber",
   "version": "1.0.0",
-  "description": "Number field with limits, a step and up and down buttons.",
+  "description": "A number field with a minimum, a maximum, a step and buttons to go up and down. It writes the number to an attribute.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

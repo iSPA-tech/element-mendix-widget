@@ -2,7 +2,7 @@
   "name": "rangepicker",
   "widgetName": "RangePicker",
   "version": "1.0.0",
-  "description": "Field that chooses the first and the last day of a period.",
+  "description": "A field with a calendar for the first and the last day of a period, with or without times. It writes both to date attributes.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

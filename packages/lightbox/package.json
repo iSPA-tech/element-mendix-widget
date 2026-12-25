@@ -2,7 +2,7 @@
   "name": "lightbox",
   "widgetName": "Lightbox",
   "version": "1.0.0",
-  "description": "Small pictures that open large, one after the other.",
+  "description": "Small pictures in a grid that open large, one after the other, with zoom. The pictures come from a data source or are added one by one.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",

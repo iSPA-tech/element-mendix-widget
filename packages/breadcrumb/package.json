@@ -2,7 +2,7 @@
   "name": "breadcrumb",
   "widgetName": "Breadcrumb",
   "version": "1.0.0",
-  "description": "The way from the first page to this one.",
+  "description": "The way from the first page to this one, with a link for each step. Use it at the top of pages that lie deep in the app.",
   "license": "MIT",
   "private": true,
   "copyright": "2026 iSPA Tech",
