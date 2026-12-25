@@ -2,6 +2,8 @@
 
 Pluggable web widgets for Mendix Studio Pro, built on [iSPA Element](https://github.com/iSPA-tech/ispa-element). Each widget is a separate `.mpk` file that brings its own styles. It needs no theme module and no Tailwind CSS in your app.
 
+The guide in English and Vietnamese is at [element.ispa.tech/getting-started/mendix](https://element.ispa.tech/getting-started/mendix). This file lists every widget with its properties.
+
 | Widget | Widget ID | What it shows |
 | --- | --- | --- |
 | [iSPA Action Bar](#action-bar) | `tech.ispa.element.actionbar.ActionBar` | A bar at the bottom of the window with a message and buttons |
