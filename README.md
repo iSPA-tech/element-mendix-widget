@@ -4,6 +4,10 @@ Pluggable web widgets for Mendix Studio Pro, built on [iSPA Element](https://git
 
 The guide in English and Vietnamese is at [element.ispa.tech/getting-started/mendix](https://element.ispa.tech/getting-started/mendix). This file lists every widget with its properties.
 
+The 47 widgets in the toolbox of Studio Pro:
+
+![Toolbox of Mendix Studio Pro with the iSPA Element group open: the icons and names of 47 widgets, from iSPA Action Bar to iSPA Usage Meter](docs/toolbox.png)
+
 | Widget | Widget ID | What it shows |
 | --- | --- | --- |
 | [iSPA Action Bar](#action-bar) | `tech.ispa.element.actionbar.ActionBar` | A bar at the bottom of the window with a message and buttons |
