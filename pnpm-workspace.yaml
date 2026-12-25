@@ -4,3 +4,13 @@ packages:
 overrides:
   # Packs the .mpk. From 6.2 it loads a native module that needs Node 24.12.
   zip-a-folder: 6.1.1
+  # Security floors for the tools of Mendix, 2026-12-25. No .mpk file contains them. The fixes ship only in new majors, so the lines go out when
+  # @mendix/pluggable-widgets-tools asks for these versions itself.
+  # cssnano 5 (through rollup-plugin-postcss) makes the inline pictures of a stylesheet smaller with svgo 2.
+  svgo@2>css-select: ^7.0.0
+  # Jest, which these widgets do not use for their tests.
+  glob@10: ^14.0.6
+  glob@13: ^14.0.6
+  minimatch@9: ^11.0.10
+  minimatch@10: ^11.0.10
+  parse5@7: ^8.1.1
